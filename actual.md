@@ -5817,7 +5817,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 704. Admisión de Prospecto (WhatsApp): Instituto de Salud Integrativa (28 de Noviembre de 2026 - 3:57 p. m.)
 *   **Prospección + Cruce de Agenda (Regla 1, Regla 3, Regla 5 y Regla 21)**:
     *   **Instituto de Salud Integrativa** (Cristina; nutrición funcional: insulina, digestivo, hormonal, autoinmunidad): saltaron mensajes automáticos a las `3:49 p. m.` (sábados hasta la 1 p. m.). Alberto despachó propuesta clínica en primera persona (sin IA ni video) con **Doble Alternativa** para Zoom el **lunes 30/11 a las 10:00 a. m. o 3:30 p. m. hora Perú**.
-    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto`, Plan 30 (`S/ 400`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`). Cerrado el barrido completo de seguimientos del día.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto`, Plan 30 (`S/ 400`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`).
+
+### 705. Cierre Definitivo de Toque 3 (4 Leads) (28 de Noviembre de 2026 - 4:00 p. m.)
+*   **Limpieza de Pipeline (Regla 1, Regla 3, Regla 5 y Regla 17)**:
+    *   Cerrados formalmente a **`cerrado_perdido`** (`next_action_date: null`) tras silencio definitivo después de la ventana de las `3:00 p. m.` de hoy sábado: **Coach Luis Gonz** (`2160789f`), **HEALTHGYM** (`394ba1c7`), **FIT NUTRICION** (`a335ac41`) y **Bionaturista Cajamarca — Kenny Azañero** (`c85bd5ba`).
+    *   *Verificación*: **0 pendientes** restantes para hoy sábado 28 de noviembre en el radar de Alberto. Cerrado el barrido completo de seguimientos del día.
 
 
 
