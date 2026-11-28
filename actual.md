@@ -5812,6 +5812,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 703. Admisión de Prospecto (WhatsApp): Cynthia Fuentes - Nutrienlinea (28 de Noviembre de 2026 - 10:55 a. m.)
 *   **Prospección + Cruce de Agenda (Regla 1, Regla 3, Regla 5 y Regla 21)**:
     *   **Cynthia Fuentes** (`@c3fuentes`, *Nutrienlinea*, Nutricionista Clínica y Pediátrica CNP 4000, Perú): saltó bienvenida a las `10:53 a. m.` estando en línea. Alberto despachó propuesta clínica en primera persona (sin IA ni video) con **Doble Alternativa** para Zoom **hoy sábado 28/11 a las 3:00 p. m. o 4:30 p. m. hora Perú**.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto`, Plan 30 (`S/ 400`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`).
+
+### 704. Admisión de Prospecto (WhatsApp): Instituto de Salud Integrativa (28 de Noviembre de 2026 - 3:57 p. m.)
+*   **Prospección + Cruce de Agenda (Regla 1, Regla 3, Regla 5 y Regla 21)**:
+    *   **Instituto de Salud Integrativa** (Cristina; nutrición funcional: insulina, digestivo, hormonal, autoinmunidad): saltaron mensajes automáticos a las `3:49 p. m.` (sábados hasta la 1 p. m.). Alberto despachó propuesta clínica en primera persona (sin IA ni video) con **Doble Alternativa** para Zoom el **lunes 30/11 a las 10:00 a. m. o 3:30 p. m. hora Perú**.
     *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto`, Plan 30 (`S/ 400`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`). Cerrado el barrido completo de seguimientos del día.
 
 
