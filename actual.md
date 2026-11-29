@@ -5842,7 +5842,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 709. Admisión de Prospecto (WhatsApp): Zandy Coach (28 de Noviembre de 2026 - 7:32 p. m.)
 *   **Prospección + Cruce de Agenda (Regla 1, Regla 3, Regla 5 y Regla 21)**:
     *   **Zandy Coach** (`+52 1 477 286 6379`, Entrenamiento físico en grupo, México; horario `12:00–5:00 p. m.`): respondió bienvenida a las `7:30 p. m.`. Alberto despachó propuesta en primera persona (`+1,300` ejercicios en video, planes 28 días, asistente virtual 24/7) con **Doble Alternativa** dentro de su horario: **lunes 30/11 o martes 01/12 a las 2:00 p. m. hora México**.
-    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`coach`), Plan 30 (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`). Cerrado el barrido completo de seguimientos del día.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`coach`), Plan 30 (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`).
+
+### 710. Admisión de Prospecto (Messenger -> WhatsApp): Carla Meliza Guere (29 de Noviembre de 2026 - 10:23 a. m.)
+*   **Rescate y Cruce de Agenda (Regla 1, Regla 3, Regla 5 y Regla 21)**:
+    *   Tras la salida elegante en Messenger, **Carla Meliza Guere** (corredora 10k–30k interesada en iniciar como entrenadora) dejó su WhatsApp (`+51 929 913 913`) a las `12:34 a. m.`. Alberto le escribió por WhatsApp con **Doble Alternativa** para Zoom el **lunes 30/11 a las 10:00 a. m. o 3:30 p. m. hora Perú**.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`coach`), Plan 30 (`S/ 400`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`). Cerrado el barrido completo de seguimientos del día.
 
 
 
