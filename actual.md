@@ -5837,7 +5837,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 708. Admisión de Prospecto (WhatsApp): Fitsí Querétaro - Fitsí Gym (28 de Noviembre de 2026 - 7:27 p. m.)
 *   **Prospección + Cruce de Agenda (Regla 1, Regla 3, Regla 5 y Regla 21)**:
     *   **Fitsí Querétaro (`Fitsí Gym`)** (`+52 1 442 485 4326`, Santiago de Querétaro, México): saltó bienvenida automática a las `7:22 p. m.`. Alberto despachó propuesta B2B en primera persona (`+1,300` ejercicios en video, QR en máquinas, planes 28 días, asistente virtual 24/7) con **Doble Alternativa** para Zoom el **lunes 30/11 a las 9:00 a. m. o 2:30 p. m. hora México**.
-    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`gimnasio`), Plan 30 (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`). Cerrado el barrido completo de seguimientos del día.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`gimnasio`), Plan 30 (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`).
+
+### 709. Admisión de Prospecto (WhatsApp): Zandy Coach (28 de Noviembre de 2026 - 7:32 p. m.)
+*   **Prospección + Cruce de Agenda (Regla 1, Regla 3, Regla 5 y Regla 21)**:
+    *   **Zandy Coach** (`+52 1 477 286 6379`, Entrenamiento físico en grupo, México; horario `12:00–5:00 p. m.`): respondió bienvenida a las `7:30 p. m.`. Alberto despachó propuesta en primera persona (`+1,300` ejercicios en video, planes 28 días, asistente virtual 24/7) con **Doble Alternativa** dentro de su horario: **lunes 30/11 o martes 01/12 a las 2:00 p. m. hora México**.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`coach`), Plan 30 (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`). Cerrado el barrido completo de seguimientos del día.
 
 
 
