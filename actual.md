@@ -5827,7 +5827,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 706. Admisión de Prospecto (WhatsApp): Centro Médico San Pablo – Talara (28 de Noviembre de 2026 - 4:09 p. m.)
 *   **Prospección + Cruce de Agenda (Regla 1, Regla 3, Regla 5 y Regla 21)**:
     *   **Centro Médico San Pablo – Talara** (`+51 972 892 615`, Perú): saltaron mensajes automáticos a las `3:58 p. m.`. Alberto despachó propuesta clínica en primera persona (sin IA ni video) con **Doble Alternativa** para Zoom el **lunes 30/11 a las 10:00 a. m. o 3:30 p. m. hora Perú**, solicitando nombre de contacto.
-    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto`, Plan 30 (`S/ 400`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`). Cerrado el barrido completo de seguimientos del día.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto`, Plan 30 (`S/ 400`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`).
+
+### 707. Admisión de Prospecto (WhatsApp): Anytime Fitness México - Juriquilla (28 de Noviembre de 2026 - 7:23 p. m.)
+*   **Prospección + Cruce de Agenda (Regla 1, Regla 3, Regla 5 y Regla 21)**:
+    *   **Anytime Fitness México (Juriquilla)** (`+52 1 442 267 9403`, Querétaro, México): saltó bienvenida automática a las `7:20 p. m.`. Alberto despachó propuesta B2B en primera persona (`+1,300` ejercicios en video, QR en máquinas, planes 28 días, asistente virtual 24/7) con **Doble Alternativa** para Zoom el **lunes 30/11 a las 9:00 a. m. o 2:30 p. m. hora México**.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`gimnasio`), Plan 30 (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`). Cerrado el barrido completo de seguimientos del día.
 
 
 
