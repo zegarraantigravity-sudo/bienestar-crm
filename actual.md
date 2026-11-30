@@ -5903,6 +5903,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto le despachó de inmediato una Salida Elegante de Alto Estatus deseándole éxitos en su marca y dejando la puerta abierta para cuando decida automatizar sus rutinas y dietas.
     *   *Supabase actualizado*: Lead movido formalmente a `cerrado_perdido` con motivo `no_interesado` y `next_action_date: null`, manteniendo limpio el pipeline.
 
+### 721. Transición Exitosa a WhatsApp: Luis' Gonz +51 941 797 793 (30 de Noviembre de 2026 - 10:56 a. m.)
+*   **Captura de Contacto y Cruce de Agenda (Regla 1, Regla 3, Regla 5, Regla 7 y Regla 21)**:
+    *   **Luis' Gonz** (`2160789f-ea92-4283-b6f3-45f8ae0b839c`, Coach / Entrenador, Plan 30 `S/ 400`) entregó su número de WhatsApp en Messenger: **`+51 941 797 793`**.
+    *   Alberto confirmó la recepción en Messenger y le escribió de inmediato a su WhatsApp presentándose con Doble Alternativa para Zoom de 10 min: **hoy lunes 30/11 a las 3:00 p. m. o mañana martes 01/12 a las 10:00 a. m. hora Perú**.
+    *   *Supabase actualizado*: Teléfono `+51 941 797 793` registrado. `next_action_date` programada para **hoy lunes 30 de noviembre a las 2:00 p. m.** (`2026-11-30T14:00:00`) para monitorear confirmación de horario y promover a `cita_agendada`.
+
 
 
 
