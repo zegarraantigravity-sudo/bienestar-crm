@@ -5887,6 +5887,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Alma Sedano** (`28b59b32-b8d8-475d-80f3-473bf19f317e`, Consultorio Nutricional, León - México, Plan 30 `$120 USD`): Alberto le despachó saludo matutino consultando su experiencia probando la plataforma en su celular con el código `NUT-FLC-FM1K` el fin de semana, abriendo camino a la definición de su marca y resolución de dudas sobre el Plan 30.
     *   *Supabase actualizado*: `next_action_date` programada para **hoy lunes 30 de noviembre a las 3:30 p. m.** (`2026-11-30T15:30:00`) para monitorear sensaciones y avanzar a insumos/anticipo.
 
+### 718. Seguimiento Toque 1 (WhatsApp): Zandy Coach (30 de Noviembre de 2026 - 10:38 a. m.)
+*   **Prospección y Cruce de Horario Oficial (Regla 1, Regla 3, Regla 5 y Regla 21)**:
+    *   **Zandy Coach** (`b36cf0a6-fac9-4ebc-9b62-12b55ea29d5b`, `+52 1 477 286 6379`, Entrenamiento en grupo, León - México, Plan 30 `$120 USD`): tras visto azul del sábado, Alberto le despachó Toque 1 con Doble Alternativa previa a su horario de apertura laboral (12:00 a 5:00 p. m. MX) para apartar su espacio de Zoom de 10 min: hoy lunes 30/11 a las 2:00 p. m. o mañana martes 01/12 a las 2:00 p. m. hora México.
+    *   *Supabase actualizado*: `next_action_date` programada para **hoy lunes 30 de noviembre a las 2:00 p. m.** (`2026-11-30T14:00:00`) para monitorear respuesta al iniciar su jornada.
+
 
 
 
