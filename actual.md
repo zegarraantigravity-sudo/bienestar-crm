@@ -5855,6 +5855,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto fijó de inmediato la cita aplicando Doble Alternativa para las **7:00 p. m. hora Perú** del **lunes 30/11**. Carla confirmó de inmediato con *«Bien!»*.
     *   *Supabase actualizado*: Lead promovido a `cita_agendada`. Próxima acción programada para el **lunes 30 de noviembre a las 6:45 p. m.** (`2026-11-30T18:45:00`) para enviar el enlace de Zoom 15 minutos antes y ejecutar la demostración en vivo a las 7:00 p. m.
 
+### 712. Calibración de Agenda: Coach Nidia (29 de Noviembre de 2026 - 7:48 p. m.)
+*   **Gestión de Pipeline y Compromiso Comercial (Regla 1, Regla 3, Regla 8 y Regla 17)**:
+    *   Alberto programa la revisión y avance del montaje de página de **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`, Plan 30 `$120 USD`, Monterrey - México) para el lunes 30 de noviembre en la mañana.
+    *   *Supabase actualizado*: `next_action_date` calibrada para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`) con la tarea de revisar el avance de página y coordinar el abono de $60 USD vía Western Union, manteniendo el radar del CRM al día y sin tareas vencidas.
+
 
 
 
