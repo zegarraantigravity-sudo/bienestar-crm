@@ -5866,6 +5866,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto le aclaró la personalización total de la plataforma y le despachó un mensaje de sinceramiento directo de alto estatus preguntándole si realmente está interesado en implementar su propia App en este momento o si no es una prioridad por sus tiempos, evitando perder tiempo antes de entrar en detalles técnicos.
     *   *Supabase actualizado*: `next_action_date` fijada para **hoy lunes 30 de noviembre a las 2:00 p. m.** (`2026-11-30T14:00:00`) para monitorear su respuesta y definir si avanza a insumos/Plan 30 o se pausa.
 
+### 714. Actualización de Avance y Cobro Sutil: Coach Nidia (30 de Noviembre de 2026 - 10:03 a. m.)
+*   **Gestión de Marca y Cierre Sutil de Anticipo (Regla 1, Regla 3, Regla 8 y Regla 24)**:
+    *   Alberto despachó actualización de cortesía y alto estatus a **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`, Plan 30 `$120 USD`, Monterrey - México) indicándole que está puliendo los detalles de su página con sus colores oficiales y productos de Herbalife para compartírsela hoy por la tarde, consultando de forma natural cómo le fue con la app de Western Union.
+    *   *Supabase actualizado*: `next_action_date` reprogramada para **hoy lunes 30 de noviembre a las 5:30 p. m.** (`2026-11-30T17:30:00`) para enviarle el avance y cerrar el abono del anticipo de $60 USD.
+
 
 
 
