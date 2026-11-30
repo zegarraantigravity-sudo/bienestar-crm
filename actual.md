@@ -5956,6 +5956,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Jorge Luis Becerra Juárez** (`4cd9d6c1-f71b-4948-932a-d1c25db08b12`, `+52 1 961 245 6759`, Chiapas - México, Plan 30 `$120 USD`): Alberto despachó seguimiento cálido consultando su experiencia y la de su esposa probando la plataforma con los códigos `NUT-FLC-3VNI` y `NUT-FLC-DOKN`, vinculando la decisión al beneficio de 45 días del Bono de Acción Rápida.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
 
+### 730. Doble Despacho de Seguimiento: Rosa Freire y Clara Hoyos (30 de Noviembre de 2026 - 4:20 p. m.)
+*   **Reactivación FuXion + Agenda en Horario Oficial (Regla 1, Regla 3, Regla 8, Regla 14 y Regla 21)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador, Plan 30 `$120 USD`): Alberto despachó toque cálido consultando por su certificación de enfermedades metabólicas y ofreciendo coordinar el montaje de su App con productos FuXion para arrancar diciembre. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
+    *   **Clara Hoyos** (`76e09f7f-9641-41b0-a1e3-ed7ac8d95a4e`, `@clarahoyos.bienestar`, *La Casita de la Nutrición*, Perú, Plan 30 `S/ 400`): Alberto despachó seguimiento con **Doble Alternativa** en horario oficial para agendar Zoom mañana martes 01/12 a las 10:00 a. m. o 3:30 p. m. Perú. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
+
 
 
 
