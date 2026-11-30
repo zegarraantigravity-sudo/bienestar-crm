@@ -5972,6 +5972,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Cynthia Fuentes** (`bd6c8d10-5e8a-4e9d-b704-3221ef40e085`, `@c3fuentes`, *Nutrienlinea*, Nutricionista Clínica y Pediátrica CNP 4000, Perú, Plan 30 `S/ 400`): Alberto despachó Toque 1 consultando si revisó la propuesta clínica con **Doble Alternativa** en horario oficial para Zoom mañana martes 01/12 a las 10:00 a. m. o 3:30 p. m. Perú.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
 
+### 733. Doble Despacho de Seguimiento: Diana Castro y Nutrilau (30 de Noviembre de 2026 - 5:56 p. m.)
+*   **Seguimiento Clínico + Cadena de 3 Toques (Regla 1, Regla 3, Regla 5, Regla 14 y Regla 21)**:
+    *   **Diana Castro** (`0afe1511-37e4-4340-93ed-914655ee6afe`, `@dianacastrowellness`, Nutricionista Clínica, Perú, Plan 30 `S/ 400`): Alberto despachó seguimiento con **Doble Alternativa** en horario oficial para Zoom mañana martes 01/12 a las 10:00 a. m. o 3:30 p. m. Perú. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
+    *   **Equipo Nutrilau** (`4874b902-af00-48e8-9d58-144ed224b67a`, `+51 970 822 945`, Asesoría Nutricional 5 sedes, Perú, Plan 30 `S/ 400`): Alberto despachó **Toque 1** consultando por la propuesta de App propia con **Doble Alternativa** (martes 10:00 a. m. o 3:30 p. m.) y solicitando el nombre de contacto. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
+
 
 
 
