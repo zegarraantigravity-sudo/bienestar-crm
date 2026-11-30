@@ -5882,6 +5882,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, Plan 30 `$120 USD`, anticipo pagado, San Luis Potosí - México): tras visto azul del domingo, Alberto le despachó seguimiento con Doble Alternativa para sesión de onboarding de 10 min (hoy lunes 2:00 p. m. México / 3:00 p. m. Perú o mañana martes 9:00 a. m. México / 10:00 a. m. Perú) para revisar su plataforma montada (*Lily Esparza Fitness*) y dejarla lista para subir a sus alumnas.
     *   *Supabase actualizado*: `next_action_date` programada para **hoy lunes 30 de noviembre a las 2:00 p. m.** (`2026-11-30T14:00:00`) para monitorear confirmación de horario.
 
+### 717. Seguimiento Post-Demo (WhatsApp): Alma Sedano (30 de Noviembre de 2026 - 10:34 a. m.)
+*   **Seguimiento Post-Prueba y Enfoque Positivo (Regla 1, Regla 3, Regla 10 y Regla 18)**:
+    *   **Alma Sedano** (`28b59b32-b8d8-475d-80f3-473bf19f317e`, Consultorio Nutricional, León - México, Plan 30 `$120 USD`): Alberto le despachó saludo matutino consultando su experiencia probando la plataforma en su celular con el código `NUT-FLC-FM1K` el fin de semana, abriendo camino a la definición de su marca y resolución de dudas sobre el Plan 30.
+    *   *Supabase actualizado*: `next_action_date` programada para **hoy lunes 30 de noviembre a las 3:30 p. m.** (`2026-11-30T15:30:00`) para monitorear sensaciones y avanzar a insumos/anticipo.
+
 
 
 
