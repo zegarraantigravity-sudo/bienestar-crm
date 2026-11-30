@@ -5847,7 +5847,13 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 710. Admisión de Prospecto (Messenger -> WhatsApp): Carla Meliza Guere (29 de Noviembre de 2026 - 10:23 a. m.)
 *   **Rescate y Cruce de Agenda (Regla 1, Regla 3, Regla 5 y Regla 21)**:
     *   Tras la salida elegante en Messenger, **Carla Meliza Guere** (corredora 10k–30k interesada en iniciar como entrenadora) dejó su WhatsApp (`+51 929 913 913`) a las `12:34 a. m.`. Alberto le escribió por WhatsApp con **Doble Alternativa** para Zoom el **lunes 30/11 a las 10:00 a. m. o 3:30 p. m. hora Perú**.
-    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`coach`), Plan 30 (`S/ 400`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`). Cerrado el barrido completo de seguimientos del día.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`coach`), Plan 30 (`S/ 400`), asignado a `Alberto Zegarra` y próxima acción para el **lunes 30 de noviembre a las 10:30 a. m.** (`2026-11-30T10:30:00`).
+
+### 711. Cita de Zoom Agendada: Carla Meliza Guere (29 de Noviembre de 2026 - 5:45 p. m.)
+*   **Cierre de Cita por Doble Alternativa (Regla 1, Regla 3, Regla 5, Regla 7 y Regla 21)**:
+    *   **Carla Meliza Guere** (`+51 929 913 913`, Running / Entrenadora) respondió a las `5:40 p. m.` indicando disponibilidad para la noche del lunes (*«entre 6:30 y 7:00 p. m.»*).
+    *   Alberto fijó de inmediato la cita aplicando Doble Alternativa para las **7:00 p. m. hora Perú** del **lunes 30/11**. Carla confirmó de inmediato con *«Bien!»*.
+    *   *Supabase actualizado*: Lead promovido a `cita_agendada`. Próxima acción programada para el **lunes 30 de noviembre a las 6:45 p. m.** (`2026-11-30T18:45:00`) para enviar el enlace de Zoom 15 minutos antes y ejecutar la demostración en vivo a las 7:00 p. m.
 
 
 
