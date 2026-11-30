@@ -5961,6 +5961,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador, Plan 30 `$120 USD`): Alberto despachó toque cálido consultando por su certificación de enfermedades metabólicas y ofreciendo coordinar el montaje de su App con productos FuXion para arrancar diciembre. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
     *   **Clara Hoyos** (`76e09f7f-9641-41b0-a1e3-ed7ac8d95a4e`, `@clarahoyos.bienestar`, *La Casita de la Nutrición*, Perú, Plan 30 `S/ 400`): Alberto despachó seguimiento con **Doble Alternativa** en horario oficial para agendar Zoom mañana martes 01/12 a las 10:00 a. m. o 3:30 p. m. Perú. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
 
+### 731. Presentación Demostrativa y Canal de Referidos: Erika - Nutrición Renal (30 de Noviembre de 2026 - 5:32 p. m.)
+*   **Zoom Demostrativo + Apertura de Canal de Referidos (Regla 1, Regla 3, Regla 4, Regla 6, Regla 10 y Regla 14)**:
+    *   **Erika (Nutrición Renal)** (`305e3382-b739-480e-a909-b91a2b586c0a`, `+51 969 668 613`, Perú, Plan 30 `S/ 400`): Alberto ejecutó Zoom demostrativo en vivo a las `4:30 p. m.`. Erika detalló su especialidad en nefrología clínica y la necesidad de gestionar analíticas bioquímicas específicas (creatinina, sodio, potasio). Aunque para su nicho renal estricto requiere esos parámetros, le gustó mucho la plataforma y se ofreció a recomendarla a colegas nutricionistas para sus consultas.
+    *   Alberto le despachó agradecimiento formal, código de prueba `NUT-FLC-KY85` en `nutri-alberto` y acordó recibir el contacto de sus colegas para atenderlas de su parte.
+    *   *Supabase actualizado*: Promovida a `presentacion_realizada` y próxima acción programada para el **miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) para recibir las referencias y monitorear sensaciones post-prueba.
+
 
 
 
