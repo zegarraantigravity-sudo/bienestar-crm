@@ -5921,6 +5921,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto le respondió por audio aceptando de inmediato con calidez y empatía para coordinar la hora exacta de la sesión.
     *   *Supabase actualizado*: `next_action_date` programada para **mañana martes 01 de diciembre a las 9:45 a. m. Perú** (`2026-12-01T09:45:00`) para monitorear la hora confirmada y ejecutar el onboarding (ventana ideal: 9:00 a. m. MX / 10:00 a. m. Perú).
 
+### 724. Admisión de Prospecto (WhatsApp - Técnica Judo): Inka Challenge (30 de Noviembre de 2026 - 2:39 p. m.)
+*   **Prospección Inbound + Técnica Judo / Rebote (Regla 1, Regla 3, Regla 5, Regla 7 y Regla 21)**:
+    *   **Inka Challenge** (`5b6a07d5-d5db-4e2a-a0ad-02ea4b4c076f`, `+51 948 319 437`, Centro y plataforma online de entrenamiento funcional - Perú) envió difusión promocional a Alberto ofreciendo planes de funcional + nutrición de S/ 1,095 a S/ 1,645.
+    *   Alberto aplicó de inmediato la técnica Judo / Rebote de Alex Dey: validó su oferta y despachó propuesta de valor en primera persona para montar su propia App oficial de Inka Challenge con rutinas, dietas de 28 días automáticas y asistente 24/7, aplicando Doble Alternativa para Zoom mañana martes a las 10:00 a. m. o 3:30 p. m. Perú y consultando el contacto de dirección.
+    *   *Supabase actualizado*: Nuevo lead registrado en estado `prospecto` (`gimnasio`), Plan 80 (`S/ 700`), asignado a `Alberto Zegarra` y próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
+
 
 
 
