@@ -5927,6 +5927,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto aplicó de inmediato la técnica Judo / Rebote de Alex Dey: validó su oferta y despachó propuesta de valor en primera persona para montar su propia App oficial de Inka Challenge con rutinas, dietas de 28 días automáticas y asistente 24/7, aplicando Doble Alternativa para Zoom mañana martes a las 10:00 a. m. o 3:30 p. m. Perú y consultando el contacto de dirección.
     *   *Supabase actualizado*: Nuevo lead registrado en estado `prospecto` (`gimnasio`), Plan 80 (`S/ 700`), asignado a `Alberto Zegarra` y próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
 
+### 725. Reactivación Post-Viaje y Reenvío de Accesos: Alma Sedano (30 de Noviembre de 2026 - 2:46 p. m.)
+*   **Acompañamiento y Cero Fricción en Prueba (Regla 1, Regla 3, Regla 8 y Regla 10)**:
+    *   **Alma Sedano** (`28b59b32-b8d8-475d-80f3-473bf19f317e`, Consultorio Nutricional, León - México, Plan 30 `$120 USD`): respondió por audio justificando que estuvo fuera de la ciudad sin buena señal el fin de semana, ratificando su alto interés en probar la plataforma hoy mismo.
+    *   Alberto le respondió con empatía y cero presión, reenviándole el enlace web directo y su código `NUT-FLC-FM1K` para dejarle la prueba a la mano.
+    *   *Supabase actualizado*: `next_action_date` programada para **mañana martes 01 de diciembre a las 11:00 a. m.** (`2026-12-01T11:00:00`) para monitorear sus sensaciones tras la prueba.
+
 
 
 
