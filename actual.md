@@ -5983,6 +5983,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Cumpliendo estrictamente la **Regla 7** y la **Regla 18** (cero forzar «hoy» y respeto a la ventana temporal de la cliente), Alberto validó su disponibilidad y despachó **Doble Alternativa** dentro de su marco para definir fecha exacta (jueves 03 o 10 de diciembre) y horario oficial (10:00 a. m. o 4:30 p. m. hora Perú/Ecuador).
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
 
+### 735. Doble Despacho Toque 1: San Pablo Talara y Anytime Fitness Juriquilla (30 de Noviembre de 2026 - 6:08 p. m.)
+*   **Cadena de 3 Toques + Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 14 y Regla 21)**:
+    *   **Centro Médico San Pablo – Talara** (`38e20325-6df0-493c-8134-392d6caefec8`, `+51 972 892 615`, Piura, Perú, Plan 30 `S/ 400`): Alberto despachó **Toque 1** con propuesta clínica para pacientes ambulatorios, Doble Alternativa en horario oficial (martes 10:00 a. m. o 3:30 p. m. Perú) y solicitud de contacto. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
+    *   **Anytime Fitness México - Juriquilla** (`a9725cfd-4f16-441f-a58b-fb2b004a54b9`, `+52 1 442 267 9403`, Querétaro, México, Plan 30 `$120 USD`): Alberto despachó **Toque 1** con propuesta B2B para socios (+1,300 videos, planes 28 días), Doble Alternativa en horario oficial (martes 9:00 a. m. o 2:30 p. m. MX) y solicitud de contacto. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
+
 
 
 
