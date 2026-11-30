@@ -5977,6 +5977,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Diana Castro** (`0afe1511-37e4-4340-93ed-914655ee6afe`, `@dianacastrowellness`, Nutricionista Clínica, Perú, Plan 30 `S/ 400`): Alberto despachó seguimiento con **Doble Alternativa** en horario oficial para Zoom mañana martes 01/12 a las 10:00 a. m. o 3:30 p. m. Perú. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
     *   **Equipo Nutrilau** (`4874b902-af00-48e8-9d58-144ed224b67a`, `+51 970 822 945`, Asesoría Nutricional 5 sedes, Perú, Plan 30 `S/ 400`): Alberto despachó **Toque 1** consultando por la propuesta de App propia con **Doble Alternativa** (martes 10:00 a. m. o 3:30 p. m.) y solicitando el nombre de contacto. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
 
+### 734. Aceptación de Videollamada y Calibración Temporal: Rosa Freire (30 de Noviembre de 2026 - 6:00 p. m.)
+*   **Calibración Temporal Explícita + Doble Alternativa en Horario Oficial (Regla 1, Regla 3, Regla 7, Regla 8, Regla 18 y Regla 21)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador, Plan 30 `$120 USD`): respondió a las `4:26 p. m.` aceptando arrancar y proponiendo el jueves para realizar una videollamada.
+    *   Cumpliendo estrictamente la **Regla 7** y la **Regla 18** (cero forzar «hoy» y respeto a la ventana temporal de la cliente), Alberto validó su disponibilidad y despachó **Doble Alternativa** dentro de su marco para definir fecha exacta (jueves 03 o 10 de diciembre) y horario oficial (10:00 a. m. o 4:30 p. m. hora Perú/Ecuador).
+    *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
+
 
 
 
