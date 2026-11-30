@@ -5933,6 +5933,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto le respondió con empatía y cero presión, reenviándole el enlace web directo y su código `NUT-FLC-FM1K` para dejarle la prueba a la mano.
     *   *Supabase actualizado*: `next_action_date` programada para **mañana martes 01 de diciembre a las 11:00 a. m.** (`2026-12-01T11:00:00`) para monitorear sus sensaciones tras la prueba.
 
+### 726. Admisión de Prospecto (WhatsApp): Colega Nutrición CDMX (30 de Noviembre de 2026 - 3:03 p. m.)
+*   **Prospección Exitosa + Cruce de Husos y Doble Alternativa (Regla 1, Regla 3, Regla 5, Regla 7, Regla 14 y Regla 21)**:
+    *   **Colega Nutrición +52 1 55 2149 8334** (`0137fa66-1557-43d9-a1ba-d15b94d6887f`, Consultorio Nutricional, Ciudad de México - México): respondió afirmativamente («Si») a prospección en frío matutina.
+    *   Alberto le despachó de inmediato propuesta clínica en primera persona (App de marca blanca con menús de 28 días, fotos reales y asistente virtual 24/7 sin colapsar WhatsApp) con **Doble Alternativa** para Zoom de 10 minutos (hoy lunes a las 4:30 p. m. o mañana martes a las 9:30 a. m. hora CDMX) y consulta de nombre para guardarlo en contactos.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto`, Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`) según Regla 5.
+
 
 
 
