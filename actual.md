@@ -5951,6 +5951,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto le compartió el enlace web en vivo para que lo explore desde su celular y solicitó el comprobante con los 10 dígitos del código MTCN de Western Union apenas se libere la transferencia bancaria.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **hoy lunes 30 de noviembre a las 6:00 p. m. Perú** (`2026-11-30T18:00:00`) para recibir el ticket MTCN y promover a `cerrado_ganado`.
 
+### 729. Seguimiento Post-Demo Cálido: Coach Jorge Becerra (30 de Noviembre de 2026 - 4:13 p. m.)
+*   **Seguimiento de Sensaciones + Bono de Acción Rápida (Regla 1, Regla 3, Regla 10 y Regla 14)**:
+    *   **Jorge Luis Becerra Juárez** (`4cd9d6c1-f71b-4948-932a-d1c25db08b12`, `+52 1 961 245 6759`, Chiapas - México, Plan 30 `$120 USD`): Alberto despachó seguimiento cálido consultando su experiencia y la de su esposa probando la plataforma con los códigos `NUT-FLC-3VNI` y `NUT-FLC-DOKN`, vinculando la decisión al beneficio de 45 días del Bono de Acción Rápida.
+    *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
+
 
 
 
