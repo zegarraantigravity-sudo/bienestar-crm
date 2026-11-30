@@ -5897,6 +5897,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Luis' Gonz** (`2160789f-ea92-4283-b6f3-45f8ae0b839c`, Coach / Entrenador, Facebook Messenger, Plan 30 `S/ 400`): tras haber sido cerrado el sábado por falta de respuesta a la Ruptura Elegante, reaccionó hoy a las `10:39 a. m.` con *«Hola buen dia»*. Alberto le respondió en vivo a las `10:45 a. m.` con Doble Alternativa para Zoom de 10 min (hoy lunes 3:00 p. m. o mañana martes 10:00 a. m. Perú) y le solicitó su WhatsApp para coordinar la sala.
     *   *Supabase actualizado*: Lead reactivado de `cerrado_perdido` a `prospecto`. `next_action_date` programada para **hoy lunes 30 de noviembre a las 11:30 a. m.** (`2026-11-30T11:30:00`) para capturar el número de WhatsApp y agendar formalmente la cita.
 
+### 720. Cierre Elegante de Alto Estatus (WhatsApp): Zandy Coach (30 de Noviembre de 2026 - 10:50 a. m.)
+*   **Descarte Elegante y Puerta Abierta (Regla 1, Regla 3, Regla 5 y Regla 11)**:
+    *   **Zandy Coach** (`b36cf0a6-fac9-4ebc-9b62-12b55ea29d5b`, `+52 1 477 286 6379`, Entrenamiento en grupo, León - México) respondió con educación a las `10:44 a. m.`: *«Agradezco la información pero no me interesa. Mil éxitos 🙌»*.
+    *   Alberto le despachó de inmediato una Salida Elegante de Alto Estatus deseándole éxitos en su marca y dejando la puerta abierta para cuando decida automatizar sus rutinas y dietas.
+    *   *Supabase actualizado*: Lead movido formalmente a `cerrado_perdido` con motivo `no_interesado` y `next_action_date: null`, manteniendo limpio el pipeline.
+
 
 
 
