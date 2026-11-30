@@ -5871,6 +5871,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto despachó actualización de cortesía y alto estatus a **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`, Plan 30 `$120 USD`, Monterrey - México) indicándole que está puliendo los detalles de su página con sus colores oficiales y productos de Herbalife para compartírsela hoy por la tarde, consultando de forma natural cómo le fue con la app de Western Union.
     *   *Supabase actualizado*: `next_action_date` reprogramada para **hoy lunes 30 de noviembre a las 5:30 p. m.** (`2026-11-30T17:30:00`) para enviarle el avance y cerrar el abono del anticipo de $60 USD.
 
+### 715. Asistencia en Vivo para Pago Western Union: Coach Nidia (30 de Noviembre de 2026 - 10:19 a. m.)
+*   **Asistencia en Checkout y Cierre de Anticipo (Regla 1, Regla 3, Regla 8 y Regla 24)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`, Plan 30 `$120 USD`, Monterrey - México) envió captura en vivo desde la app de Western Union México intentando enviar fondos.
+    *   Alberto la asistió en tiempo real para cambiar la divisa de recepción de PEN a USD, ingresar los $60 USD para cobro en efectivo por ventanilla y solicitar la captura del ticket con el código MTCN de 10 dígitos para validar el anticipo.
+    *   *Supabase actualizado*: `next_action_date` programada para **hoy lunes 30 de noviembre a las 11:00 a. m.** (`2026-11-30T11:00:00`) para recibir comprobante MTCN y promover a `cerrado_ganado`.
+
 
 
 
