@@ -5892,6 +5892,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Zandy Coach** (`b36cf0a6-fac9-4ebc-9b62-12b55ea29d5b`, `+52 1 477 286 6379`, Entrenamiento en grupo, León - México, Plan 30 `$120 USD`): tras visto azul del sábado, Alberto le despachó Toque 1 con Doble Alternativa previa a su horario de apertura laboral (12:00 a 5:00 p. m. MX) para apartar su espacio de Zoom de 10 min: hoy lunes 30/11 a las 2:00 p. m. o mañana martes 01/12 a las 2:00 p. m. hora México.
     *   *Supabase actualizado*: `next_action_date` programada para **hoy lunes 30 de noviembre a las 2:00 p. m.** (`2026-11-30T14:00:00`) para monitorear respuesta al iniciar su jornada.
 
+### 719. Rescate y Reactivación en Messenger: Luis' Gonz (30 de Noviembre de 2026 - 10:45 a. m.)
+*   **Reactivación de Lead y Captura de WhatsApp (Regla 1, Regla 3, Regla 5, Regla 7 y Regla 11)**:
+    *   **Luis' Gonz** (`2160789f-ea92-4283-b6f3-45f8ae0b839c`, Coach / Entrenador, Facebook Messenger, Plan 30 `S/ 400`): tras haber sido cerrado el sábado por falta de respuesta a la Ruptura Elegante, reaccionó hoy a las `10:39 a. m.` con *«Hola buen dia»*. Alberto le respondió en vivo a las `10:45 a. m.` con Doble Alternativa para Zoom de 10 min (hoy lunes 3:00 p. m. o mañana martes 10:00 a. m. Perú) y le solicitó su WhatsApp para coordinar la sala.
+    *   *Supabase actualizado*: Lead reactivado de `cerrado_perdido` a `prospecto`. `next_action_date` programada para **hoy lunes 30 de noviembre a las 11:30 a. m.** (`2026-11-30T11:30:00`) para capturar el número de WhatsApp y agendar formalmente la cita.
+
 
 
 
