@@ -5877,6 +5877,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto la asistió en tiempo real para cambiar la divisa de recepción de PEN a USD, ingresar los $60 USD para cobro en efectivo por ventanilla y solicitar la captura del ticket con el código MTCN de 10 dígitos para validar el anticipo.
     *   *Supabase actualizado*: `next_action_date` programada para **hoy lunes 30 de noviembre a las 11:00 a. m.** (`2026-11-30T11:00:00`) para recibir comprobante MTCN y promover a `cerrado_ganado`.
 
+### 716. Seguimiento de Onboarding: Lily Esparza (30 de Noviembre de 2026 - 10:26 a. m.)
+*   **Acompañamiento Post-Venta y Doble Alternativa (Regla 1, Regla 3, Regla 7 y Regla 18)**:
+    *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, Plan 30 `$120 USD`, anticipo pagado, San Luis Potosí - México): tras visto azul del domingo, Alberto le despachó seguimiento con Doble Alternativa para sesión de onboarding de 10 min (hoy lunes 2:00 p. m. México / 3:00 p. m. Perú o mañana martes 9:00 a. m. México / 10:00 a. m. Perú) para revisar su plataforma montada (*Lily Esparza Fitness*) y dejarla lista para subir a sus alumnas.
+    *   *Supabase actualizado*: `next_action_date` programada para **hoy lunes 30 de noviembre a las 2:00 p. m.** (`2026-11-30T14:00:00`) para monitorear confirmación de horario.
+
 
 
 
