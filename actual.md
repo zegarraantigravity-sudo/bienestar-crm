@@ -5988,6 +5988,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Centro Médico San Pablo – Talara** (`38e20325-6df0-493c-8134-392d6caefec8`, `+51 972 892 615`, Piura, Perú, Plan 30 `S/ 400`): Alberto despachó **Toque 1** con propuesta clínica para pacientes ambulatorios, Doble Alternativa en horario oficial (martes 10:00 a. m. o 3:30 p. m. Perú) y solicitud de contacto. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
     *   **Anytime Fitness México - Juriquilla** (`a9725cfd-4f16-441f-a58b-fb2b004a54b9`, `+52 1 442 267 9403`, Querétaro, México, Plan 30 `$120 USD`): Alberto despachó **Toque 1** con propuesta B2B para socios (+1,300 videos, planes 28 días), Doble Alternativa en horario oficial (martes 9:00 a. m. o 2:30 p. m. MX) y solicitud de contacto. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
 
+### 736. Doble Despacho de Seguimiento: Fitsí Gym y Colega CDMX (30 de Noviembre de 2026 - 6:18 p. m.)
+*   **Cadena de 3 Toques + Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 14 y Regla 21)**:
+    *   **Fitsí Querétaro - Fitsí Gym** (`e8d369c4-b79a-491a-9b6f-6e83ab0c9fdc`, `+52 1 442 485 4326`, Querétaro, México, Plan 30 `$120 USD`): Alberto despachó **Toque 1** consultando la propuesta B2B con **Doble Alternativa** en horario oficial para Zoom mañana martes 01/12 a las 9:00 a. m. o 2:30 p. m. MX (10:00 a. m. o 3:30 p. m. Perú) y solicitud de contacto. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
+    *   **Colega Nutrición +52 1 55 1771 5492** (`6e413562-7a3d-484f-aaa0-eb32080f6be2`, Ciudad de México, Plan 30 `$120 USD`): Alberto despachó **Toque 2** consultando si revisó la propuesta clínica con **Doble Alternativa** en horario oficial (martes 9:30 a. m. o 2:30 p. m. hora CDMX) y consulta de nombre. *Supabase actualizado*: próxima acción para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
+
 
 
 
