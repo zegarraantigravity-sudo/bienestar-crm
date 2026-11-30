@@ -5915,6 +5915,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto aplicó de inmediato el protocolo obligatorio de la **Regla 12** (*Salida Elegante de Alto Estatus y Descompresión*), felicitándolo por su carrera universitaria, liberando el 100% de la presión financiera y dejando la puerta abierta para montar su marca al graduarse.
     *   *Supabase actualizado*: Lead pausado formalmente con `next_action_date: 2027-06-01T10:00:00`, blindando el pipeline activo de seguimientos vacíos y enfocando el tiempo en clientes con flujo de caja y pacientes activos.
 
+### 723. Coordinación de Onboarding con Asistente: Lily Esparza (30 de Noviembre de 2026 - 1:58 p. m.)
+*   **Acompañamiento Post-Venta e Inclusión de Equipo (Regla 1, Regla 3, Regla 7 y Regla 21)**:
+    *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, Plan 30 `$120 USD`, anticipo pagado, San Luis Potosí - México) se comunicó disculpándose por el fin de semana familiar y cita médica por gripe. Explicó que prefiere la inducción mañana martes por la mañana para que esté presente su asistente (llega 9:00 a. m. MX) para apoyarla con la parte tecnológica.
+    *   Alberto le respondió por audio aceptando de inmediato con calidez y empatía para coordinar la hora exacta de la sesión.
+    *   *Supabase actualizado*: `next_action_date` programada para **mañana martes 01 de diciembre a las 9:45 a. m. Perú** (`2026-12-01T09:45:00`) para monitorear la hora confirmada y ejecutar el onboarding (ventana ideal: 9:00 a. m. MX / 10:00 a. m. Perú).
+
 
 
 
