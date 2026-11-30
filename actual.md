@@ -5939,6 +5939,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto le despachó de inmediato propuesta clínica en primera persona (App de marca blanca con menús de 28 días, fotos reales y asistente virtual 24/7 sin colapsar WhatsApp) con **Doble Alternativa** para Zoom de 10 minutos (hoy lunes a las 4:30 p. m. o mañana martes a las 9:30 a. m. hora CDMX) y consulta de nombre para guardarlo en contactos.
     *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto`, Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`) según Regla 5.
 
+### 727. Admisión de Prospecto (WhatsApp): Coach / Equipo Entrenamiento León (30 de Noviembre de 2026 - 3:09 p. m.)
+*   **Prospección + Filtro Meta IA y Anclaje Humano de Alto Estatus (Regla 1, Regla 3, Regla 5, Regla 7 y Regla 14)**:
+    *   **Coach / Equipo Entrenamiento León** (`265811a4-a26e-45fe-b858-ece57984865d`, `+52 1 477 609 0275`, Centro de Entrenamiento / Coach Personal, León, Guanajuato - México): ante prospección en frío, bot de Meta IA en WhatsApp Business respondió enrutando el mensaje («Ya te conecté con nuestro equipo...»).
+    *   Alberto despachó anclaje humano en primera persona presentándose con su nombre oficial (`Alberto Zegarra`) y ofreciendo mostrar en 10 minutos por pantalla cómo se vería su propia App para sus alumnos una vez que el coach o encargado revise el chat.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`coach`), Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`) según Regla 5.
+
 
 
 
