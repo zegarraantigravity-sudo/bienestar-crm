@@ -5945,6 +5945,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto despachó anclaje humano en primera persona presentándose con su nombre oficial (`Alberto Zegarra`) y ofreciendo mostrar en 10 minutos por pantalla cómo se vería su propia App para sus alumnos una vez que el coach o encargado revise el chat.
     *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`coach`), Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`) según Regla 5.
 
+### 728. Montaje Oficial y Cierre Envolvente por Efecto Posesión: Coach Nidia (30 de Noviembre de 2026 - 3:18 p. m.)
+*   **Cierre Envolvente por Insumos + Efecto Posesión (Regla 1, Regla 3, Regla 8, Regla 11 y Regla 14)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, Monterrey - México, Plan 30 `$120 USD` | anticipo `$60 USD` / `$1,218.00 MXN` vía SPEI Western Union): Alberto culminó con éxito el montaje de su plataforma oficial en subdominio exclusivo (`https://coach-nidia.bienestarsinexcusas.site/`) integrando su logotipo de *Mujeres con Luz*, su paleta (blanco, rosa fucsia y dorado) y el catálogo de productos Herbalife México.
+    *   Alberto le compartió el enlace web en vivo para que lo explore desde su celular y solicitó el comprobante con los 10 dígitos del código MTCN de Western Union apenas se libere la transferencia bancaria.
+    *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **hoy lunes 30 de noviembre a las 6:00 p. m. Perú** (`2026-11-30T18:00:00`) para recibir el ticket MTCN y promover a `cerrado_ganado`.
+
 
 
 
