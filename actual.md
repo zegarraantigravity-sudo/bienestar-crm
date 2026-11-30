@@ -5998,6 +5998,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Equipo GET READY** (`6d910517-dc9c-4496-96d9-164b76d1f87e`, `+52 1 222 302 0760`, Puebla, México, Plan 30 `$120 USD`): Alberto despachó **Toque 3** (Ruptura Elegante) dejando el contacto en pausa y la puerta abierta si más adelante deciden digitalizar rutinas y dietas. *Supabase actualizado*: próxima acción en 24h para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
     *   **Flor Chileno** (`e90dd0ae-5fd1-4487-bdc3-3d42ad20c1dd`, `@nutricionistaflorchileno`, *AYUDA NUTRICIONAL*, Perú, Plan 30 `S/ 400`): Alberto despachó **Toque 3** (Ruptura Elegante) dejando el contacto en pausa sin quemar el lead si más adelante decide automatizar dietas de 28 días. *Supabase actualizado*: próxima acción en 24h para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`).
 
+### 738. Reagendamiento Flexible y Calibración Nocturna: Carla Meliza Guere (30 de Noviembre de 2026 - 6:35 p. m.)
+*   **Escucha Activa + Calibración de Horario (Regla 1, Regla 3, Regla 7, Regla 18 y Regla 21)**:
+    *   **Carla Meliza Guere** (`efe19b4a-1715-4d20-b20c-4a42ec1c2e0f`, `+51 929 913 913`, Running / Entrenadora, Perú, Plan 30 `S/ 400`): envió audio a las `6:26 p. m.` disculpándose por imprevisto en la calle para la cita de las `7:00 p. m.` y ofreciendo conectarse hoy a las 8:30 / 9:00 p. m. o mañana martes en la mañana.
+    *   Alberto respondió a las `6:28 p. m.` con total apertura y empatía, aceptando la ventana de hoy a las 8:30 / 9:00 p. m. o mañana en la mañana según su preferencia.
+    *   *Supabase actualizado*: Se mantiene en `cita_agendada` con próxima acción para **hoy lunes 30 de noviembre a las 8:15 p. m. Perú** (`2026-11-30T20:15:00`) para monitorear su confirmación y enviar enlace de Zoom.
+
 
 
 
