@@ -6021,6 +6021,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Alberto aplicó la **Regla 12** con salida elegante sin presión comercial, obsequiándole el código de prueba `NUT-FLC-3VNI` en `nutri-alberto` para que explore la plataforma con calma y cierre formal del lead para mantener limpio el pipeline.
     *   *Supabase actualizado*: Movida a `cerrado_perdido` (`no_fit_sin_alumnos`) con bitácora completa.
 
+### 742. Admisión de Prospecto Nocturno (WhatsApp): Colega Nutrición CDMX +52 1 55 2515 9356 (30 de Noviembre de 2026 - 10:13 p. m.)
+*   **Prospección Activa + Propuesta Clínica y Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 14, Regla 16 y Regla 21)**:
+    *   **Colega Nutrición +52 1 55 2515 9356** (`797c651a-9cec-494d-bf12-e571722d4fad`, Consultorio Nutricional, Ciudad de México - México): respondió al minuto (`10:11 p. m.`) con interés activo («Hola. Si, deseo ver muestra»).
+    *   Alberto despachó propuesta clínica en primera persona (sin IA ni video) enfocada en intercambios automáticos de platos respetando macros, asistente virtual 24/7 guiado por su criterio y App propia, con **Doble Alternativa** para Zoom mañana martes 01/12 a las 2:30 p. m. o 4:30 p. m. hora CDMX (3:30 p. m. o 5:30 p. m. Perú) y solicitud de nombre.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto`, Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana martes 01 de diciembre a las 10:30 a. m.** (`2026-12-01T10:30:00`) según Regla 5.
+
 
 
 
