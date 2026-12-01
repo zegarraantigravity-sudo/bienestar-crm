@@ -6093,6 +6093,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Katty Nutris** (`981fd227-38c6-49ba-bcd8-6dcb0990560c`, `+51 956 692 178`, Herbalife - Perú, Plan 30 `S/ 400`): Alberto despachó seguimiento cálido post-cierre de mes consultando su experiencia probando el código `NUT-FLC-7YBQ` y viendo sus productos Herbalife integrados en los menús de 28 días.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`).
 
+### 756. Reprogramación Anti-Saturación (Alma Sedano) + Toque 1 (Inka Challenge) (01 de Diciembre de 2026 - 4:52 p. m.)
+*   **Calibración de Lectura + Cadena de 3 Toques (Regla 1, Regla 3, Regla 5, Regla 8 y Regla 21)**:
+    *   **Alma Sedano** (`28b59b32-b8d8-475d-80f3-473bf19f317e`, `+52 1 477 670 9072`, León - México, Plan 30 `$120 USD`): al verificarse doble check gris en el reenvío de accesos de ayer (`2:46 p. m.`), se evita presionar hoy y se reprograma el seguimiento para el **jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
+    *   **Inka Challenge** (`5b6a07d5-d5db-4e2a-a0ad-02ea4b4c076f`, `+51 948 319 437`, Centro Funcional + Nutrición - Perú, Plan 80 `S/ 700`): Alberto despachó **Toque 1** con propuesta B2B de App oficial y **Doble Alternativa** para Zoom mañana miércoles 02/12 a las 10:00 a. m. o 3:30 p. m. hora Perú, solicitando nombre de contacto. *Supabase actualizado*: próxima acción para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`).
+
 
 
 
