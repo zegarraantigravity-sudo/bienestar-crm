@@ -6042,6 +6042,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Equipo Pronokal Perú** (`6f1696c8-ee67-46ed-b807-ff59e4b4d114`, `+51 973 735 239`, Clínica / Tratamiento Nutricional, Perú): prospección de las `9:50 a. m.` activó bienvenida automática (`9:57 a. m.`). Alberto despachó propuesta B2B en primera persona (sin IA ni video) enfocada en su propia App con logo oficial integrando sus productos y protocolos en planes de 28 días + asistente virtual 24/7, aplicando **Doble Alternativa** para Zoom hoy martes 01/12 a las 3:30 p. m. o 5:00 p. m. hora Perú y consulta de contacto.
     *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`nutricionista`), Plan 80 (`S/ 700`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) según Regla 5.
 
+### 746. Admisión de Prospecto (WhatsApp): Nutrióloga Aidee Lara (01 de Diciembre de 2026 - 10:44 a. m.)
+*   **Prospección Clínica + Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 14, Regla 16 y Regla 21)**:
+    *   **Nutrióloga Aidee Lara** (`dfdb8a48-c1f4-437f-92ee-1ca04bd629f6`, `+52 1 55 2909 6582`, Consultorio Nutricional, Ciudad de México - México): prospección de las `10:21 a. m.` disparó bienvenida automática identificando su nombre y catálogo. Alberto despachó propuesta clínica en primera persona (sin IA ni video) atacando los 3 dolores reales (menús 28 días con fotos e intercambios, asistente virtual 24/7 y App propia) con **Doble Alternativa** para Zoom hoy martes 01/12 a las 2:00 p. m. o 4:30 p. m. hora CDMX.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`nutricionista`), Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) según Regla 5.
+
 
 
 
