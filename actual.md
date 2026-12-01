@@ -6083,6 +6083,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Cristina / Instituto de Salud Integrativa** (`a319abbd-e8ee-4a42-b80e-afa26b3ebef1`, Perú, Plan 30 `S/ 400`): Alberto despachó **Toque 1** personalizado a sus especialidades clínicas (resistencia a la insulina, salud digestiva y hormonal) con **Doble Alternativa** para Zoom mañana miércoles 02/12 a las 10:00 a. m. o 3:30 p. m. hora Perú.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`).
 
+### 754. Reactivación Cierre Envolvente por Insumos: Rómulo e Isabel (01 de Diciembre de 2026 - 4:37 p. m.)
+*   **Cierre Envolvente por Insumos + Reto de Enero (Regla 1, Regla 3, Regla 8 y Regla 14)**:
+    *   **Rómulo e Isabel** (`0866afc0-60c6-4dbc-a50a-9df4d1897c18`, `+591 69210829`, Santa Cruz - Bolivia, Plan 30 `$120 USD`): Alberto despachó reactivación de inicio de diciembre solicitando su logotipo, 2 colores principales y un par de fotos para ir diseñando su propia App rumbo al Reto de Enero sin ningún compromiso de pago todavía.
+    *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para el **jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
+
 
 
 
