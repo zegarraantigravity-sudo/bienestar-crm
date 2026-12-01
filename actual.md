@@ -6052,6 +6052,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach Luis Gonz** (`2160789f-ea92-4283-b6f3-45f8ae0b839c`, `+51 941 797 793`, Perú, Plan 30 `S/ 400`): Alberto despachó **Toque 1** por WhatsApp con **Doble Alternativa** en horario oficial para agendar su Zoom demostrativo hoy martes 01/12 a las 3:30 p. m. o 5:00 p. m. hora Perú.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`).
 
+### 748. Admisión de Prospecto B2B (WhatsApp): Tribu Hybrid Center (01 de Diciembre de 2026 - 3:25 p. m.)
+*   **Prospección Fitness + Cruce de Horario y Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 14 y Regla 21)**:
+    *   **Equipo Tribu Hybrid Center** (`+52 1 722 836 6591`, Toluca de Lerdo, Estado de México - México, `gimnasio`): prospección de las `3:22 p. m.` activó bienvenida automática. Tras auditar su horario de atención (`6:00-10:00` y `18:00-21:00`), Alberto despachó propuesta B2B en primera persona (App con +1,300 videos, QR en centro, planes 28 días y asistente 24/7) con **Doble Alternativa** antes de su turno de tarde: hoy martes 01/12 a las 3:30 p. m. o 4:30 p. m. hora México (`4:30` o `5:30 p. m. Perú`), solicitando contacto.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`gimnasio`), Plan 80 Internacional (`$210 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) según Regla 5.
+
 
 
 
