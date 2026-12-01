@@ -6032,6 +6032,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`, Monterrey - México, Plan 30 `$120 USD`): Alberto despachó toque matutino enfocado 100% en su proyecto y experiencia visual con su plataforma oficial (`https://coach-nidia.bienestarsinexcusas.site/`), consultando si ve todo OK con su logo, colores y productos Herbalife para dejarla lista y empezar, sin presionar por el cobro.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`).
 
+### 744. Coordinación Matutina de Onboarding: Lily Esparza (01 de Diciembre de 2026 - 9:55 a. m.)
+*   **Acompañamiento Post-Venta + Doble Alternativa Exacta (Regla 1, Regla 3 y Regla 21)**:
+    *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, `+52 1 444 819 9663`, San Luis Potosí - México, `cerrado_ganado`): Alberto despachó saludo matutino consultando su recuperación de la gripe y proponiendo **Doble Alternativa** para ejecutar su inducción de 15 min junto a su asistente hoy martes a las **9:15 a. m. o 9:30 a. m. hora México** (`10:15` o `10:30 a. m. Perú`).
+    *   *Supabase actualizado*: Bitácora actualizada en `cerrado_ganado` y próxima acción para **hoy martes 01 de diciembre a las 10:10 a. m. Perú** (`2026-12-01T10:10:00`).
+
 
 
 
