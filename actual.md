@@ -6114,6 +6114,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Se reforzaron `AGENTS.md` y `GEMINI.md` en la **Regla 18** prohibiendo terminantemente redactar borradores en listas o usar frases genéricas falsas (*«¿pudiste revisar los detalles?»*) sin leer primero el `timeline` completo y verificar el último mensaje real (incluyendo visto azul vs. gris).
     *   Se implementó el subcomando `node scripts/crm.js context <nombre_o_telefono>` en `scripts/crm.js` para consultar al instante el estado, `next_action` y los últimos 3 hitos del `timeline` antes de sugerir cualquier mensaje.
 
+### 760. Seguimiento Calibrado por Visto Azul: Clara Hoyos (01 de Diciembre de 2026 - 5:27 p. m.)
+*   **Auditoría Visual + Doble Alternativa Oficial (Regla 1, Regla 3, Regla 18 y Regla 21)**:
+    *   **Clara Hoyos** (`76e09f7f-9641-41b0-a1e3-ed7ac8d95a4e`, `@clarahoyos.bienestar`, *La Casita de la Nutrición*, Perú, Plan 30 `S/ 400`): tras visto azul en el mensaje de ayer (`4:20 p. m.`), Alberto despachó toque corto validando su carga de reuniones y ofreciendo Doble Alternativa para Zoom mañana miércoles 02/12 o jueves 03/12 (`10:00 a. m.` o `3:30 p. m.` Perú).
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`).
+
 
 
 
