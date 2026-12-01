@@ -6078,6 +6078,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Equipo Quetzport** (`+52 1 777 130 1608`, México, `coach`): prospección de las `3:30 p. m.` disparó bienvenida automática (`3:45 p. m.`). Alberto despachó propuesta en primera persona (App oficial con +1,300 videos, dietas 28 días con intercambios y asistente 24/7 sin IA) con **Doble Alternativa** para Zoom mañana miércoles 02/12 a las 9:00 a. m. o 2:30 p. m. hora México, solicitando contacto.
     *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`coach`), Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) según Regla 5.
 
+### 753. Seguimiento Toque 1 (WhatsApp): Cristina - Instituto de Salud Integrativa (01 de Diciembre de 2026 - 4:20 p. m.)
+*   **Cadena de 3 Toques + Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 14 y Regla 21)**:
+    *   **Cristina / Instituto de Salud Integrativa** (`a319abbd-e8ee-4a42-b80e-afa26b3ebef1`, Perú, Plan 30 `S/ 400`): Alberto despachó **Toque 1** personalizado a sus especialidades clínicas (resistencia a la insulina, salud digestiva y hormonal) con **Doble Alternativa** para Zoom mañana miércoles 02/12 a las 10:00 a. m. o 3:30 p. m. hora Perú.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`).
+
 
 
 
