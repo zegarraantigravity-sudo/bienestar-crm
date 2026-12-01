@@ -6037,6 +6037,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, `+52 1 444 819 9663`, San Luis Potosí - México, `cerrado_ganado`): Alberto despachó saludo matutino consultando su recuperación de la gripe y proponiendo **Doble Alternativa** para ejecutar su inducción de 15 min junto a su asistente hoy martes a las **9:15 a. m. o 9:30 a. m. hora México** (`10:15` o `10:30 a. m. Perú`).
     *   *Supabase actualizado*: Bitácora actualizada en `cerrado_ganado` y próxima acción para **hoy martes 01 de diciembre a las 10:10 a. m. Perú** (`2026-12-01T10:10:00`).
 
+### 745. Admisión de Prospecto B2B (WhatsApp): Equipo Pronokal Perú (01 de Diciembre de 2026 - 10:28 a. m.)
+*   **Prospección Clínica con Productos + Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 12, Regla 14 y Regla 21)**:
+    *   **Equipo Pronokal Perú** (`6f1696c8-ee67-46ed-b807-ff59e4b4d114`, `+51 973 735 239`, Clínica / Tratamiento Nutricional, Perú): prospección de las `9:50 a. m.` activó bienvenida automática (`9:57 a. m.`). Alberto despachó propuesta B2B en primera persona (sin IA ni video) enfocada en su propia App con logo oficial integrando sus productos y protocolos en planes de 28 días + asistente virtual 24/7, aplicando **Doble Alternativa** para Zoom hoy martes 01/12 a las 3:30 p. m. o 5:00 p. m. hora Perú y consulta de contacto.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`nutricionista`), Plan 80 (`S/ 700`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) según Regla 5.
+
 
 
 
