@@ -6109,6 +6109,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición `+52 1 55 2149 8334`** (`0137fa66-1557-43d9-a1ba-d15b94d6887f`, CDMX, Plan 30 `$120 USD`): tras visto azul en su mensaje inicial de ayer (`3:03 p. m.`), Alberto despachó **Toque 1** retomando su «Sí» y ofreciendo Zoom mañana miércoles `9:00 a. m.` o `2:30 p. m.` hora CDMX. Próxima acción: **mañana miércoles 02/12 a las 10:30 a. m.** (`2026-12-02T10:30:00`).
     *   **Colega Nutrición `+52 1 55 2515 9356`** (`797c651a-9cec-494d-bf12-e571722d4fad`, CDMX, Plan 30 `$120 USD`): tras visto azul en el mensaje de anoche (`10:13 p. m.`), Alberto despachó **Toque 1** retomando su solicitud de muestra de intercambios y ofreciendo Zoom mañana miércoles `9:30 a. m.` o `4:00 p. m.` hora CDMX. Próxima acción: **mañana miércoles 02/12 a las 10:30 a. m.** (`2026-12-02T10:30:00`).
 
+### 759. Blindaje Operativo Regla 18 y Regla 20 + Comando `crm.js context` (01 de Diciembre de 2026 - 5:20 p. m.)
+*   **Candado Anti-Fantasía y Auditoría Pre-Mensaje (Regla 1, Regla 3, Regla 18 y Regla 20)**:
+    *   Se reforzaron `AGENTS.md` y `GEMINI.md` en la **Regla 18** prohibiendo terminantemente redactar borradores en listas o usar frases genéricas falsas (*«¿pudiste revisar los detalles?»*) sin leer primero el `timeline` completo y verificar el último mensaje real (incluyendo visto azul vs. gris).
+    *   Se implementó el subcomando `node scripts/crm.js context <nombre_o_telefono>` en `scripts/crm.js` para consultar al instante el estado, `next_action` y los últimos 3 hitos del `timeline` antes de sugerir cualquier mensaje.
+
 
 
 

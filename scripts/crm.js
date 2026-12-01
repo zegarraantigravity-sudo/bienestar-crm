@@ -19,6 +19,31 @@ async function main() {
     return;
   }
 
+  if (command === 'context') {
+    const query = args[1] || '';
+    const encoded = encodeURIComponent(query);
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/leads?or=(contact_name.ilike.*${encoded}*,phone.ilike.*${encoded}*)&select=id,contact_name,business_name,phone,status,last_interaction,notes`, { headers });
+    const leads = await res.json();
+    const formatted = leads.map(l => {
+      let notes = {};
+      try { notes = typeof l.notes === 'string' && l.notes.startsWith('{') ? JSON.parse(l.notes) : (l.notes || {}); } catch (e) {}
+      const timeline = Array.isArray(notes.timeline) ? notes.timeline.slice(0, 3) : [];
+      return {
+        id: l.id,
+        contact_name: l.contact_name,
+        business_name: l.business_name,
+        phone: l.phone,
+        status: l.status,
+        last_interaction: l.last_interaction,
+        next_action: notes.next_action || null,
+        next_action_date: notes.next_action_date || null,
+        recent_timeline: timeline
+      };
+    });
+    console.log(JSON.stringify(formatted, null, 2));
+    return;
+  }
+
   if (command === 'update') {
     const query = args[1] || '';
     const getRes = await fetch(`${SUPABASE_URL}/rest/v1/leads?contact_name=ilike.*${encodeURIComponent(query)}*&select=*`, { headers });
