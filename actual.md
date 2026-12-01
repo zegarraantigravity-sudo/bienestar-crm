@@ -6047,6 +6047,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Nutrióloga Aidee Lara** (`dfdb8a48-c1f4-437f-92ee-1ca04bd629f6`, `+52 1 55 2909 6582`, Consultorio Nutricional, Ciudad de México - México): prospección de las `10:21 a. m.` disparó bienvenida automática identificando su nombre y catálogo. Alberto despachó propuesta clínica en primera persona (sin IA ni video) atacando los 3 dolores reales (menús 28 días con fotos e intercambios, asistente virtual 24/7 y App propia) con **Doble Alternativa** para Zoom hoy martes 01/12 a las 2:00 p. m. o 4:30 p. m. hora CDMX.
     *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`nutricionista`), Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) según Regla 5.
 
+### 747. Seguimiento Toque 1 (WhatsApp): Coach Luis Gonz (01 de Diciembre de 2026 - 10:50 a. m.)
+*   **Cadena de 3 Toques + Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 14 y Regla 21)**:
+    *   **Coach Luis Gonz** (`2160789f-ea92-4283-b6f3-45f8ae0b839c`, `+51 941 797 793`, Perú, Plan 30 `S/ 400`): Alberto despachó **Toque 1** por WhatsApp con **Doble Alternativa** en horario oficial para agendar su Zoom demostrativo hoy martes 01/12 a las 3:30 p. m. o 5:00 p. m. hora Perú.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`).
+
 
 
 
