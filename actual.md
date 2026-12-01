@@ -6062,6 +6062,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Gerencia Anytime Fitness Plaza Cedros** (`+52 1 771 285 2286`, México, `gimnasio` 24h): prospección de las `3:26 p. m.` activó bienvenida automática. Alberto despachó propuesta B2B en primera persona (App oficial con +1,300 videos, QR en máquinas, planes 28 días con intercambios y asistente 24/7) con **Doble Alternativa** para Zoom hoy martes 01/12 a las 4:00 p. m. o mañana miércoles 02/12 a las 9:00 a. m. hora México, solicitando contacto.
     *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`gimnasio`), Plan 80 Internacional (`$210 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) según Regla 5.
 
+### 750. Admisión de Prospecto (WhatsApp): Coach Kev Rodriguez - THE FKN DRAGONS (01 de Diciembre de 2026 - 3:50 p. m.)
+*   **Prospección + Enrutamiento Meta IA y Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 14 y Regla 21)**:
+    *   **Coach Kev Rodriguez** (`+52 1 775 191 3016`, *THE FKN DRAGONS by Kev Rodriguez*, México, `coach`): prospección de las `3:29 p. m.` activó asistente Meta IA consultando si pasaba la propuesta para que la valore el coach. Alberto confirmó el pase directo a Kev en primera persona dejando propuesta de App propia (+1,300 videos, dietas 28 días con intercambios y asistente 24/7) y **Doble Alternativa** para Zoom hoy martes 01/12 a las 4:30 p. m. o mañana miércoles 02/12 a las 9:30 a. m. hora México.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`coach`), Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) según Regla 5.
+
 
 
 
