@@ -6139,6 +6139,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dirección / Nutrición San Pablo Talara** (`38e20325-6df0-493c-8134-392d6caefec8`, `+51 972 892 615`, Piura, Perú, Plan 30 `S/ 400`): tras verificar 2 vistos azules (sábado `4:09 p. m.` y Toque 1 lunes `6:01 p. m.`), Alberto despachó **Toque 2** aplicando Cierre de Sinceridad con Doble Alternativa para Zoom mañana miércoles 02/12 (`10:00 a. m.` o `3:30 p. m.` Perú).
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`).
 
+### 765. Toque 2 (Cierre de Sinceridad): Anytime Fitness Juriquilla (01 de Diciembre de 2026 - 6:12 p. m.)
+*   **Auditoría Visual + Cierre de Sinceridad (Regla 1, Regla 3, Regla 5, Regla 18 y Regla 21)**:
+    *   **Gerencia Anytime Fitness Juriquilla** (`a9725cfd-4f16-441f-a58b-fb2b004a54b9`, `+52 1 442 267 9403`, Querétaro, México, Plan 30 `$120 USD`): tras verificar 2 vistos azules (sábado `7:23 p. m.` y Toque 1 lunes `6:02 p. m.`), Alberto despachó **Toque 2** aplicando Cierre de Sinceridad con Doble Alternativa para Zoom mañana miércoles 02/12 (`9:00 a. m.` o `2:30 p. m.` hora México).
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`).
+
 
 
 
