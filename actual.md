@@ -6174,6 +6174,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Jorge Quintana** (`52bf975c-efba-4d93-bf20-b3f82cc048eb`, `+52 1 777 439 3088`, Cuernavaca - México): aclaró ser **Coach Sistémico y constelador familiar** (ajeno a nutrición y fitness) y consultó el costo del programa/aplicación. Alberto le aclaró con total honestidad y altura que su sistema interno de búsqueda no se vende y que la App móvil es exclusiva para nutriólogos, entrenadores físicos y gimnasios.
     *   *Supabase actualizado*: Movido formalmente a `cerrado_perdido` (`no_fit_rubro_ajeno`).
 
+### 772. Admisión de Prospecto Matutino (WhatsApp): Colega Nutrición CDMX +52 1 55 3228 5589 (02 de Diciembre de 2026 - 10:09 a. m.)
+*   **Prospección Activa + 3 Dolores y Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 14, Regla 16 y Regla 21)**:
+    *   **Colega Nutrición `+52 1 55 3228 5589`** (Consultorio Nutricional, Ciudad de México - México): respondió `"a ver"` a las `6:18 a. m.` tras prospección de anoche (`10:20 p. m.`). Alberto despachó propuesta clínica en primera persona (sin IA ni video) atacando los 3 dolores reales (menús 28 días con fotos e intercambios, asistente virtual 24/7 y App propia) con **Doble Alternativa** para Zoom hoy miércoles 02/12 a las 9:15 a. m. o 2:30 p. m. hora CDMX, solicitando su nombre.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`nutricionista`), Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`) según Regla 5.
+
 
 
 
