@@ -6251,6 +6251,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega +52 1 55 1771 5492** (`6e413562-7a3d-484f-aaa0-eb32080f6be2`): tras confirmar visto azul y silencio absoluto luego del Toque 3 (Ruptura Elegante) enviado ayer `01/12` (`4:57 p. m.`), se cerró formalmente el lead sin enviar mensajes adicionales.
     *   *Supabase actualizado*: Movido a `cerrado_perdido` (`sin_respuesta_tras_3_toques`).
 
+### 787. Cierre de Plan 80/200 y Pago Hoy tras Zoom + Admin: Coach Nidia (02 de Diciembre de 2026 - 4:45 p. m.)
+*   **Upgrade Comercial + Doble Alternativa Financiera (Regla 1, Regla 3, Regla 9 y Regla 11)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`): ejecutó Zoom hoy `02/12` (corte por batería de Nidia), recibió credenciales de Administradora (`COACH NIDIA` / `FYQ44U`) y explicó interés en **100 planes** para sus alumnas de academia. Alberto cotizó **Plan 80 (`$210 USD`)** vs **Plan 200 (`$360 USD`)** con promo de **45 días** (30 + 15 regalo) y cerró con Doble Alternativa para confirmar plan y envío Western Union hoy (**50%** o **100%**).
+    *   *Supabase actualizado*: Avanzada a `presentacion_realizada` y próxima acción programada para **hoy miércoles 02 de diciembre a las 7:00 p. m. Perú** (`2026-12-02T19:00:00`).
+
 
 
 
