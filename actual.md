@@ -6256,6 +6256,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`): ejecutó Zoom hoy `02/12` (corte por batería de Nidia), recibió credenciales de Administradora (`COACH NIDIA` / `FYQ44U`) y explicó interés en **100 planes** para sus alumnas de academia. Alberto cotizó **Plan 80 (`$210 USD`)** vs **Plan 200 (`$360 USD`)** con promo de **45 días** (30 + 15 regalo) y cerró con Doble Alternativa para confirmar plan y envío Western Union hoy (**50%** o **100%**).
     *   *Supabase actualizado*: Avanzada a `presentacion_realizada` y próxima acción programada para **hoy miércoles 02 de diciembre a las 7:00 p. m. Perú** (`2026-12-02T19:00:00`).
 
+### 788. Zoom Realizado + Código NUT-FLC-DOKN + Cotización USD: Christian Andrade (02 de Diciembre de 2026 - 6:12 p. m.)
+*   **Presentación Post-Zoom + Cotización Oficial USD (Regla 1, Regla 3, Regla 9, Regla 15 y Regla 16)**:
+    *   **Christian Andrade** (`31a77cee-8d59-48ed-a9f9-073128ee6e83`, `+52 1 222 200 4306`, `#lateral` / Gimnasio): ejecutó Zoom hoy `02/12` con excelente recepción. Alberto le entregó acceso de prueba `NUT-FLC-DOKN` (`nutri-alberto`) y su cotización formal en dólares (`cotizaciones/Cotizacion_Christian_Andrade.docx`, sin mención de "IA") con miras a arrancar en enero.
+    *   *Supabase actualizado*: Avanzado a `presentacion_realizada` y próxima acción programada para el **viernes 04 de diciembre a las 10:30 a. m.** (`2026-12-04T10:30:00`).
+
 
 
 
