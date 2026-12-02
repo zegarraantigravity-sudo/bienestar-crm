@@ -6189,6 +6189,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, `+52 1 444 819 9663`, San Luis Potosí - México, `cerrado_ganado`): informó a las `9:38 a. m.` seguir delicada por influenza y pidió mover su capacitación para mañana **jueves 03 de diciembre**. Alberto validó su reposo vía audios (`9:47 a. m.` y posterior), acordando realizar la inducción sencilla mañana junto a su asistente y solicitando confirmar la hora exacta con anticipación (noche de hoy o mañana bien temprano).
     *   *Supabase actualizado*: Bitácora actualizada en `cerrado_ganado` y próxima acción para **mañana jueves 03 de diciembre a las 9:45 a. m. Perú** (`2026-12-03T09:45:00`) para recibir hora, capacitar y cobrar el 50% restante.
 
+### 775. Seguimiento de Prueba (`COA-FLC-L6DZ`) y Cierre Admin/Western Union: Coach Nidia (02 de Diciembre de 2026 - 10:34 a. m.)
+*   **Auditoría Visual + Cierre Envolvente por Efecto Posesión (Regla 1, Regla 3, Regla 8, Regla 18 y Regla 21)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`, Monterrey - México, Plan 30 `$120 USD`): ayer martes instaló su PWA y recibió el código `COA-FLC-L6DZ` con guía en audio (vistos azules). Hoy miércoles `02/12` Alberto despachó toque cálido consultando su experiencia con la prueba y los productos Herbalife, validación final de su página, avance en Western Union (`$60 USD`) y **Doble Alternativa** para Zoom de Admin hoy (`2:30 p. m.` o `4:30 p. m.` hora México).
+    *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **hoy miércoles 02 de diciembre a las 3:30 p. m. Perú** (`2026-12-02T15:30:00`).
+
 
 
 
