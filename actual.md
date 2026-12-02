@@ -6236,6 +6236,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Luis Gonz** (`2160789f-ea92-4283-b6f3-45f8ae0b839c`, `+51 941 797 793`, `Coach Luis Gonz`): tras Toque 1 de ayer en doble check gris, Alberto despachó **Toque 2** corto retomando el pase desde Messenger con Doble Alternativa para **hoy miércoles 02/12 a las 6:00 p. m.** o **mañana jueves 03/12 a las 9:00 a. m. hora Perú**.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
 
+### 784. Toque 1 Clínico: Aidee Lara (02 de Diciembre de 2026 - 3:06 p. m.)
+*   **Auditoría Visual + Doble Alternativa (Regla 1, Regla 3, Regla 16, Regla 18 y Regla 21)**:
+    *   **Aidee Lara** (`dfdb8a48-c1f4-437f-92ee-1ca04bd629f6`, `+52 1 55 2909 6582`, CDMX): tras mensaje inicial de ayer en doble check gris, Alberto despachó **Toque 1** corto destacando App propia, menús de 28 días sin PDF y asistente virtual 24/7 con Doble Alternativa para **hoy miércoles 02/12 a las 5:00 p. m. CDMX (`6:00 p. m. Perú`)** o **mañana jueves 03/12 a las 2:30 p. m. CDMX (`3:30 p. m. Perú`)**.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
+
 
 
 
