@@ -6261,6 +6261,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Christian Andrade** (`31a77cee-8d59-48ed-a9f9-073128ee6e83`, `+52 1 222 200 4306`, `#lateral` / Gimnasio): ejecutó Zoom hoy `02/12` con excelente recepción. Alberto le entregó acceso de prueba `NUT-FLC-DOKN` (`nutri-alberto`) y su cotización formal en dólares (`cotizaciones/Cotizacion_Christian_Andrade.docx`, sin mención de "IA") con miras a arrancar en enero.
     *   *Supabase actualizado*: Avanzado a `presentacion_realizada` y próxima acción programada para el **viernes 04 de diciembre a las 10:30 a. m.** (`2026-12-04T10:30:00`).
 
+### 789. Mensaje Nocturno Programado (Cero Desesperación): Coach Nidia (02 de Diciembre de 2026 - 6:52 p. m.)
+*   **Timing de Cobro y Cero Desesperación (Regla 1, Regla 3 y Regla 8)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`): tras verificar que su mensaje de las `4:35 p. m.` seguía en doble check gris, Alberto evitó apresurarse y dejó programado un toque nocturno (`8:30 p. m. Perú / 7:30 p. m. MX`) para confirmar **Plan 80 vs Plan 200** y apartado con **50% o 100%**.
+    *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
+
 
 
 
