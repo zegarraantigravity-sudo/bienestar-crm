@@ -6164,6 +6164,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Jorge Quintana** (`+52 1 777 439 3088`, Coach Personal, Cuernavaca - México): respondió a la prospección nocturna con guardia alta (*«Hola. Cómo tienes mi número?»*). Alberto aplicó postura de alto estatus sin disculparse, explicando la obtención pública de su contacto de entrenamiento en redes y pivotando directo a propuesta de App marca blanca (+1,300 videos y dietas 28 días automáticas) con **Doble Alternativa** para Zoom mañana miércoles 02/12 a las 9:30 a. m. o 3:00 p. m. hora México.
     *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`coach`), Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) según Regla 5.
 
+### 770. Admisión de Prospecto Nocturno (WhatsApp): Colega Nutrición CDMX +52 1 55 3340 4267 (01 de Diciembre de 2026 - 10:38 p. m.)
+*   **Prospección Activa + 3 Dolores y Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 14, Regla 16 y Regla 21)**:
+    *   **Colega Nutrición `+52 1 55 3340 4267`** (Consultorio Nutricional, Ciudad de México - México): respondió «A ver» a las `10:32 p. m.` tras prospección de las `10:25 p. m.`. Alberto despachó propuesta clínica en primera persona (sin IA ni video) atacando los 3 dolores reales (menús 28 días con fotos e intercambios, asistente virtual 24/7 y App propia) con **Doble Alternativa** para Zoom mañana miércoles 02/12 a las 9:00 a. m. o 2:00 p. m. hora CDMX, solicitando su nombre.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`nutricionista`), Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) según Regla 5.
+
 
 
 
