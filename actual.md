@@ -6194,6 +6194,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`, Monterrey - México, Plan 30 `$120 USD`): ayer martes instaló su PWA y recibió el código `COA-FLC-L6DZ` con guía en audio (vistos azules). Hoy miércoles `02/12` Alberto despachó toque cálido consultando su experiencia con la prueba y los productos Herbalife, validación final de su página, avance en Western Union (`$60 USD`) y **Doble Alternativa** para Zoom de Admin hoy (`2:30 p. m.` o `4:30 p. m.` hora México).
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **hoy miércoles 02 de diciembre a las 3:30 p. m. Perú** (`2026-12-02T15:30:00`).
 
+### 776. Cita de Zoom Sellada para Hoy (Admin + Cierre $60 USD): Coach Nidia (02 de Diciembre de 2026 - 10:42 a. m.)
+*   **Cierre por Conclusión + Hoyo de 90 Min con Christian Andrade (Regla 1, Regla 3 y Regla 21)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`, Monterrey - México, Plan 30 `$120 USD`): respondió en vivo a las `10:40 a. m.` (*«Yo ni se me complico pero vamos hacerlo juntos / 230»*), fijando Zoom **hoy miércoles 02/12 a las 2:30 p. m. hora México (`3:30 p. m. hora Perú`)**.
+    *   Alberto selló la cita de inmediato avisando envío de enlace 15 minutos antes (`2:15 p. m. MX` / `3:15 p. m. Perú`).
+    *   *Supabase actualizado*: Promovida a `cita_agendada` y próxima acción para **hoy miércoles 02 de diciembre a las 3:15 p. m. Perú** (`2026-12-02T15:15:00`).
+
 
 
 
