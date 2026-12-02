@@ -6231,6 +6231,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Clara Hoyos** (`76e09f7f-9641-41b0-a1e3-ed7ac8d95a4e`, `@clarahoyos.bienestar`, `La Casita de la Nutrición`): acumuló 2 toques previos en visto azul (`30/11` y `01/12`) sin respuesta tras su 👍 del sábado. Alberto despachó **Toque 3 (Ruptura Elegante)** cerrando el seguimiento con alto estatus y dejando gancho binario (`"SÍ"`) para coordinar mañana jueves.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada en 24h para **mañana jueves 03 de diciembre a las 2:45 p. m.** (`2026-12-03T14:45:00`) — si persiste silencio, mover a `cerrado_perdido`.
 
+### 783. Toque 2 por WhatsApp: Luis Gonz (02 de Diciembre de 2026 - 3:03 p. m.)
+*   **Auditoría Visual + Doble Alternativa (Regla 1, Regla 3, Regla 18 y Regla 21)**:
+    *   **Luis Gonz** (`2160789f-ea92-4283-b6f3-45f8ae0b839c`, `+51 941 797 793`, `Coach Luis Gonz`): tras Toque 1 de ayer en doble check gris, Alberto despachó **Toque 2** corto retomando el pase desde Messenger con Doble Alternativa para **hoy miércoles 02/12 a las 6:00 p. m.** o **mañana jueves 03/12 a las 9:00 a. m. hora Perú**.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
+
 
 
 
