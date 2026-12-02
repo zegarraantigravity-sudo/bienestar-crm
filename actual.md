@@ -6246,6 +6246,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Bety Centeno** (`87df32a8-d96e-4da8-bbd5-201bdf28ac1d`, `+52 1 55 3131 7321`, CDMX): tras envío inicial de anoche (`10:19 p. m.` fuera de horario) en doble check gris, Alberto despachó **Toque 1** corto enfocado en salud digestiva y hormonal con Doble Alternativa dentro de su jornada: **hoy miércoles 02/12 a las 5:00 p. m. CDMX (`6:00 p. m. Perú`)** o **mañana jueves 03/12 a las 2:30 p. m. CDMX (`3:30 p. m. Perú`)**.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
 
+### 786. Cierre por Silencio Post-Toque 3: Colega +52 1 55 1771 5492 (02 de Diciembre de 2026 - 3:32 p. m.)
+*   **Limpieza de Pipeline (Regla 1, Regla 3, Regla 5 y Regla 17)**:
+    *   **Colega +52 1 55 1771 5492** (`6e413562-7a3d-484f-aaa0-eb32080f6be2`): tras confirmar visto azul y silencio absoluto luego del Toque 3 (Ruptura Elegante) enviado ayer `01/12` (`4:57 p. m.`), se cerró formalmente el lead sin enviar mensajes adicionales.
+    *   *Supabase actualizado*: Movido a `cerrado_perdido` (`sin_respuesta_tras_3_toques`).
+
 
 
 
