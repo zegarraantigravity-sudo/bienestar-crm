@@ -6154,6 +6154,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach / Equipo Entrenamiento León** (`265811a4-a26e-45fe-b858-ece57984865d`, `+52 1 477 609 0275`, León - México, Plan 30 `$120 USD`): tras verificar anclaje humano de ayer (`3:09 p. m.`) en doble check gris, Alberto despachó **Toque 1** con Doble Alternativa para Zoom mañana miércoles 02/12 (`9:00 a. m.` o `2:30 p. m.` MX).
     *   **Calibración de Cierre:** Se reprograman para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) los monitoreos de **Coach León**, **Jorge Luis Becerra** (`4cd9d6c1-f71b-4948-932a-d1c25db08b12`) y **Coach Kev Rodriguez** (`cea96e61-97ef-4761-879d-e84e956c5198`), dejando el bloque del martes 01/12 en cero pendientes activos.
 
+### 768. Admisión de Prospecto Nocturno (WhatsApp): Nutrióloga Bety Centeno (01 de Diciembre de 2026 - 10:19 p. m.)
+*   **Prospección Clínica + Cruce de Horario y Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 14, Regla 16 y Regla 21)**:
+    *   **Nutrióloga Bety Centeno** (`+52 1 55 3131 7321`, Consultorio Nutricional, Ciudad de México - México, salud digestiva/metabólica/hormonal femenina, horario L-S `10:00 a. m. - 6:00 p. m.`): prospección de las `10:17 p. m.` disparó respuesta fuera de horario. Alberto despachó propuesta clínica en primera persona (sin IA ni video) con **Doble Alternativa** dentro de su jornada: mañana miércoles 02/12 a las 2:30 p. m. o 5:00 p. m. hora CDMX (`3:30` o `6:00 p. m. Perú`).
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`nutricionista`), Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) según Regla 5.
+
 
 
 
