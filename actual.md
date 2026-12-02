@@ -6179,6 +6179,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición `+52 1 55 3228 5589`** (Consultorio Nutricional, Ciudad de México - México): respondió `"a ver"` a las `6:18 a. m.` tras prospección de anoche (`10:20 p. m.`). Alberto despachó propuesta clínica en primera persona (sin IA ni video) atacando los 3 dolores reales (menús 28 días con fotos e intercambios, asistente virtual 24/7 y App propia) con **Doble Alternativa** para Zoom hoy miércoles 02/12 a las 9:15 a. m. o 2:30 p. m. hora CDMX, solicitando su nombre.
     *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`nutricionista`), Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`) según Regla 5.
 
+### 773. Admisión de Prospecto (WhatsApp): Nut. Karyme Ojeda (02 de Diciembre de 2026 - 10:17 a. m.)
+*   **Prospección Clínica + 3 Dolores y Doble Alternativa Oficial (Regla 1, Regla 3, Regla 5, Regla 14, Regla 16 y Regla 21)**:
+    *   **Karyme Ojeda** (`@Nut.Karyme`, Consultorio Nutricional, Perú, horario `8:00 - 18:00`): prospección de las `10:12 a. m.` disparó bienvenida automática. Alberto despachó propuesta clínica en primera persona (sin IA ni video) atacando los 3 dolores reales (menús 28 días con lista de compras, fotos e intercambios, asistente virtual 24/7 y App propia) con **Doble Alternativa** para Zoom hoy miércoles 02/12 a las 3:30 p. m. o mañana jueves 03/12 a las 10:00 a. m. hora Perú.
+    *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`nutricionista`), Plan 30 Perú (`S/ 400`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`) según Regla 5.
+
 
 
 
