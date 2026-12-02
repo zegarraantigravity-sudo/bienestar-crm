@@ -6241,6 +6241,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Aidee Lara** (`dfdb8a48-c1f4-437f-92ee-1ca04bd629f6`, `+52 1 55 2909 6582`, CDMX): tras mensaje inicial de ayer en doble check gris, Alberto despachó **Toque 1** corto destacando App propia, menús de 28 días sin PDF y asistente virtual 24/7 con Doble Alternativa para **hoy miércoles 02/12 a las 5:00 p. m. CDMX (`6:00 p. m. Perú`)** o **mañana jueves 03/12 a las 2:30 p. m. CDMX (`3:30 p. m. Perú`)**.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
 
+### 785. Toque 1 Clínico: Bety Centeno (02 de Diciembre de 2026 - 3:28 p. m.)
+*   **Auditoría Visual + Doble Alternativa (Regla 1, Regla 3, Regla 16, Regla 18 y Regla 21)**:
+    *   **Bety Centeno** (`87df32a8-d96e-4da8-bbd5-201bdf28ac1d`, `+52 1 55 3131 7321`, CDMX): tras envío inicial de anoche (`10:19 p. m.` fuera de horario) en doble check gris, Alberto despachó **Toque 1** corto enfocado en salud digestiva y hormonal con Doble Alternativa dentro de su jornada: **hoy miércoles 02/12 a las 5:00 p. m. CDMX (`6:00 p. m. Perú`)** o **mañana jueves 03/12 a las 2:30 p. m. CDMX (`3:30 p. m. Perú`)**.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
+
 
 
 
