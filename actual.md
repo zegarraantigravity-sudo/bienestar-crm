@@ -6169,6 +6169,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición `+52 1 55 3340 4267`** (Consultorio Nutricional, Ciudad de México - México): respondió «A ver» a las `10:32 p. m.` tras prospección de las `10:25 p. m.`. Alberto despachó propuesta clínica en primera persona (sin IA ni video) atacando los 3 dolores reales (menús 28 días con fotos e intercambios, asistente virtual 24/7 y App propia) con **Doble Alternativa** para Zoom mañana miércoles 02/12 a las 9:00 a. m. o 2:00 p. m. hora CDMX, solicitando su nombre.
     *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`nutricionista`), Plan 30 Internacional (`$120 USD`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana miércoles 02 de diciembre a las 10:30 a. m.** (`2026-12-02T10:30:00`) según Regla 5.
 
+### 771. Descalificación por Rubro No-Fit (Regla 13): Jorge Quintana (01 de Diciembre de 2026 - 10:48 p. m.)
+*   **Filtro de Rubro Ajeno + Salida Elegante (Regla 1, Regla 3 y Regla 13)**:
+    *   **Jorge Quintana** (`52bf975c-efba-4d93-bf20-b3f82cc048eb`, `+52 1 777 439 3088`, Cuernavaca - México): aclaró ser **Coach Sistémico y constelador familiar** (ajeno a nutrición y fitness) y consultó el costo del programa/aplicación. Alberto le aclaró con total honestidad y altura que su sistema interno de búsqueda no se vende y que la App móvil es exclusiva para nutriólogos, entrenadores físicos y gimnasios.
+    *   *Supabase actualizado*: Movido formalmente a `cerrado_perdido` (`no_fit_rubro_ajeno`).
+
 
 
 
