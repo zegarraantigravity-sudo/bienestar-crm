@@ -6184,6 +6184,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Karyme Ojeda** (`@Nut.Karyme`, Consultorio Nutricional, Perú, horario `8:00 - 18:00`): prospección de las `10:12 a. m.` disparó bienvenida automática. Alberto despachó propuesta clínica en primera persona (sin IA ni video) atacando los 3 dolores reales (menús 28 días con lista de compras, fotos e intercambios, asistente virtual 24/7 y App propia) con **Doble Alternativa** para Zoom hoy miércoles 02/12 a las 3:30 p. m. o mañana jueves 03/12 a las 10:00 a. m. hora Perú.
     *   *Supabase actualizado*: Nuevo registro creado en estado `prospecto` (`nutricionista`), Plan 30 Perú (`S/ 400`), asignado a `Alberto Zegarra` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`) según Regla 5.
 
+### 774. Reprogramación Empática de Onboarding (Audios): Lily Esparza (02 de Diciembre de 2026 - 10:24 a. m.)
+*   **Acompañamiento Post-Venta + Calibración por Salud (Regla 1, Regla 3 y Regla 18)**:
+    *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, `+52 1 444 819 9663`, San Luis Potosí - México, `cerrado_ganado`): informó a las `9:38 a. m.` seguir delicada por influenza y pidió mover su capacitación para mañana **jueves 03 de diciembre**. Alberto validó su reposo vía audios (`9:47 a. m.` y posterior), acordando realizar la inducción sencilla mañana junto a su asistente y solicitando confirmar la hora exacta con anticipación (noche de hoy o mañana bien temprano).
+    *   *Supabase actualizado*: Bitácora actualizada en `cerrado_ganado` y próxima acción para **mañana jueves 03 de diciembre a las 9:45 a. m. Perú** (`2026-12-03T09:45:00`) para recibir hora, capacitar y cobrar el 50% restante.
+
 
 
 
