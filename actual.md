@@ -6392,6 +6392,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, `+52 1 444 819 9663`, `cerrado_ganado`): confirmó hoy `03/12` (`10:43–10:52 a. m.`) que continúa indispuesta y pactó con Alberto el Zoom de capacitación para **mañana viernes 04 de diciembre a las 11:00 a. m. hora México (`12:00 p. m. hora Perú`)** para cerrar su onboarding y el cobro del 50% restante (`$60 USD`).
     *   *Supabase actualizado*: Bitácora actualizada en `cerrado_ganado` y próxima acción programada para **mañana viernes 04 de diciembre a las 11:45 a. m. Perú** (`2026-12-04T11:45:00`).
 
+### 815. Cierre de Sala + Reagendamiento: Julio César Tapia (03 de Diciembre de 2026 - 3:43 p. m.)
+*   **Manejo de No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 21)**:
+    *   **Julio César Tapia** (`ea856b3f-c570-4212-a4c6-f3da2d26c4f3`, `+52 55 3931 3129`, CDMX): el enlace de Zoom enviado a las `3:30 p. m. Perú` quedó en doble check gris y no ingresó a la sala. Alberto cerró la sala con altura y envió reagendamiento con Doble Alternativa para **hoy 4:30 p. m. CDMX (`5:30 p. m. Perú`)** o **mañana viernes 04/12 a las 2:30 p. m. CDMX (`3:30 p. m. Perú`)**.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **hoy jueves 03 de diciembre a las 5:15 p. m. Perú** (`2026-12-03T17:15:00`).
+
 
 
 
