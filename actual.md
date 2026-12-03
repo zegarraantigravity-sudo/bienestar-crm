@@ -6306,6 +6306,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Equipo Pronokal Perú** (`6f1696c8-ee67-46ed-b807-ff59e4b4d114`, `+51 973 735 239`): tras visto azul en el mensaje inicial de ayer (`10:28 a. m.`), Alberto despachó **Toque 1** dirigido a coordinación médica/nutricional destacando sus protocolos y productos en App propia con Doble Alternativa para **mañana jueves 03/12 a las 9:00 a. m. o 3:30 p. m. hora Perú**.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
 
+### 798. Toque 1 B2B: Equipo Tribu Hybrid Center (02 de Diciembre de 2026 - 7:34 p. m.)
+*   **Auditoría Visual + Doble Alternativa (Regla 1, Regla 3, Regla 18 y Regla 21)**:
+    *   **Equipo Tribu Hybrid Center** (`345a1ca8-41a3-4ba4-9829-36e3dae93e17`, `+52 1 722 836 6591`, Toluca): tras mensaje inicial de ayer (`3:25 p. m.`) en doble check gris, Alberto despachó **Toque 1** corto con Doble Alternativa antes de su turno de la tarde: **mañana jueves 03/12 a las 2:30 p. m. o 4:30 p. m. hora México (`3:30` o `5:30 p. m. Perú`)**.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
+
 
 
 
