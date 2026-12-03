@@ -6281,6 +6281,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dirección Fitsí Gym Querétaro** (`e8d369c4-b79a-491a-9b6f-6e83ab0c9fdc`, `+52 1 442 485 4326`): tras Toque 1 (`30/11`) y Toque 2 (`01/12`) sin respuesta, Alberto despachó **Toque 3 (Ruptura Elegante)** dejando en pausa el seguimiento para gerencia con puerta abierta.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada en 24h para **mañana jueves 03 de diciembre a las 6:30 p. m.** (`2026-12-03T18:30:00`) — si persiste silencio, mover a `cerrado_perdido`.
 
+### 793. Toque 3 (Ruptura Elegante): Equipo Nutrilau (02 de Diciembre de 2026 - 7:10 p. m.)
+*   **Auditoría Visual + Cadena de 3 Toques (Regla 1, Regla 3, Regla 5 y Regla 18)**:
+    *   **Equipo Nutrilau** (`4874b902-af00-48e8-9d58-144ed224b67a`, `+51 970 822 945`, 5 sedes): acumuló 3 vistos azules consecutivos (`28/11`, `30/11` y `01/12`) sin respuesta. Alberto despachó **Toque 3 (Ruptura Elegante)** dejando el seguimiento en pausa con altura y puerta abierta.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada en 24h para **mañana jueves 03 de diciembre a las 6:30 p. m.** (`2026-12-03T18:30:00`) — si persiste silencio, mover a `cerrado_perdido`.
+
 
 
 
