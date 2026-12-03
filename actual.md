@@ -6296,6 +6296,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dirección / Nutrición San Pablo Talara** (`38e20325-6df0-493c-8134-392d6caefec8`, `+51 972 892 615`): acumuló 3 vistos azules consecutivos (`28/11`, `30/11` y `01/12`) sin respuesta. Alberto despachó **Toque 3 (Ruptura Elegante)** dejando el seguimiento en pausa con altura y puerta abierta.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada en 24h para **mañana jueves 03 de diciembre a las 6:30 p. m.** (`2026-12-03T18:30:00`) — si persiste silencio, mover a `cerrado_perdido`.
 
+### 796. Toque 1 Post-Interés ("A ver"): Colega Nutrición +52 1 55 3340 4267 (02 de Diciembre de 2026 - 7:26 p. m.)
+*   **Auditoría Visual + Doble Alternativa (Regla 1, Regla 3, Regla 18 y Regla 21)**:
+    *   **Colega Nutrición +52 1 55 3340 4267** (`e786eef1-40a5-4109-81b5-27beddb339ee`, CDMX): tras visto azul en la respuesta de anoche (`10:38 p. m.`) luego de su *"A ver"*, Alberto despachó **Toque 1** corto con Doble Alternativa para **mañana jueves 03/12 a las 8:00 a. m. o 2:30 p. m. hora CDMX (`9:00 a. m.` o `3:30 p. m. Perú`)**, pidiendo su nombre.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
+
 
 
 
