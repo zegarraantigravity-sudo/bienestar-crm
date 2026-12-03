@@ -6271,6 +6271,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador): tras visto azul en el mensaje de hoy (`10:49 a. m.`) y confirmar que su *"jueves de la semana que viene"* del lunes correspondía al **jueves 10 de diciembre**, Alberto aplicó **Cierre por Conclusión** apartando el **jueves 10/12 a las 4:30 p. m.** (con flexibilidad a las `10:00 a. m.`).
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para el **miércoles 09 de diciembre a las 10:30 a. m.** (`2026-12-09T10:30:00`).
 
+### 791. Toque 3 (Ruptura Elegante): Cynthia Fuentes (02 de Diciembre de 2026 - 7:00 p. m.)
+*   **Auditoría Visual + Cadena de 3 Toques (Regla 1, Regla 3, Regla 5 y Regla 18)**:
+    *   **Cynthia Fuentes** (`bd6c8d10-5e8a-4e9d-b704-3221ef40e085`, `@c3fuentes`, `Nutrienlinea`): acumuló 3 vistos azules consecutivos (`28/11`, `30/11` y `01/12`) sin respuesta. Alberto despachó **Toque 3 (Ruptura Elegante)** dejando su ficha en pausa con altura y puerta abierta.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada en 24h para **mañana jueves 03 de diciembre a las 6:30 p. m.** (`2026-12-03T18:30:00`) — si persiste silencio, mover a `cerrado_perdido`.
+
 
 
 
