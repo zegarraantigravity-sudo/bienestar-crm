@@ -6291,6 +6291,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Gerencia Anytime Fitness Juriquilla** (`a9725cfd-4f16-441f-a58b-fb2b004a54b9`, `+52 1 442 267 9403`): tras Toque 1 (`30/11`) y Toque 2 (`01/12`) sin respuesta, Alberto despachó **Toque 3 (Ruptura Elegante)** dejando en pausa el seguimiento para gerencia con puerta abierta.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada en 24h para **mañana jueves 03 de diciembre a las 6:30 p. m.** (`2026-12-03T18:30:00`) — si persiste silencio, mover a `cerrado_perdido`.
 
+### 795. Toque 3 (Ruptura Elegante): Dirección / Nutrición San Pablo Talara (02 de Diciembre de 2026 - 7:19 p. m.)
+*   **Auditoría Visual + Cadena de 3 Toques (Regla 1, Regla 3, Regla 5 y Regla 18)**:
+    *   **Dirección / Nutrición San Pablo Talara** (`38e20325-6df0-493c-8134-392d6caefec8`, `+51 972 892 615`): acumuló 3 vistos azules consecutivos (`28/11`, `30/11` y `01/12`) sin respuesta. Alberto despachó **Toque 3 (Ruptura Elegante)** dejando el seguimiento en pausa con altura y puerta abierta.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada en 24h para **mañana jueves 03 de diciembre a las 6:30 p. m.** (`2026-12-03T18:30:00`) — si persiste silencio, mover a `cerrado_perdido`.
+
 
 
 
