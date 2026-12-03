@@ -6362,6 +6362,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Leonardo Ortega** (`+52 1 55 3995 5790`, CDMX, `Medicina y salud • Finanzas`): su bienvenida automática disparó el pase a las `9:38 p. m.`. Alberto despachó propuesta en primera persona (App propia, menús de 28 días con lista de compras e intercambios y asistente virtual 24/7 sin "IA") con Doble Alternativa para **mañana jueves 03/12 a las 8:00 a. m. o 2:30 p. m. hora CDMX (`9:00 a. m.` o `3:30 p. m. Perú`)**.
     *   *Supabase actualizado*: Creado en `prospecto` (`Plan 30 $120 USD`) y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
 
+### 809. Admisión con Interés Activo ("Si"): Colega Nutrición +52 55 3931 3129 (02 de Diciembre de 2026 - 9:54 p. m.)
+*   **Admisión Temprana + Doble Alternativa (Regla 1, Regla 3, Regla 5, Regla 16 y Regla 21)**:
+    *   **Colega Nutrición +52 55 3931 3129** (CDMX): respondió *"Si"* a las `9:51 p. m.` a la prospección nocturna. Alberto despachó propuesta clínica en primera persona (App propia, menús de 28 días con fotos e intercambios y asistente virtual 24/7 sin "IA" ni video) con Doble Alternativa para **mañana jueves 03/12 a las 8:00 a. m. o 2:30 p. m. hora CDMX (`9:00 a. m.` o `3:30 p. m. Perú`)**, pidiendo su nombre.
+    *   *Supabase actualizado*: Creado en `prospecto` (`Plan 30 $120 USD`) y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
+
 
 
 
