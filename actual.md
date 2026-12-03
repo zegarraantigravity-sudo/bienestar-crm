@@ -6367,6 +6367,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 55 3931 3129** (CDMX): respondió *"Si"* a las `9:51 p. m.` a la prospección nocturna. Alberto despachó propuesta clínica en primera persona (App propia, menús de 28 días con fotos e intercambios y asistente virtual 24/7 sin "IA" ni video) con Doble Alternativa para **mañana jueves 03/12 a las 8:00 a. m. o 2:30 p. m. hora CDMX (`9:00 a. m.` o `3:30 p. m. Perú`)**, pidiendo su nombre.
     *   *Supabase actualizado*: Creado en `prospecto` (`Plan 30 $120 USD`) y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
 
+### 810. Cita de Zoom Sellada (Mañana Jueves 03/12): Colega Nutrición +52 55 3931 3129 (02 de Diciembre de 2026 - 10:01 p. m.)
+*   **Cierre por Conclusión (Regla 1, Regla 3, Regla 5 y Regla 21)**:
+    *   **Colega Nutrición +52 55 3931 3129** (`ea856b3f-c570-4212-a4c6-f3da2d26c4f3`, CDMX): respondió con total apertura (`9:56-9:57 p. m.`): *«Cualquiera de las dos haras está perfecto / O en 10min está bien»*. Alberto selló el Zoom para **mañana jueves 03 de diciembre a las 2:30 p. m. hora CDMX (`3:30 p. m. hora Perú`)**, avisando el envío del enlace 15 min antes (`2:15 p. m. CDMX`).
+    *   *Supabase actualizado*: Promovido a `cita_agendada` y próxima acción programada para **mañana jueves 03 de diciembre a las 3:15 p. m. Perú** (`2026-12-03T15:15:00`).
+
 
 
 
