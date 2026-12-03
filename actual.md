@@ -6377,6 +6377,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Julio César Tapia** (`ea856b3f-c570-4212-a4c6-f3da2d26c4f3`, `+52 55 3931 3129`, CDMX): confirmó su nombre completo a las `10:02 p. m.`. Alberto cerró el chat confirmando su cita de **mañana jueves 03 de diciembre a las 2:30 p. m. hora CDMX (`3:30 p. m. hora Perú`)**.
     *   *Supabase actualizado*: `contact_name` actualizado a **Julio César Tapia** en `cita_agendada` (`2026-12-03T15:15:00`).
 
+### 812. Calibración de Almuerzo para Jueves 10/12: Rosa Freire (03 de Diciembre de 2026 - 9:55 a. m.)
+*   **Escucha Activa + Doble Alternativa (Regla 1, Regla 3, Regla 7 y Regla 18)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador): respondió hoy `03/12` (`7:10 a. m.`) solicitando la videollamada del **jueves 10/12 en su hora de almuerzo**. Alberto validó su ventana aplicando Doble Alternativa exacta (**`1:30 p. m.` o `2:00 p. m.`**) para bloquear la sala.
+    *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **mañana viernes 04 de diciembre a las 10:30 a. m.** (`2026-12-04T10:30:00`).
+
 
 
 
