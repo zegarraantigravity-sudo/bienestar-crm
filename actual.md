@@ -6346,6 +6346,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach / Equipo Entrenamiento León (+52 1 477 609 0275)** (`265811a4-a26e-45fe-b858-ece57984865d`): tras anclaje humano (`30/11`) y Toque 1 (`01/12`) en doble check gris, Alberto despachó **Toque 2 (Cierre de Sinceridad)** con Doble Alternativa para **mañana jueves 03/12 a las 8:00 a. m. o 2:30 p. m. hora México (`9:00 a. m.` o `3:30 p. m. Perú`)**.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
 
+### 806. Limpieza de Alertas Post-Venta y Seguimiento Activo: Edna Mendez, Yoselin Nails y Luis Culqui (02 de Diciembre de 2026 - 9:13 p. m.)
+*   **Depuración de Historial `cerrado_ganado` (Regla 1, Regla 3, Regla 10 y Regla 20)**:
+    *   **Edna Mendez** (`9dd3e12c-5d85-40cf-965e-816b5fe543c7`, activa): Alberto despachó saludo post-venta hoy `02/12` (`8:31 p. m.`) consultando colocación de sus 30 códigos; próxima acción programada para el **viernes 04 de diciembre a las 10:30 a. m.** (`2026-12-04T10:30:00`).
+    *   **Yoselin Nails Parra Calixto** (`3b52b10a-8261-4b84-b304-9e87cb9c5b78`): ya culminó su Plan 30; limpiada su alerta vencida manteniendo historial en `cerrado_ganado`.
+    *   **Luis Culqui** (`f17bcade-0655-49d6-9798-5c6b482c9fe1`, socio comercial): cuentas **DTC Boutique** y **Vinces Fight** ya terminaron sus planes; limpiada su alerta vencida manteniendo ficha en `cerrado_ganado`.
+
 
 
 
