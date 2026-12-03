@@ -6382,6 +6382,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador): respondió hoy `03/12` (`7:10 a. m.`) solicitando la videollamada del **jueves 10/12 en su hora de almuerzo**. Alberto validó su ventana aplicando Doble Alternativa exacta (**`1:30 p. m.` o `2:00 p. m.`**) para bloquear la sala.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **mañana viernes 04 de diciembre a las 10:30 a. m.** (`2026-12-04T10:30:00`).
 
+### 813. Toques Matutinos de Cierre y Onboarding: Lily Esparza y Coach Nidia (03 de Diciembre de 2026 - 10:12 a. m.)
+*   **Seguimiento de Cobros y Activación (Regla 1, Regla 3, Regla 8 y Regla 21)**:
+    *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, `+52 1 444 819 9663`, `cerrado_ganado`): enviado toque empático consultando su recuperación y ofreciendo Doble Alternativa para Zoom de 15 min con su asistente hoy **`9:30 a. m.` o `3:30 p. m. hora México`** (`2026-12-03T15:00:00`).
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`, `presentacion_realizada`): tras mensajes de ayer en doble check gris, enviado toque matutino confirmando **Plan 80 vs Plan 200** con recordatorio sutil del envío por **Western Union (50% o 100%)** para activar sus **45 días** hoy (`2026-12-03T16:00:00`).
+
 
 
 
