@@ -6301,6 +6301,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 55 3340 4267** (`e786eef1-40a5-4109-81b5-27beddb339ee`, CDMX): tras visto azul en la respuesta de anoche (`10:38 p. m.`) luego de su *"A ver"*, Alberto despachó **Toque 1** corto con Doble Alternativa para **mañana jueves 03/12 a las 8:00 a. m. o 2:30 p. m. hora CDMX (`9:00 a. m.` o `3:30 p. m. Perú`)**, pidiendo su nombre.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
 
+### 797. Toque 1 B2B: Equipo Pronokal Perú (02 de Diciembre de 2026 - 7:29 p. m.)
+*   **Auditoría Visual + Doble Alternativa (Regla 1, Regla 3, Regla 12 y Regla 18)**:
+    *   **Equipo Pronokal Perú** (`6f1696c8-ee67-46ed-b807-ff59e4b4d114`, `+51 973 735 239`): tras visto azul en el mensaje inicial de ayer (`10:28 a. m.`), Alberto despachó **Toque 1** dirigido a coordinación médica/nutricional destacando sus protocolos y productos en App propia con Doble Alternativa para **mañana jueves 03/12 a las 9:00 a. m. o 3:30 p. m. hora Perú**.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **mañana jueves 03 de diciembre a las 10:30 a. m.** (`2026-12-03T10:30:00`).
+
 
 
 
