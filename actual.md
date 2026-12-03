@@ -6387,6 +6387,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, `+52 1 444 819 9663`, `cerrado_ganado`): enviado toque empático consultando su recuperación y ofreciendo Doble Alternativa para Zoom de 15 min con su asistente hoy **`9:30 a. m.` o `3:30 p. m. hora México`** (`2026-12-03T15:00:00`).
     *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`, `presentacion_realizada`): tras mensajes de ayer en doble check gris, enviado toque matutino confirmando **Plan 80 vs Plan 200** con recordatorio sutil del envío por **Western Union (50% o 100%)** para activar sus **45 días** hoy (`2026-12-03T16:00:00`).
 
+### 814. Zoom Reagendado Mañana Viernes 11:00 a. m. MX: Lily Esparza (03 de Diciembre de 2026 - 10:55 a. m.)
+*   **Confirmación de Cita y Cobro 50% Restante (Regla 1, Regla 3 y Regla 21)**:
+    *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, `+52 1 444 819 9663`, `cerrado_ganado`): confirmó hoy `03/12` (`10:43–10:52 a. m.`) que continúa indispuesta y pactó con Alberto el Zoom de capacitación para **mañana viernes 04 de diciembre a las 11:00 a. m. hora México (`12:00 p. m. hora Perú`)** para cerrar su onboarding y el cobro del 50% restante (`$60 USD`).
+    *   *Supabase actualizado*: Bitácora actualizada en `cerrado_ganado` y próxima acción programada para **mañana viernes 04 de diciembre a las 11:45 a. m. Perú** (`2026-12-04T11:45:00`).
+
 
 
 
