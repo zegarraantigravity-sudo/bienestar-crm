@@ -6458,6 +6458,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Reforzada la **Regla 18** en `AGENTS.md` y `GEMINI.md` exigiendo `node scripts/crm.js context` para **cada lead** incluso en tandas de varias capturas, y añadiendo la **Prohibición Terminante de Zoom Post-Código** (`presentacion_realizada` o código `NUT-FLC-*`/`COA-FLC-*` ya entregado).
     *   Actualizado `scripts/crm.js` para soportar consultas múltiples en paralelo (`node scripts/crm.js context "Lead1" "Lead2" ...`) en una sola ejecución.
 
+### 827. Cita Sellada para Jueves 10/12 (1:30 p. m.): Rosa Freire (04 de Diciembre de 2026 - 11:42 a. m.)
+*   **Confirmación de Agenda (Regla 1, Regla 3 y Regla 21)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador): confirmó hoy `04/12` (`11:14 a. m.`): *«Hola Alberto listo ya anoto en mi agenda»*, sellando su videollamada para el **jueves 10 de diciembre a la 1:30 p. m. hora Perú/Ecuador**.
+    *   *Supabase actualizado*: Promovida a `cita_agendada` y próxima acción programada para el **miércoles 09 de diciembre a las 10:30 a. m.** (`2026-12-09T10:30:00`).
+
 
 
 
