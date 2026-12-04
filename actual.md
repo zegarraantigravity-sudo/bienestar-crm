@@ -6503,6 +6503,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Liss Badillo** (`+52 1 984 132 0840`, México, Reto 21 días / Herbalife): bienvenida automática a las `2:44 p. m.`. Alberto despachó propuesta en primera persona destacando su propia App integrando sus productos **Herbalife** dentro de los menús de 28 días, rutinas en video y asistente virtual 24/7 (sin "IA"), con Doble Alternativa para **hoy viernes 6:00 p. m.** o **mañana sábado 9:00 a. m. hora México**.
     *   *Supabase actualizado*: Creada en `prospecto` (`Plan 30 $120 USD`) y próxima acción programada para **mañana sábado 05 de diciembre a las 10:30 a. m.** (`2026-12-05T10:30:00`).
 
+### 836. Admisión Tras Bienvenida Automática (Physio & Training): Equipo Movement Science (04 de Diciembre de 2026 - 5:35 p. m.)
+*   **Auditoría Visual + Propuesta B2B (Regla 1, Regla 3, Regla 5, Regla 13 y Regla 16)**:
+    *   **Equipo Movement Science** (`+52 1 984 142 0004`, México, *Physio & Training Center*): bienvenida automática a las `2:45 p. m.`. Alberto despachó propuesta B2B en primera persona (App propia con +1,300 videos, planes de 28 días y asistente virtual 24/7 sin "IA") con Doble Alternativa para **hoy viernes 6:00 p. m.** o **mañana sábado 9:00 a. m. hora México**, solicitando contacto.
+    *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`, `Plan 30 $120 USD`) y próxima acción programada para **mañana sábado 05 de diciembre a las 10:30 a. m.** (`2026-12-05T10:30:00`).
+
 
 
 
