@@ -6513,6 +6513,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Cristos** (`17b864e4-9d16-4c12-8da9-8b0a1809d5d9`, `+52 1 229 978 1996`): respondió a las `3:10 p. m.` (*«Hola, ya revisé la información y sigue conveniendo la qué uso actualmente, gracias»*) sin haber visto la plataforma. Cerrado sin perder tiempo.
     *   *Supabase actualizado*: Movido formalmente a `cerrado_perdido` (`usa_otra_app`).
 
+### 838. Respiro Estratégico Fin de Semana -> Cierre Lunes 07/12: Coach Nidia (04 de Diciembre de 2026 - 6:00 p. m.)
+*   **Cero Desesperación y Respeto al Arranque Pactado (Regla 1, Regla 3 y Regla 8)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`): su toque de las `12:05 p. m.` quedó en doble check gris mientras atiende sus eventos del fin de semana. Alberto decidió no saturarla sábado/domingo y retomar directo el **lunes `07/12` a las `10:00 a. m. Perú` (`9:00 a. m. MX`)** para cerrar su plan y Western Union.
+    *   *Supabase actualizado*: Reprogramada en `presentacion_realizada` para el **lunes 07 de diciembre a las 10:00 a. m. Perú** (`2026-12-07T10:00:00`).
+
 
 
 
