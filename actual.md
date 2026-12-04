@@ -6508,6 +6508,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Equipo Movement Science** (`+52 1 984 142 0004`, México, *Physio & Training Center*): bienvenida automática a las `2:45 p. m.`. Alberto despachó propuesta B2B en primera persona (App propia con +1,300 videos, planes de 28 días y asistente virtual 24/7 sin "IA") con Doble Alternativa para **hoy viernes 6:00 p. m.** o **mañana sábado 9:00 a. m. hora México**, solicitando contacto.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`, `Plan 30 $120 USD`) y próxima acción programada para **mañana sábado 05 de diciembre a las 10:30 a. m.** (`2026-12-05T10:30:00`).
 
+### 837. Descarte Directo ("Sigue conviniendo la que uso"): Cristos (04 de Diciembre de 2026 - 5:42 p. m.)
+*   **Depuración de Pipeline (Regla 1 y Regla 3)**:
+    *   **Cristos** (`17b864e4-9d16-4c12-8da9-8b0a1809d5d9`, `+52 1 229 978 1996`): respondió a las `3:10 p. m.` (*«Hola, ya revisé la información y sigue conveniendo la qué uso actualmente, gracias»*) sin haber visto la plataforma. Cerrado sin perder tiempo.
+    *   *Supabase actualizado*: Movido formalmente a `cerrado_perdido` (`usa_otra_app`).
+
 
 
 
