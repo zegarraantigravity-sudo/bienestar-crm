@@ -6483,6 +6483,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Christian Andrade** (`31a77cee-8d59-48ed-a9f9-073128ee6e83`, `+52 1 222 200 4306`): respondió hoy `04/12` (`2:15 p. m.`): *«Hola! mira esta semana ando full, reviso el tema la próxima semana»*. Alberto validó su semana dejándole a la mano `NUT-FLC-DOKN` y su cotización USD para retomar el martes.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para el **martes 08 de diciembre a las 10:30 a. m.** (`2026-12-08T10:30:00`).
 
+### 832. Admisión Tras Respuesta Inicial ("Que tal"): Colega Nutrición +52 1 55 4041 1150 (04 de Diciembre de 2026 - 2:54 p. m.)
+*   **Admisión Temprana + Doble Alternativa (Regla 1, Regla 3, Regla 5, Regla 16 y Regla 21)**:
+    *   **Colega Nutrición +52 1 55 4041 1150** (CDMX): respondió a la `1:24 p. m.` (*«Que tal»*). Alberto despachó propuesta clínica en primera persona (App propia, menús de 28 días con intercambios y asistente virtual 24/7 sin "IA") con Doble Alternativa para Zoom **hoy viernes 6:00 p. m. (`7:00 p. m. Perú`)** o **mañana sábado 9:00 a. m. hora CDMX**, pidiendo su nombre.
+    *   *Supabase actualizado*: Creado en `prospecto` (`Plan 30 $120 USD`) y próxima acción programada para **mañana sábado 05 de diciembre a las 10:30 a. m.** (`2026-12-05T10:30:00`).
+
 
 
 
