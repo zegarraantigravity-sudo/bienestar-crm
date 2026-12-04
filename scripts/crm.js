@@ -20,10 +20,24 @@ async function main() {
   }
 
   if (command === 'context') {
-    const query = args[1] || '';
-    const encoded = encodeURIComponent(query);
-    const res = await fetch(`${SUPABASE_URL}/rest/v1/leads?or=(contact_name.ilike.*${encoded}*,phone.ilike.*${encoded}*)&select=id,contact_name,business_name,phone,status,last_interaction,notes`, { headers });
-    const leads = await res.json();
+    const queries = args.slice(1).filter(Boolean);
+    if (queries.length === 0) queries.push('');
+    const results = await Promise.all(queries.map(async q => {
+      const encoded = encodeURIComponent(q);
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/leads?or=(contact_name.ilike.*${encoded}*,phone.ilike.*${encoded}*)&select=id,contact_name,business_name,phone,status,last_interaction,notes`, { headers });
+      return res.json();
+    }));
+    const seen = new Set();
+    const leads = [];
+    for (const batch of results) {
+      if (!Array.isArray(batch)) continue;
+      for (const l of batch) {
+        if (!seen.has(l.id)) {
+          seen.add(l.id);
+          leads.push(l);
+        }
+      }
+    }
     const formatted = leads.map(l => {
       let notes = {};
       try { notes = typeof l.notes === 'string' && l.notes.startsWith('{') ? JSON.parse(l.notes) : (l.notes || {}); } catch (e) {}

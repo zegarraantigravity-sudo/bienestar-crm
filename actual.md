@@ -6453,6 +6453,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Diana Castro** (`@dianacastrowellness`): enviado **Toque 2 (Cierre de Sinceridad)** con Doble Alternativa (**sábado `9:00 a. m.` o lunes `4:30 p. m.`**), `next_action_date`: `2026-12-05T10:30:00`.
     *   **Alma Sedano** (`+52 1 477 670 9072`): doble check gris del lunes (`NUT-FLC-FM1K`); sin mensaje hoy, reprogramada al **lunes `07/12`** (`2026-12-07T10:30:00`).
 
+### 826. Candados Anti-Error en Regla 18 y Soporte Multi-Contexto en `scripts/crm.js` (04 de Diciembre de 2026 - 11:29 a. m.)
+*   **Blindaje Operativo (Regla 1, Regla 3 y Regla 18)**:
+    *   Reforzada la **Regla 18** en `AGENTS.md` y `GEMINI.md` exigiendo `node scripts/crm.js context` para **cada lead** incluso en tandas de varias capturas, y añadiendo la **Prohibición Terminante de Zoom Post-Código** (`presentacion_realizada` o código `NUT-FLC-*`/`COA-FLC-*` ya entregado).
+    *   Actualizado `scripts/crm.js` para soportar consultas múltiples en paralelo (`node scripts/crm.js context "Lead1" "Lead2" ...`) en una sola ejecución.
+
 
 
 
