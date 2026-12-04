@@ -6478,6 +6478,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 55 4217 1146** (CDMX): preguntó a las `12:09 p. m.` *«¿Qué precio tiene?»*. Alberto aplicó Protocolo Anti-Descarte (`desde $4 USD` por paciente al mes + 3 dolores reales sin "IA") con Doble Alternativa para Zoom **hoy viernes 6:00 p. m. (`7:00 p. m. Perú`)** o **mañana sábado 9:00 a. m. hora CDMX**, solicitando su nombre.
     *   *Supabase actualizado*: Creado en `prospecto` (`Plan 30 $120 USD`) y próxima acción programada para **mañana sábado 05 de diciembre a las 10:30 a. m.** (`2026-12-05T10:30:00`).
 
+### 831. Reprogramación Próxima Semana: Christian Andrade (04 de Diciembre de 2026 - 2:46 p. m.)
+*   **Escucha Activa + Cero Presión (Regla 1, Regla 3, Regla 8 y Regla 18)**:
+    *   **Christian Andrade** (`31a77cee-8d59-48ed-a9f9-073128ee6e83`, `+52 1 222 200 4306`): respondió hoy `04/12` (`2:15 p. m.`): *«Hola! mira esta semana ando full, reviso el tema la próxima semana»*. Alberto validó su semana dejándole a la mano `NUT-FLC-DOKN` y su cotización USD para retomar el martes.
+    *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para el **martes 08 de diciembre a las 10:30 a. m.** (`2026-12-08T10:30:00`).
+
 
 
 
