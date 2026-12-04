@@ -6397,6 +6397,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Julio César Tapia** (`ea856b3f-c570-4212-a4c6-f3da2d26c4f3`, `+52 55 3931 3129`, CDMX): el enlace de Zoom enviado a las `3:30 p. m. Perú` quedó en doble check gris y no ingresó a la sala. Alberto cerró la sala con altura y envió reagendamiento con Doble Alternativa para **hoy 4:30 p. m. CDMX (`5:30 p. m. Perú`)** o **mañana viernes 04/12 a las 2:30 p. m. CDMX (`3:30 p. m. Perú`)**.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **hoy jueves 03 de diciembre a las 5:15 p. m. Perú** (`2026-12-03T17:15:00`).
 
+### 816. Retracción de Alto Estatus (Límite Viernes Mediodía): Coach Nidia (03 de Diciembre de 2026 - 7:12 p. m.)
+*   **Cierre por Pérdida + Autoridad (Regla 1, Regla 3, Regla 11 y Regla 18)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`): tras 3 mensajes previos en doble check gris (`4:35 p. m.`, `8:29 p. m.` y hoy `10:11 a. m.`) habiéndole montado web, App y acceso Admin sin anticipo, Alberto despachó **Retracción de Alto Estatus (Cierre por Pérdida)** fijando límite hasta **mañana viernes 04/12 al mediodía** antes de dar de baja su montaje temporal.
+    *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **mañana viernes 04 de diciembre a las 12:00 p. m.** (`2026-12-04T12:00:00`).
+
 
 
 
