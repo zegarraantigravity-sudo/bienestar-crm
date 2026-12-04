@@ -6427,6 +6427,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Equipo Quetzport** (`e0ba4266-a844-4f70-82fd-62223a707b74`, `+52 1 777 130 1608`): respondió hoy `04/12` (`9:29 a. m.`) preguntando el costo de la plataforma. Alberto aplicó Protocolo Anti-Descarte (`desde $4 USD` por alumno al mes + 3 dolores reales sin "IA") con Doble Alternativa para Zoom **hoy viernes 04/12 a las 10:00 a. m. o 4:00 p. m. hora México (`11:00 a. m.` o `5:00 p. m. Perú`)**.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **hoy viernes 04 de diciembre a las 3:30 p. m. Perú** (`2026-12-04T15:30:00`).
 
+### 822. Admisión Tras Bienvenida Automática: Pilar / Nutrición Fernández - Ligera Star (04 de Diciembre de 2026 - 10:23 a. m.)
+*   **Auditoría Visual + Propuesta Clínica B2B (Regla 1, Regla 3, Regla 5, Regla 13 y Regla 16)**:
+    *   **Pilar / Nutrición Fernández - Ligera Star** (`+51 975 700 752`, Perú): bienvenida automática a las `10:18 a. m.` como centro nutricional especializado en patologías metabólicas. Alberto despachó propuesta clínica en primera persona (App propia, menús de 28 días adaptados a patologías y asistente virtual 24/7 sin "IA") con Doble Alternativa para **hoy viernes 04/12 a las 11:00 a. m. o 5:00 p. m. hora Perú**.
+    *   *Supabase actualizado*: Creado en `prospecto` (`Plan 30 S/ 400 PEN`) y próxima acción programada para **hoy viernes 04 de diciembre a las 3:30 p. m. Perú** (`2026-12-04T15:30:00`).
+
 
 
 
