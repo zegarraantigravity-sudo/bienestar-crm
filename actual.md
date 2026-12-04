@@ -6447,6 +6447,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): Cierre por Conclusión apartando `1:30 p. m.` del jueves `10/12` (`2026-12-09T10:30:00`).
     *   **Cristos** (`17b864e4-9d16-4c12-8da9-8b0a1809d5d9`): enviado **Toque 1** para hoy `4:00 p. m.` o sábado `9:00 a. m. MX` (`2026-12-05T10:30:00`).
 
+### 825. Calibración Post-Demo: Erika, Diana Castro y Alma Sedano (04 de Diciembre de 2026 - 11:19 a. m.)
+*   **Auditoría Visual + Timing Sutil (Regla 1, Regla 3, Regla 10 y Regla 18)**:
+    *   **Erika (Nutrición Renal)** (`305e3382-b739-480e-a909-b91a2b586c0a`): visto azul el miércoles; sin mensaje hoy para mantener sutileza por referidas, reprogramada al **lunes `07/12`** (`2026-12-07T10:30:00`).
+    *   **Diana Castro** (`@dianacastrowellness`): enviado **Toque 2 (Cierre de Sinceridad)** con Doble Alternativa (**sábado `9:00 a. m.` o lunes `4:30 p. m.`**), `next_action_date`: `2026-12-05T10:30:00`.
+    *   **Alma Sedano** (`+52 1 477 670 9072`): doble check gris del lunes (`NUT-FLC-FM1K`); sin mensaje hoy, reprogramada al **lunes `07/12`** (`2026-12-07T10:30:00`).
+
 
 
 
