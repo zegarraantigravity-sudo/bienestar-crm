@@ -6498,6 +6498,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, `+52 1 444 819 9663`, `cerrado_ganado`): ejecutado Zoom de capacitación del panel Admin junto a su asistente **Teresa**. Plataforma activada oficialmente por **45 días hasta el 20 de enero de 2027**, con compromiso de envío hoy de los **$60 USD** restantes.
     *   *Supabase actualizado*: Bitácora actualizada en `cerrado_ganado` y próxima acción programada para **mañana sábado 05 de diciembre a las 10:30 a. m.** (`2026-12-05T10:30:00`).
 
+### 835. Admisión Tras Bienvenida Automática (Herbalife / Reto 21 Días): Liss Badillo (04 de Diciembre de 2026 - 5:29 p. m.)
+*   **Inclusión Estratégica Regla 12 + Moat Herbalife (Regla 1, Regla 3, Regla 5 y Regla 12)**:
+    *   **Liss Badillo** (`+52 1 984 132 0840`, México, Reto 21 días / Herbalife): bienvenida automática a las `2:44 p. m.`. Alberto despachó propuesta en primera persona destacando su propia App integrando sus productos **Herbalife** dentro de los menús de 28 días, rutinas en video y asistente virtual 24/7 (sin "IA"), con Doble Alternativa para **hoy viernes 6:00 p. m.** o **mañana sábado 9:00 a. m. hora México**.
+    *   *Supabase actualizado*: Creada en `prospecto` (`Plan 30 $120 USD`) y próxima acción programada para **mañana sábado 05 de diciembre a las 10:30 a. m.** (`2026-12-05T10:30:00`).
+
 
 
 
