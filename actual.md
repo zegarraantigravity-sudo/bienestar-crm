@@ -6468,6 +6468,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **COACH Rubens10** (`Messenger COACHRUBENS10`, Monterrey - MX): respondió a las `11:26 a. m.` (*«Ya estoy asiendo una app»*). Alberto aplicó Judo destacando entrega inmediata esta semana (+1,300 videos, dietas 28 días, asistente 24/7 y cero costo de desarrollo) con Doble Alternativa para **hoy viernes 4:00 p. m.** o **mañana sábado 9:00 a. m. hora México**.
     *   *Supabase actualizado*: Creado en `prospecto` (`coach`, `Plan 30 $120 USD`) y próxima acción programada para **mañana sábado 05 de diciembre a las 10:30 a. m.** (`2026-12-05T10:30:00`).
 
+### 829. Toque Firme Pre-Mediodía MX: Coach Nidia (04 de Diciembre de 2026 - 12:05 p. m.)
+*   **Seguimiento de Límite Pactado (Regla 1, Regla 3 y Regla 11)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`): faltando 1h para el mediodía de Monterrey (`11:05 a. m. MX`), Alberto envió toque firme solicitando confirmar **Plan 80 (`$105 USD`)** vs **Plan 200 (`$180 USD`)** para sostener la reserva del montaje y sus 45 días.
+    *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **hoy viernes 04 de diciembre a la 1:30 p. m. Perú** (`2026-12-04T13:30:00`).
+
 
 
 
