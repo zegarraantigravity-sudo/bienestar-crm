@@ -6407,6 +6407,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`): respondió al minuto (`7:14 p. m.`) tras la retracción (*«Ok es que traigo eventos este fin y ando vuelta loca»*). Alberto validó su carga y propuso apartar su servidor antes de **mañana viernes al mediodía** con el **50% de anticipo** (**Plan 80 `$105 USD`** o **Plan 200 `$180 USD`**) sin correr el reloj hasta el **lunes** que inicien sus 45 días.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` (`2026-12-04T12:00:00`).
 
+### 818. Acuerdo de Palabra Confirmado ("Va ba"): Coach Nidia (03 de Diciembre de 2026 - 9:23 p. m.)
+*   **Confirmación de Apartado (Regla 1 y Regla 3)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`): aceptó el acuerdo a las `7:20 p. m.` (*«Va ba»*) y leyó la confirmación de Alberto (*«Dale me confirmas entonces, quedo atento»*, visto azul `7:21 p. m.`).
+    *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` manteniendo límite de envío para **mañana viernes 04 de diciembre a las 12:00 p. m.** (`2026-12-04T12:00:00`).
+
 
 
 
