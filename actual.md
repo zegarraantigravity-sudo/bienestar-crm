@@ -6402,6 +6402,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`): tras 3 mensajes previos en doble check gris (`4:35 p. m.`, `8:29 p. m.` y hoy `10:11 a. m.`) habiéndole montado web, App y acceso Admin sin anticipo, Alberto despachó **Retracción de Alto Estatus (Cierre por Pérdida)** fijando límite hasta **mañana viernes 04/12 al mediodía** antes de dar de baja su montaje temporal.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **mañana viernes 04 de diciembre a las 12:00 p. m.** (`2026-12-04T12:00:00`).
 
+### 817. Respuesta al Minuto + Cierre de Anticipo 50% (Activación Lunes): Coach Nidia (03 de Diciembre de 2026 - 7:19 p. m.)
+*   **Cierre de Acción Rápida + Doble Alternativa (Regla 1, Regla 3 y Regla 11)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`): respondió al minuto (`7:14 p. m.`) tras la retracción (*«Ok es que traigo eventos este fin y ando vuelta loca»*). Alberto validó su carga y propuso apartar su servidor antes de **mañana viernes al mediodía** con el **50% de anticipo** (**Plan 80 `$105 USD`** o **Plan 200 `$180 USD`**) sin correr el reloj hasta el **lunes** que inicien sus 45 días.
+    *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` (`2026-12-04T12:00:00`).
+
 
 
 
