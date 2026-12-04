@@ -6473,6 +6473,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`): faltando 1h para el mediodía de Monterrey (`11:05 a. m. MX`), Alberto envió toque firme solicitando confirmar **Plan 80 (`$105 USD`)** vs **Plan 200 (`$180 USD`)** para sostener la reserva del montaje y sus 45 días.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` y próxima acción programada para **hoy viernes 04 de diciembre a la 1:30 p. m. Perú** (`2026-12-04T13:30:00`).
 
+### 830. Admisión con Respuesta de Costo (Anti-Descarte): Colega Nutrición +52 1 55 4217 1146 (04 de Diciembre de 2026 - 2:40 p. m.)
+*   **Protocolo Anti-Descarte + Doble Alternativa (Regla 1, Regla 3, Regla 5, Regla 16 y Regla 21)**:
+    *   **Colega Nutrición +52 1 55 4217 1146** (CDMX): preguntó a las `12:09 p. m.` *«¿Qué precio tiene?»*. Alberto aplicó Protocolo Anti-Descarte (`desde $4 USD` por paciente al mes + 3 dolores reales sin "IA") con Doble Alternativa para Zoom **hoy viernes 6:00 p. m. (`7:00 p. m. Perú`)** o **mañana sábado 9:00 a. m. hora CDMX**, solicitando su nombre.
+    *   *Supabase actualizado*: Creado en `prospecto` (`Plan 30 $120 USD`) y próxima acción programada para **mañana sábado 05 de diciembre a las 10:30 a. m.** (`2026-12-05T10:30:00`).
+
 
 
 
