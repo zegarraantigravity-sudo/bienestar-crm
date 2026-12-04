@@ -6488,6 +6488,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 55 4041 1150** (CDMX): respondió a la `1:24 p. m.` (*«Que tal»*). Alberto despachó propuesta clínica en primera persona (App propia, menús de 28 días con intercambios y asistente virtual 24/7 sin "IA") con Doble Alternativa para Zoom **hoy viernes 6:00 p. m. (`7:00 p. m. Perú`)** o **mañana sábado 9:00 a. m. hora CDMX**, pidiendo su nombre.
     *   *Supabase actualizado*: Creado en `prospecto` (`Plan 30 $120 USD`) y próxima acción programada para **mañana sábado 05 de diciembre a las 10:30 a. m.** (`2026-12-05T10:30:00`).
 
+### 833. Rebote por Web y App Propia: COACH Rubens10 (04 de Diciembre de 2026 - 3:00 p. m.)
+*   **Manejo de Objeción + Comparativa (Regla 1, Regla 3 y Regla 11)**:
+    *   **COACH Rubens10** (`ccc71ed0-9a6c-4aba-9c22-17b6325d4f8d`, Messenger): explicó a las `2:32 p. m.` (*«Es que me la van hacer que se propia mía con mi página web»*). Alberto aclaró que **Bienestar Sin Excusas** también le entrega su propia web y App 100% marca blanca sin pagar desarrollo ni esperar meses, invitándolo al Zoom de 10 min **hoy viernes 6:00 p. m.** o **mañana sábado 9:00 a. m. hora México**.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` (`2026-12-05T10:30:00`).
+
 
 
 
