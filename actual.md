@@ -6432,6 +6432,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Pilar / Nutrición Fernández - Ligera Star** (`+51 975 700 752`, Perú): bienvenida automática a las `10:18 a. m.` como centro nutricional especializado en patologías metabólicas. Alberto despachó propuesta clínica en primera persona (App propia, menús de 28 días adaptados a patologías y asistente virtual 24/7 sin "IA") con Doble Alternativa para **hoy viernes 04/12 a las 11:00 a. m. o 5:00 p. m. hora Perú**.
     *   *Supabase actualizado*: Creado en `prospecto` (`Plan 30 S/ 400 PEN`) y próxima acción programada para **hoy viernes 04 de diciembre a las 3:30 p. m. Perú** (`2026-12-04T15:30:00`).
 
+### 823. Limpieza de 6 Cierres Post-Toque 3 + Seguimientos Julio César Tapia y Coach Kev Rodriguez (04 de Diciembre de 2026 - 10:34 a. m.)
+*   **Depuración de Pipeline + Bloque 1 (Regla 1, Regla 3, Regla 5 y Regla 18)**:
+    *   **6 Cierres por Silencio Post-Toque 3 (`cerrado_perdido`):** **Clara Hoyos** (`76e09f7f-9641-41b0-a1e3-ed7ac8d95a4e`), **Cynthia Fuentes** (`bd6c8d10-5e8a-4e9d-b704-3221ef40e085`), **Dirección / Nutrición San Pablo Talara** (`38e20325-6df0-493c-8134-392d6caefec8`), **Dirección Fitsí Gym Querétaro** (`e8d369c4-b79a-491a-9b6f-6e83ab0c9fdc`), **Equipo Nutrilau** (`4874b902-af00-48e8-9d58-144ed224b67a`) y **Gerencia Anytime Fitness Juriquilla** (`a9725cfd-4f16-441f-a58b-fb2b004a54b9`) movidos formalmente a `cerrado_perdido` (`sin_respuesta_tras_3_toques`) tras verificar sus capturas sin respuesta.
+    *   **Julio César Tapia** (`ea856b3f-c570-4212-a4c6-f3da2d26c4f3`, `+52 55 3931 3129`): tras visto azul en reagendamiento de ayer (`3:42 p. m.`), enviado toque corto con Doble Alternativa para hoy viernes (`10:00 a. m.` o `4:00 p. m. CDMX`), `next_action_date`: `2026-12-04T15:30:00`.
+    *   **Coach Kev Rodriguez** (`cea96e61-97ef-4761-879d-e84e956c5198`, `+52 1 775 191 3016`): enviado **Toque 2 (Cierre de Sinceridad)** con Doble Alternativa para hoy viernes (`10:00 a. m.` o `4:00 p. m. MX`), `next_action_date`: `2026-12-05T10:30:00`.
+
 
 
 
