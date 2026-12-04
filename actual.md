@@ -6422,6 +6422,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Cristos** (`17b864e4-9d16-4c12-8da9-8b0a1809d5d9`, `+52 1 229 978 1996`): preguntó el nombre de la plataforma (`10:47 p. m.`) para investigarla. Alberto presentó **Bienestar Sin Excusas** explicando con veracidad su arquitectura **100% marca blanca** y rebotó al Zoom de 10 min con Doble Alternativa para **mañana viernes 04/12 a las 8:30 a. m. o 2:30 p. m. hora México**.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` (`2026-12-04T10:30:00`).
 
+### 821. Respuesta de Costo (Anti-Descarte) + Doble Alternativa Hoy: Equipo Quetzport (04 de Diciembre de 2026 - 10:12 a. m.)
+*   **Protocolo Anti-Descarte + Agenda Calibrada (Regla 1, Regla 3, Regla 16 y Regla 21)**:
+    *   **Equipo Quetzport** (`e0ba4266-a844-4f70-82fd-62223a707b74`, `+52 1 777 130 1608`): respondió hoy `04/12` (`9:29 a. m.`) preguntando el costo de la plataforma. Alberto aplicó Protocolo Anti-Descarte (`desde $4 USD` por alumno al mes + 3 dolores reales sin "IA") con Doble Alternativa para Zoom **hoy viernes 04/12 a las 10:00 a. m. o 4:00 p. m. hora México (`11:00 a. m.` o `5:00 p. m. Perú`)**.
+    *   *Supabase actualizado*: Bitácora actualizada en `prospecto` y próxima acción programada para **hoy viernes 04 de diciembre a las 3:30 p. m. Perú** (`2026-12-04T15:30:00`).
+
 
 
 
