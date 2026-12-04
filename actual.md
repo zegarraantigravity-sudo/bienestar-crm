@@ -6493,6 +6493,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **COACH Rubens10** (`ccc71ed0-9a6c-4aba-9c22-17b6325d4f8d`, Messenger): explicó a las `2:32 p. m.` (*«Es que me la van hacer que se propia mía con mi página web»*). Alberto aclaró que **Bienestar Sin Excusas** también le entrega su propia web y App 100% marca blanca sin pagar desarrollo ni esperar meses, invitándolo al Zoom de 10 min **hoy viernes 6:00 p. m.** o **mañana sábado 9:00 a. m. hora México**.
     *   *Supabase actualizado*: Bitácora actualizada en `prospecto` (`2026-12-05T10:30:00`).
 
+### 834. Capacitación Admin + Activación 45 Días (Hasta 20/01/2027): Lily Esparza (04 de Diciembre de 2026 - 5:22 p. m.)
+*   **Onboarding Completado + Saldo en Camino (Regla 1 y Regla 3)**:
+    *   **Lily Esparza** (`7d3dde8f-96d6-4b34-8036-8aa99d1abdc1`, `+52 1 444 819 9663`, `cerrado_ganado`): ejecutado Zoom de capacitación del panel Admin junto a su asistente **Teresa**. Plataforma activada oficialmente por **45 días hasta el 20 de enero de 2027**, con compromiso de envío hoy de los **$60 USD** restantes.
+    *   *Supabase actualizado*: Bitácora actualizada en `cerrado_ganado` y próxima acción programada para **mañana sábado 05 de diciembre a las 10:30 a. m.** (`2026-12-05T10:30:00`).
+
 
 
 
