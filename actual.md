@@ -6570,6 +6570,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Julio César Tapia** (`ea856b3f-c570-4212-a4c6-f3da2d26c4f3`, `+52 55 3931 3129`): enviado **Toque 2 (Cierre de Sinceridad)** con Doble Alternativa sábado `2:30 p. m.` o lunes `10:00 a. m. CDMX` (`2026-12-07T10:30:00`).
     *   **Coach Kev Rodriguez** (`cea96e61-97ef-4761-879d-e84e956c5198`, `+52 1 775 191 3016`): enviado **Toque 3 (Ruptura Elegante)** dejando puerta abierta (`2026-12-06T10:30:00`).
 
+### 849. Aclaración Veraz Play Store vs App Privada: COACH Rubens10 (05 de Diciembre de 2026 - 10:26 a. m.)
+*   **Regla 6 (Cero Invención de Play Store) + Rebote/Judo (Regla 1, Regla 3 y Regla 6)**:
+    *   **COACH Rubens10** (`ccc71ed0-9a6c-4aba-9c22-17b6325d4f8d`, Messenger): respondió a las `10:17 a. m.` pidiendo Play Store para cobrar mensualidad y vender personalizado. Se aclaró con transparencia que no se sube a Play Store sino que se instala directo desde su web como App privada con su logo/ícono (sin comisión del 30% a Google), con Doble Alternativa sábado `2:30 p. m.` o lunes `10:00 a. m. MX`.
+    *   *Supabase actualizado*: `next_action_date` fijada en `2026-12-05T14:30:00`.
+
 
 
 
