@@ -6580,6 +6580,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **COACH Rubens10** (`ccc71ed0-9a6c-4aba-9c22-17b6325d4f8d`, Messenger): tras aclararle el micro-costo desde `$4 USD/alumno` al mes, confirmó a las `10:41 a. m.` que busca una App de pago único sin mensualidad (*«gracias de todas formas»*).
     *   *Supabase actualizado*: Cerrado formalmente en `cerrado_perdido` (`no_interesa`).
 
+### 851. Nuevo Lead Prospección Vespertina: Coach Lexy (05 de Diciembre de 2026 - 2:15 p. m.)
+*   **Admisión Temprana en Supabase (Regla 1, Regla 3 y Regla 5)**:
+    *   **Coach Lexy** (`+52 1 984 187 8629`, *Fitness por Salud*): bienvenida automática disparada a las `2:13 p. m.`. Se despachó propuesta en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa para Zoom hoy sábado `05/12` a las `3:00 p. m.` o lunes `07/12` a las `9:30 a. m. hora México`.
+    *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-07T10:30:00`.
+
 
 
 
