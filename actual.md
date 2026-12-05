@@ -6560,6 +6560,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Nancy Torres** (`@nutri.nancytorres`, Nutrióloga): bienvenida automática disparada a las `9:51 a. m.`. Se despachó propuesta clínica en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa para Zoom hoy sábado `05/12` a las `3:30 p. m.` o lunes `07/12` a las `10:00 a. m. hora Perú`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-07T10:30:00`.
 
+### 847. Cierre Formal por Bajo Interés: Katty Nutris (05 de Diciembre de 2026 - 10:12 a. m.)
+*   **Depuración de Pipeline (Regla 1 y Regla 3)**:
+    *   **Katty Nutris** (`981fd227-38c6-49ba-bcd8-6dcb0990560c`, `+51 956 692 178`): respondió a las `10:06 a. m.` postergando nuevamente la prueba de `NUT-FLC-7YBQ` para la otra semana. Alberto envió respuesta cordial y decidió cerrarla formalmente para priorizar leads con interés real.
+    *   *Supabase actualizado*: Cerrada en `cerrado_perdido` (`no_interesa`).
+
 
 
 
