@@ -6539,6 +6539,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`, antes `Colega Nutrición +52 1 55 4217 1146`): respondió a las `9:03 p. m.` pidiendo un video porque *«no puedo conectarme»*. Se identificó su nombre profesional en el panel de WhatsApp (`~L.N Monica Villanueva`) y se respondió con Rebote/Judo + Descompresión de Fricción: cero videos pregrabados, conexión desde el celular sin cámara ni PC en 8 minutos exactos compartiendo pantalla (más acceso de prueba al finalizar), con Doble Alternativa para **sábado 05/12 a las 2:30 p. m.** o **lunes 07/12 a las 10:00 a. m. CDMX** (u opción inmediata en línea).
     *   *Supabase actualizado*: Nombre actualizado a `L.N. Mónica Villanueva` y `next_action_date` fijada en `2026-12-05T14:00:00`.
 
+### 843. Ruptura Elegante Post-Visto Azul: Rómulo e Isabel (05 de Diciembre de 2026 - 9:38 a. m.)
+*   **Barrido de Vencido + Regla 23 (Cero Bocetos Gratis) (Regla 1, Regla 3, Regla 18 y Regla 23)**:
+    *   **Rómulo e Isabel** (`0866afc0-60c6-4dbc-a50a-9df4d1897c18`, `+591 69210829`): su mensaje del martes `01/12` quedó en visto azul sin respuesta. Se despachó Ruptura Elegante consultando si activarán su App este mes con el 50% de anticipo rumbo al Reto de Enero o si se deja el proyecto en pausa.
+    *   *Supabase actualizado*: `assigned_to` corregido a `Alberto Zegarra` y `next_action_date` fijada en `2026-12-06T10:30:00`.
+
 
 
 
