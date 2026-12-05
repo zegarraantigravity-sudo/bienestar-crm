@@ -6534,6 +6534,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yazita** (`47df369b-4207-40a1-a6da-ae7550c899af`, `+52 1 55 3653 8009`): respondió tras el Toque 1 confirmando que sí ejerce como nutrióloga, pero indicó que ese es su número personal y declinó (*«de momento no me interesa muchas gracias por la información»*). Se envió respuesta de retirada elegante respetando su línea personal.
     *   *Supabase actualizado*: Cerrada en `cerrado_perdido` (`no_interesa`).
 
+### 842. Rebote Anti-Video y Descompresión de Fricción al Zoom: L.N. Mónica Villanueva (04 de Diciembre de 2026 - 10:28 p. m.)
+*   **Auditoría de Perfil + Rebote/Judo Alex Dey sin Videos Demo (Regla 1, Regla 3, Regla 4, Regla 11 y Regla 13)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`, antes `Colega Nutrición +52 1 55 4217 1146`): respondió a las `9:03 p. m.` pidiendo un video porque *«no puedo conectarme»*. Se identificó su nombre profesional en el panel de WhatsApp (`~L.N Monica Villanueva`) y se respondió con Rebote/Judo + Descompresión de Fricción: cero videos pregrabados, conexión desde el celular sin cámara ni PC en 8 minutos exactos compartiendo pantalla (más acceso de prueba al finalizar), con Doble Alternativa para **sábado 05/12 a las 2:30 p. m.** o **lunes 07/12 a las 10:00 a. m. CDMX** (u opción inmediata en línea).
+    *   *Supabase actualizado*: Nombre actualizado a `L.N. Mónica Villanueva` y `next_action_date` fijada en `2026-12-05T14:00:00`.
+
 
 
 
