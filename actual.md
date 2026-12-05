@@ -6605,6 +6605,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **YenyFit** (`fa2c60f1-8fa6-4e7c-8fb4-4f3b6f40d835`, `+52 1 984 249 4288`): respondió a las `3:55 p. m.` que ya usa una app para sus programaciones. Se respondió con Judo/Rebote diferenciando marca blanca propia + nutrición 28 días + asistente 24/7 y Doble Alternativa lunes `9:30 a. m.` o `2:30 p. m. MX`.
     *   *Supabase actualizado*: `next_action_date` mantenida en `2026-12-07T10:30:00`.
 
+### 856. Limpieza Masiva de 12 Leads Silenciosos (6 Toque 3 + 6 Toque 2) (05 de Diciembre de 2026 - 6:06 p. m.)
+*   **Depuración de Pipeline por Silencio Absoluto (Regla 1, Regla 3 y Regla 5)**:
+    *   **6 cerrados tras Toque 3 (Ruptura Elegante):** **Coach León** (`265811a4-a26e-45fe-b858-ece57984865d`), **Colega `+52 1 55 2149 8334`** (`0137fa66-1557-43d9-a1ba-d15b94d6887f`), **Colega `+52 1 55 2515 9356`** (`797c651a-9cec-494d-bf12-e571722d4fad`), **Cristina / Instituto de Salud Integrativa** (`a319abbd-e8ee-4a42-b80e-afa26b3ebef1`), **Inka Challenge** (`5b6a07d5-d5db-4e2a-a0ad-02ea4b4c076f`) y **Luis Gonz** (`2160789f-ea92-4283-b6f3-45f8ae0b839c`).
+    *   **6 cerrados tras Toque 2 en silencio:** **Aidee Lara** (`dfdb8a48-c1f4-437f-92ee-1ca04bd629f6`), **Bety Centeno** (`87df32a8-d96e-4da8-bbd5-201bdf28ac1d`), **Colega `+52 1 55 3340 4267`** (`e786eef1-40a5-4109-81b5-27beddb339ee`), **Equipo Pronokal Perú** (`6f1696c8-ee67-46ed-b807-ff59e4b4d114`), **Equipo Tribu Hybrid Center** (`345a1ca8-41a3-4ba4-9829-36e3dae93e17`) y **Anytime Fitness Plaza Cedros** (`140c52fa-1956-41fb-b35f-fc84883920c0`).
+    *   *Supabase actualizado*: Los 12 movidos formalmente a `cerrado_perdido` (`sin_respuesta`).
+
 
 
 
