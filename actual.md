@@ -6555,6 +6555,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Katty Nutris** (`981fd227-38c6-49ba-bcd8-6dcb0990560c`, `+51 956 692 178`): enviada Ruptura Elegante dejando `NUT-FLC-7YBQ` en pausa (`2026-12-06T10:30:00`).
     *   **4 Toque 1 (`2026-12-07T10:30:00`):** **COACH Rubens10** (`ccc71ed0-9a6c-4aba-9c22-17b6325d4f8d`), **Colega `+52 1 55 4041 1150`** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`), **Liss Badillo** (`c39cc506-59eb-4056-8d1b-af1212357e6d`) y **Equipo Movement Science** (`e2c32f47-b794-4b90-bec4-4fab4b21967a`) despachados entre `9:49–9:51 a. m.` con Doble Alternativa sábado `2:30 p. m.` o lunes `10:00 a. m. MX`.
 
+### 846. Nuevo Lead Prospección Matutina: Nancy Torres (05 de Diciembre de 2026 - 10:01 a. m.)
+*   **Admisión Temprana en Supabase (Regla 1, Regla 3 y Regla 5)**:
+    *   **Nancy Torres** (`@nutri.nancytorres`, Nutrióloga): bienvenida automática disparada a las `9:51 a. m.`. Se despachó propuesta clínica en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa para Zoom hoy sábado `05/12` a las `3:30 p. m.` o lunes `07/12` a las `10:00 a. m. hora Perú`.
+    *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-07T10:30:00`.
+
 
 
 
