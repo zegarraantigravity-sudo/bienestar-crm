@@ -6590,6 +6590,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **YenyFit** (`+52 1 984 249 4288`, *MAMACITA MODE by YenyFit*): bienvenida automática disparada a las `2:16 p. m.`. Se despachó propuesta en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa para Zoom hoy sábado `05/12` a las `3:00 p. m.` o lunes `07/12` a las `9:30 a. m. hora México`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-07T10:30:00`.
 
+### 853. Nuevo Lead Prospección Vespertina: Ciencias Deportivas (05 de Diciembre de 2026 - 2:28 p. m.)
+*   **Admisión Temprana en Supabase (Regla 1, Regla 3 y Regla 5)**:
+    *   **Ciencias Deportivas** (`+52 1 984 543 4005`, Entrenador): bienvenida automática disparada a las `2:26 p. m.`. Se despachó propuesta en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa para Zoom hoy sábado `05/12` a las `3:00 p. m.` o lunes `07/12` a las `9:30 a. m. hora México`.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-07T10:30:00`.
+
 
 
 
