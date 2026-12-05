@@ -6615,6 +6615,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Optimización de Energía y Pipeline (Regla 1, Regla 3 y Regla 5)**:
     *   Se actualizó la **Regla 5** en `AGENTS.md` y `GEMINI.md`: con 30 WhatsApps y 15 Facebooks diarios, **nunca** se registra en CRM ni se persigue con Toque 1, 2 y 3 a quien no respondió o solo disparó un bot de bienvenida automático; únicamente entra al CRM quien responda como humano.
 
+### 858. Cierre Sábado 05/12 en 0/0: 4 Humanos al Lunes + 3 Solo-Bot Cerrados (05 de Diciembre de 2026 - 6:20 p. m.)
+*   **Aplicación Inmediata de Regla 5 + Barrido Final (Regla 1, Regla 3 y Regla 5)**:
+    *   **4 humanos reprogramados al lunes `07/12 10:30 a. m.` (`2026-12-07T10:30:00`):** **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`), **Equipo Quetzport** (`e0ba4266-a844-4f70-82fd-62223a707b74`), **Colega `+52 1 55 3228 5589`** (`335b1693-15cf-4119-b823-6b072858e617`) y **Diana Castro** (`0afe1511-37e4-4340-93ed-914655ee6afe`).
+    *   **3 solo-bot cerrados en `cerrado_perdido` (`sin_respuesta`):** **Karyme Ojeda** (`a845ca69-d4d2-4337-b115-1dbc03cdcc03`), **Leonardo Ortega** (`896dbfd8-7523-47aa-9a46-ce4dfaebb7fb`) y **Pilar / Nutrición Fernández - Ligera Star** (`c2c24def-9e8a-421c-9f37-4768810342d3`).
+    *   *Resultado*: Sábado `05/12` cerrado con **`OVERDUE: 0`** y **`TODAY: 0`**.
+
 
 
 
