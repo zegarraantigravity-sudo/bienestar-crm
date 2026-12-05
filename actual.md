@@ -6600,6 +6600,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Equipo Body Recovery** (`+52 1 993 318 0602`, *BodyRecovery Fisioterapia y Deporte*): bienvenida automática disparada a las `2:28 p. m.`. Se despachó propuesta B2B en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa para Zoom lunes `07/12` a las `9:30 a. m.` o `2:30 p. m. hora México`.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-07T10:30:00`.
 
+### 855. Rebote Judo Anti-Competencia: YenyFit (05 de Diciembre de 2026 - 5:53 p. m.)
+*   **Manejo de Objeción "Ya uso una App" (Regla 1, Regla 3 y Regla 11)**:
+    *   **YenyFit** (`fa2c60f1-8fa6-4e7c-8fb4-4f3b6f40d835`, `+52 1 984 249 4288`): respondió a las `3:55 p. m.` que ya usa una app para sus programaciones. Se respondió con Judo/Rebote diferenciando marca blanca propia + nutrición 28 días + asistente 24/7 y Doble Alternativa lunes `9:30 a. m.` o `2:30 p. m. MX`.
+    *   *Supabase actualizado*: `next_action_date` mantenida en `2026-12-07T10:30:00`.
+
 
 
 
