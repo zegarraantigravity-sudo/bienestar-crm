@@ -6611,6 +6611,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **6 cerrados tras Toque 2 en silencio:** **Aidee Lara** (`dfdb8a48-c1f4-437f-92ee-1ca04bd629f6`), **Bety Centeno** (`87df32a8-d96e-4da8-bbd5-201bdf28ac1d`), **Colega `+52 1 55 3340 4267`** (`e786eef1-40a5-4109-81b5-27beddb339ee`), **Equipo Pronokal Perú** (`6f1696c8-ee67-46ed-b807-ff59e4b4d114`), **Equipo Tribu Hybrid Center** (`345a1ca8-41a3-4ba4-9829-36e3dae93e17`) y **Anytime Fitness Plaza Cedros** (`140c52fa-1956-41fb-b35f-fc84883920c0`).
     *   *Supabase actualizado*: Los 12 movidos formalmente a `cerrado_perdido` (`sin_respuesta`).
 
+### 857. Regla 5 Actualizada: Filtro Estricto Anti-Bot (Solo Respuesta Humana) (05 de Diciembre de 2026 - 6:10 p. m.)
+*   **Optimización de Energía y Pipeline (Regla 1, Regla 3 y Regla 5)**:
+    *   Se actualizó la **Regla 5** en `AGENTS.md` y `GEMINI.md`: con 30 WhatsApps y 15 Facebooks diarios, **nunca** se registra en CRM ni se persigue con Toque 1, 2 y 3 a quien no respondió o solo disparó un bot de bienvenida automático; únicamente entra al CRM quien responda como humano.
+
 
 
 

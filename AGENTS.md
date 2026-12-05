@@ -19,9 +19,10 @@
 - NUNCA ofrecer, prometer, sugerir ni mencionar enviar videos de demostración a ningún prospecto o lead.
 - El ÚNICO objetivo y canal comercial oficial para mostrar el funcionamiento del aplicativo móvil a un cliente potencial es coordinar y agendar una reunión por ZOOM en vivo para mostrar la plataforma en pantalla.
 
-## 5. Regla de Admisión, Registro Temprano y Cadena de Seguimiento en el CRM
-- **Registro Inmediato de Prospectos que Responden (previa confirmación con "DALE" según Regla 3):** Todo prospecto que responda a la prospección diaria (WhatsApp o Facebook) y al que Alberto le despache un mensaje de respuesta, se propone de inmediato para su registro OBLIGATORIO en Supabase (y se guarda tras recibir **"DALE"**) con su bitácora y una `next_action_date` viva programada para el **día siguiente hábil a las 10:30 a. m. (+24 horas)** (salvo que el prospecto ya haya pactado una cita de Zoom para el mismo día), evitando generar alertas rojas falsas en el mismo día de captación.
-- **Cadena de Seguimiento de 3 Toques:** Si el prospecto no responde al mensaje de respuesta, se le realizan hasta 2 toques adicionales de seguimiento estructurado. Si tras el 3er toque persiste el silencio absoluto, se mueve formalmente a `perdido`.
+## 5. Regla de Admisión, Filtro Anti-Bot y Cadena de Seguimiento en el CRM
+- **Filtro Estricto Anti-Bot (Solo Respuesta Humana):** Con 30 WhatsApps y 15 Facebooks diarios, **NUNCA** se carga el CRM ni se persigue con Toque 1, 2 y 3 a quien no respondió al primer mensaje o solo disparó un **bot de bienvenida automático**. Únicamente entra al CRM y a la cadena de seguimiento quien **responda como humano** (ej. *"a ver"*, *"precio"*, *"¿cómo funciona?"*).
+- **Registro Inmediato de Prospectos Humanos (previa confirmación con "DALE" según Regla 3):** Todo prospecto que responda como humano a la prospección diaria (WhatsApp o Facebook) y al que Alberto le despache un mensaje de respuesta, se propone de inmediato para su registro OBLIGATORIO en Supabase (y se guarda tras recibir **"DALE"**) con su bitácora y una `next_action_date` viva programada para el **día siguiente hábil a las 10:30 a. m. (+24 horas)** (salvo que el prospecto ya haya pactado una cita de Zoom para el mismo día), evitando generar alertas rojas falsas en el mismo día de captación.
+- **Cadena de Seguimiento de 3 Toques:** Si el prospecto humano no responde al mensaje de respuesta, se le realizan hasta 2 toques adicionales de seguimiento estructurado. Si tras el 3er toque persiste el silencio absoluto, se mueve formalmente a `perdido`.
 - **Compromiso de Zoom:** Cuando el prospecto acepta y pacta la reunión por Zoom, avanza formalmente al estado `cita_agendada`.
 
 
