@@ -6595,6 +6595,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Ciencias Deportivas** (`+52 1 984 543 4005`, Entrenador): bienvenida automática disparada a las `2:26 p. m.`. Se despachó propuesta en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa para Zoom hoy sábado `05/12` a las `3:00 p. m.` o lunes `07/12` a las `9:30 a. m. hora México`.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-07T10:30:00`.
 
+### 854. Nuevo Lead Prospección Vespertina: Equipo Body Recovery (05 de Diciembre de 2026 - 2:34 p. m.)
+*   **Admisión Temprana en Supabase (Regla 1, Regla 3 y Regla 5)**:
+    *   **Equipo Body Recovery** (`+52 1 993 318 0602`, *BodyRecovery Fisioterapia y Deporte*): bienvenida automática disparada a las `2:28 p. m.`. Se despachó propuesta B2B en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa para Zoom lunes `07/12` a las `9:30 a. m.` o `2:30 p. m. hora México`.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-07T10:30:00`.
+
 
 
 
