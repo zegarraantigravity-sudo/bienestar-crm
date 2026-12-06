@@ -6636,6 +6636,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **YenyFit** (`fa2c60f1-8fa6-4e7c-8fb4-4f3b6f40d835`, `+52 1 984 249 4288`, *MAMACITA MODE by YenyFit*): respondió hoy domingo `4:32 p. m.` aceptando el Zoom (*«Vale está bien puedo dar la oportunidad de escuchar sin compromiso pero podría el día martes 3:30 pm»*).
     *   *Supabase actualizado*: Promovida a **`cita_agendada`** para el **martes 8 de diciembre a las 3:30 p. m. MX (`4:30 p. m. Perú`)**, con recordatorio a las `16:15` (`2026-12-08T16:15:00`).
 
+### 862. Cierre Formal por Desarrollo Propio: Equipo Body Recovery (06 de Diciembre de 2026 - 5:34 p. m.)
+*   **Depuración de Pipeline (Regla 1 y Regla 3)**:
+    *   **Equipo Body Recovery** (`a5129e31-8868-40b8-af7a-d5b580b2f932`, `+52 1 993 318 0602`): respondió hoy domingo `3:38 p. m.` (*«Gracias, ya tenemos una interna de desarrollo propio»*).
+    *   *Supabase actualizado*: Cerrado formalmente en `cerrado_perdido` (`usa_otra_app`).
+
 
 
 
