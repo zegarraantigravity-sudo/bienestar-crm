@@ -6626,6 +6626,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **YenyFit** (`fa2c60f1-8fa6-4e7c-8fb4-4f3b6f40d835`, `+52 1 984 249 4288`): respondió a las `7:33 p. m.` que su app tiene todo menos su marca; se envió rebote invitándola a verla por dentro el lunes `9:30 a. m.` o `2:30 p. m. MX` (`2026-12-07T10:30:00`).
     *   **Manuel Sosa** (`+52 1 993 375 0109`, Entrenador Físico Certificado): respondió como humano a las `7:45 p. m.` pidiendo presentación, origen y propuesta en audio. Creado en `prospecto` con `next_action_date: 2026-12-07T10:30:00`.
 
+### 860. Cierre Dominical en 0/0: Coach Kev Rodriguez y Rómulo e Isabel (06 de Diciembre de 2026 - 10:41 a. m.)
+*   **Depuración Post-24h Ruptura Elegante (Regla 1, Regla 3 y Regla 20)**:
+    *   **Coach Kev Rodriguez** (`cea96e61-97ef-4761-879d-e84e956c5198`, `+52 1 775 191 3016`) y **Rómulo e Isabel** (`0866afc0-60c6-4dbc-a50a-9df4d1897c18`, `+591 69210829`): cumplieron 24h en silencio absoluto tras su Ruptura Elegante de ayer.
+    *   *Supabase actualizado*: Ambos cerrados formalmente en `cerrado_perdido` (`sin_respuesta`). Domingo `06/12` en **`OVERDUE: 0` / `TODAY: 0`**.
+
 
 
 
