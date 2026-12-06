@@ -6621,6 +6621,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **3 solo-bot cerrados en `cerrado_perdido` (`sin_respuesta`):** **Karyme Ojeda** (`a845ca69-d4d2-4337-b115-1dbc03cdcc03`), **Leonardo Ortega** (`896dbfd8-7523-47aa-9a46-ce4dfaebb7fb`) y **Pilar / Nutrición Fernández - Ligera Star** (`c2c24def-9e8a-421c-9f37-4768810342d3`).
     *   *Resultado*: Sábado `05/12` cerrado con **`OVERDUE: 0`** y **`TODAY: 0`**.
 
+### 859. Rebote Marca Propia YenyFit + Nuevo Lead Humano Manuel Sosa (05 de Diciembre de 2026 - 7:52 p. m.)
+*   **Seguimiento Nocturno (Regla 1, Regla 3 y Regla 5)**:
+    *   **YenyFit** (`fa2c60f1-8fa6-4e7c-8fb4-4f3b6f40d835`, `+52 1 984 249 4288`): respondió a las `7:33 p. m.` que su app tiene todo menos su marca; se envió rebote invitándola a verla por dentro el lunes `9:30 a. m.` o `2:30 p. m. MX` (`2026-12-07T10:30:00`).
+    *   **Manuel Sosa** (`+52 1 993 375 0109`, Entrenador Físico Certificado): respondió como humano a las `7:45 p. m.` pidiendo presentación, origen y propuesta en audio. Creado en `prospecto` con `next_action_date: 2026-12-07T10:30:00`.
+
 
 
 
