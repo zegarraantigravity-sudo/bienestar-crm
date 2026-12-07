@@ -6689,6 +6689,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): aceptó hoy `1:32 p. m.` para mañana martes a las `9:00 a. m. CDMX`. Por entrenamiento de Alberto (`9–11 a. m. Perú`) y cita de Diana (`12:00 p. m.`), se le ofreció **2:00 p. m. o 4:30 p. m. CDMX**.
     *   *Supabase actualizado*: `next_action_date` fijada en `2026-12-08T10:30:00`.
 
+### 872. Nuevo Lead Humano: Yessenia Carrión (07 de Diciembre de 2026 - 2:33 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **Yessenia Carrión** (`@yessenia.carrion`, Perú): respondió `A ver` a las `2:21 p. m.`. Se despachó propuesta clínica en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa hoy lunes `4:00 p. m.` o mañana martes `3:00 p. m. Perú`.
+    *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-08T10:30:00`.
+
 
 
 
