@@ -6646,6 +6646,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`): se despachó mensaje de arranque de lunes saludándola por sus eventos del fin de semana y solicitando confirmar **Plan 80 (`$105 USD`)** o **Plan 200 (`$180 USD`)** + Western Union + logo/colores.
     *   *Supabase actualizado*: `next_action_date` fijada en `2026-12-07T16:00:00`.
 
+### 864. Nuevo Lead Humano: L.N. Ingrid García (07 de Diciembre de 2026 - 10:06 a. m.)
+*   **Admisión Humana + Postura de Autoridad (Regla 1, Regla 3 y Regla 5)**:
+    *   **L.N. Ingrid García** (`+52 1 55 6060 0188`, CDMX): respondió a las `10:00 a. m.` (*«Y este quien es?»*). Se respondió con postura de autoridad explicando el directorio público, los 3 dolores reales y Doble Alternativa hoy lunes `3:00 p. m.` o mañana martes `9:00 a. m. CDMX`.
+    *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-08T10:30:00`.
+
 
 
 
