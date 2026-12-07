@@ -6674,6 +6674,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Harold Rivas** (`@ahrivas`, equipo de fútbol *Bella Esperanza de Cañete*): referido por Reybi. Envió audio (`10:15 a. m.`) explicando que está armando el proyecto 2027 en diciembre/primera semana de enero para arrancar la quincena/tercera semana de enero. Alberto envió audio de `2:14` y mensaje corto ofreciendo Zoom esta semana para su presupuesto o retomar la primera semana de enero.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2027-01-04T10:30:00`.
 
+### 869. Cita Agendada Martes 08/12 (12:00 p. m. Perú): Diana Castro (07 de Diciembre de 2026 - 1:57 p. m.)
+*   **Cierre por Conclusión (Regla 1, Regla 3 y Regla 21)**:
+    *   **Diana Castro** (`0afe1511-37e4-4340-93ed-914655ee6afe`, `@dianacastrowellness`): respondió hoy lunes `1:47 p. m.` por audio proponiendo mañana martes `11:00 a. m.` o `12:00 p. m.`. Alberto selló la cita para el **martes 8 de diciembre a las 12:00 p. m. (mediodía, hora Perú)** por entrenamiento a las `9:00 a. m.`.
+    *   *Supabase actualizado*: Promovida a **`cita_agendada`** con recordatorio a las `11:45 a. m.` (`2026-12-08T11:45:00`).
+
 
 
 
