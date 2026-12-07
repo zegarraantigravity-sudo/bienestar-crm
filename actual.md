@@ -6679,6 +6679,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Diana Castro** (`0afe1511-37e4-4340-93ed-914655ee6afe`, `@dianacastrowellness`): respondió hoy lunes `1:47 p. m.` por audio proponiendo mañana martes `11:00 a. m.` o `12:00 p. m.`. Alberto selló la cita para el **martes 8 de diciembre a las 12:00 p. m. (mediodía, hora Perú)** por entrenamiento a las `9:00 a. m.`.
     *   *Supabase actualizado*: Promovida a **`cita_agendada`** con recordatorio a las `11:45 a. m.` (`2026-12-08T11:45:00`).
 
+### 870. Rebote Judo Anti-Software: L.N. Ingrid García (07 de Diciembre de 2026 - 2:18 p. m.)
+*   **Manejo de Objeción "Ya tengo software" (Regla 1, Regla 3 y Regla 11)**:
+    *   **L.N. Ingrid García** (`1cf9d418-4c13-4e60-add5-e42fe838a722`, `+52 1 55 6060 0188`): respondió a la `1:26 p. m.` que ya usa software de consulta. Se respondió con Judo/Rebote diferenciando software de consultorio vs App propia con su marca + asistente 24/7, con Doble Alternativa hoy lunes `3:00 p. m.` o mañana martes `2:00 p. m. CDMX`.
+    *   *Supabase actualizado*: `next_action_date` mantenida en `2026-12-08T10:30:00`.
+
 
 
 
