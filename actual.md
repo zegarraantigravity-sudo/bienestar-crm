@@ -6704,6 +6704,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`, `@yessenia.carrion`): preguntó a las `2:36 p. m.` por el presupuesto mensual. Se respondió con micro-costo desde `S/ 13.33` por paciente al mes y Doble Alternativa hoy lunes `4:00 p. m.` o mañana martes `5:30 p. m. hora Perú`.
     *   *Supabase actualizado*: `next_action_date` mantenida en `2026-12-08T10:30:00`.
 
+### 875. Cita Agendada HOY Lunes 07/12 (4:00 p. m. Perú): Yessenia Carrión (07 de Diciembre de 2026 - 2:55 p. m.)
+*   **Cierre por Conclusión (Regla 1, Regla 3 y Regla 21)**:
+    *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`, `@yessenia.carrion`): confirmó hoy lunes `2:53 p. m.` (*«Esta bien a las 4»*).
+    *   *Supabase actualizado*: Promovida a **`cita_agendada`** para **HOY lunes 7 de diciembre a las 4:00 p. m. hora Perú**, con recordatorio a las `3:45 p. m.` (`2026-12-07T15:45:00`).
+
 
 
 
