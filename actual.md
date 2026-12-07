@@ -6651,6 +6651,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **L.N. Ingrid García** (`+52 1 55 6060 0188`, CDMX): respondió a las `10:00 a. m.` (*«Y este quien es?»*). Se respondió con postura de autoridad explicando el directorio público, los 3 dolores reales y Doble Alternativa hoy lunes `3:00 p. m.` o mañana martes `9:00 a. m. CDMX`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-08T10:30:00`.
 
+### 865. Lote Prioridad 2 Despachado (2 Toque 1 + 3 Toque 2 + 1 Toque 3) (07 de Diciembre de 2026 - 10:25 a. m.)
+*   **Cadena de Seguimiento Lunes 07/12 (Regla 1, Regla 3 y Regla 5)**:
+    *   **2 Toque 1 (`2026-12-08T10:30:00`):** **Manuel Sosa** (`6c43d456-8e0d-4446-b3e5-2e5108de9ab4`) y **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`).
+    *   **3 Toque 2 (`2026-12-08T10:30:00`):** **Equipo Quetzport** (`e0ba4266-a844-4f70-82fd-62223a707b74`), **Colega `+52 1 55 3228 5589`** (`335b1693-15cf-4119-b823-6b072858e617`) y **Colega `+52 1 55 4041 1150`** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`).
+    *   **1 Toque 3 Ruptura Elegante (`2026-12-08T10:30:00`):** **Julio César Tapia** (`ea856b3f-c570-4212-a4c6-f3da2d26c4f3`).
+
 
 
 
