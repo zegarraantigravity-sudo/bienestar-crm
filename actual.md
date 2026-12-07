@@ -6684,6 +6684,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **L.N. Ingrid García** (`1cf9d418-4c13-4e60-add5-e42fe838a722`, `+52 1 55 6060 0188`): respondió a la `1:26 p. m.` que ya usa software de consulta. Se respondió con Judo/Rebote diferenciando software de consultorio vs App propia con su marca + asistente 24/7, con Doble Alternativa hoy lunes `3:00 p. m.` o mañana martes `2:00 p. m. CDMX`.
     *   *Supabase actualizado*: `next_action_date` mantenida en `2026-12-08T10:30:00`.
 
+### 871. Reagendamiento Sutil Martes Tarde: L.N. Mónica Villanueva (07 de Diciembre de 2026 - 2:26 p. m.)
+*   **Cruce de Agenda Respetando Espaciado (Regla 1, Regla 3 y Regla 21)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): aceptó hoy `1:32 p. m.` para mañana martes a las `9:00 a. m. CDMX`. Por entrenamiento de Alberto (`9–11 a. m. Perú`) y cita de Diana (`12:00 p. m.`), se le ofreció **2:00 p. m. o 4:30 p. m. CDMX**.
+    *   *Supabase actualizado*: `next_action_date` fijada en `2026-12-08T10:30:00`.
+
 
 
 
