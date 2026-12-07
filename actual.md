@@ -6669,6 +6669,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Carmen** (`+52 1 55 5623 9024`, CDMX): respondió `A ver` a las `10:30 a. m.`. Se despachó propuesta clínica en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa hoy lunes `3:00 p. m.` o mañana martes `9:00 a. m. CDMX`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-08T10:30:00`.
 
+### 868. Nuevo Referido (Reybi): Harold Rivas — Bella Esperanza de Cañete (07 de Diciembre de 2026 - 10:52 a. m.)
+*   **Admisión y Programación Estratégica 2027 (Regla 1, Regla 3 y Regla 18)**:
+    *   **Harold Rivas** (`@ahrivas`, equipo de fútbol *Bella Esperanza de Cañete*): referido por Reybi. Envió audio (`10:15 a. m.`) explicando que está armando el proyecto 2027 en diciembre/primera semana de enero para arrancar la quincena/tercera semana de enero. Alberto envió audio de `2:14` y mensaje corto ofreciendo Zoom esta semana para su presupuesto o retomar la primera semana de enero.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2027-01-04T10:30:00`.
+
 
 
 
