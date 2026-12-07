@@ -6664,6 +6664,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Erika (Nutrición Renal)** (`305e3382-b739-480e-a909-b91a2b586c0a`): saludo sutil por colegas referidas (`2026-12-09T10:30:00`).
     *   **5 Solo-Bot cerrados en `cerrado_perdido` (`sin_respuesta`):** **Ciencias Deportivas**, **Coach Lexy**, **Equipo Movement Science**, **Liss Badillo** y **Nancy Torres**.
 
+### 867. Nuevo Lead Humano: Carmen (07 de Diciembre de 2026 - 10:47 a. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **Carmen** (`+52 1 55 5623 9024`, CDMX): respondió `A ver` a las `10:30 a. m.`. Se despachó propuesta clínica en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa hoy lunes `3:00 p. m.` o mañana martes `9:00 a. m. CDMX`.
+    *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-08T10:30:00`.
+
 
 
 
