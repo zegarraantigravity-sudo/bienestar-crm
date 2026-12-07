@@ -6641,6 +6641,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Equipo Body Recovery** (`a5129e31-8868-40b8-af7a-d5b580b2f932`, `+52 1 993 318 0602`): respondió hoy domingo `3:38 p. m.` (*«Gracias, ya tenemos una interna de desarrollo propio»*).
     *   *Supabase actualizado*: Cerrado formalmente en `cerrado_perdido` (`usa_otra_app`).
 
+### 863. Retoma de Arranque Pactado: Coach Nidia (07 de Diciembre de 2026 - 10:00 a. m.)
+*   **Cierre por Conclusión + Envolvente por Insumos (Regla 1, Regla 3, Regla 8 y Regla 24)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`): se despachó mensaje de arranque de lunes saludándola por sus eventos del fin de semana y solicitando confirmar **Plan 80 (`$105 USD`)** o **Plan 200 (`$180 USD`)** + Western Union + logo/colores.
+    *   *Supabase actualizado*: `next_action_date` fijada en `2026-12-07T16:00:00`.
+
 
 
 
