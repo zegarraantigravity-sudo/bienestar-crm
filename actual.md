@@ -6699,6 +6699,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): confirmó hoy lunes `2:32 p. m.` (*«A las 2 pm está bien, gracias»*).
     *   *Supabase actualizado*: Promovida a **`cita_agendada`** para el **martes 8 de diciembre a las 2:00 p. m. CDMX (`3:00 p. m. Perú`)**, con recordatorio a las `2:45 p. m. Perú` (`2026-12-08T14:45:00`).
 
+### 874. Protocolo Anti-Descarte por Presupuesto: Yessenia Carrión (07 de Diciembre de 2026 - 2:43 p. m.)
+*   **Regla 16 (Micro-Costo Adaptable) + Doble Alternativa (Regla 1, Regla 3 y Regla 16)**:
+    *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`, `@yessenia.carrion`): preguntó a las `2:36 p. m.` por el presupuesto mensual. Se respondió con micro-costo desde `S/ 13.33` por paciente al mes y Doble Alternativa hoy lunes `4:00 p. m.` o mañana martes `5:30 p. m. hora Perú`.
+    *   *Supabase actualizado*: `next_action_date` mantenida en `2026-12-08T10:30:00`.
+
 
 
 
