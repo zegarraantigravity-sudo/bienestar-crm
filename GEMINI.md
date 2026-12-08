@@ -161,6 +161,16 @@
 - **Western Union Exclusivo en el Extranjero:** Todo cobro internacional (México, EE. UU., Ecuador, etc.) se realiza **exclusivamente vía Western Union** (usando la Plantilla Oficial de `actual.md`). Queda **TERMINANTEMENTE PROHIBIDO** ofrecer transferencias bancarias locales del país del cliente, enlaces de pago con tarjeta o métodos no autorizados.
 - **Cierre Sutil Ante Señal de Compra:** Cuando un prospecto dé luz verde (*«sí, ya»*, *«dale»*, *«va»*), NO cobrar de golpe en frío; aplicar **Cierre por Conclusión + Envolvente por Insumos** con sutileza (confirmar si arrancamos hoy con el anticipo y pedir de una vez su logo, colores, fotos y catálogo para empezar el montaje).
 
+## 25. Plantilla Oficial Obligatoria de Activación de Código de Prueba (`NUT-FLC-*` / `COA-FLC-*`)
+- **Prohibición de Improvisar Pasos o Botones:** Cada vez que Alberto entregue un código de prueba (`NUT-FLC-*` o `COA-FLC-*`), el asistente DEBE usar textualmente esta plantilla oficial (adaptando solo el nombre, el enlace y el código):
+  - **Enlace:** `https://nutri-alberto.bienestarsinexcusas.site/` (o el subdominio indicado)
+  - **Paso 1:** Instalar la aplicación (`«Instalar App»` arriba a la derecha)
+  - **Paso 2:** Iniciar registro (`«Comenzar Mi Plan»` en el centro o `«Acceso Pacientes»` arriba a la derecha)
+  - **Paso 3:** Validación de correo (código de verificación a bandeja de entrada)
+  - **Paso 4:** Código de activación (`NUT-FLC-*` / `COA-FLC-*`)
+  - **Paso 5:** Llenar ficha y clic en `«Enviar»`
+  - **Paso 6:** Generación del plan (~1 hora) + mención de video guía y cotización formal.
+
 
 
 

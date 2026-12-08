@@ -6709,6 +6709,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`, `@yessenia.carrion`): confirmó hoy lunes `2:53 p. m.` (*«Esta bien a las 4»*).
     *   *Supabase actualizado*: Promovida a **`cita_agendada`** para **HOY lunes 7 de diciembre a las 4:00 p. m. hora Perú**, con recordatorio a las `3:45 p. m.` (`2026-12-07T15:45:00`).
 
+### 876. Zoom Ejecutado + Código `NUT-FLC-3VNI` + Cotización PEN (Yessenia Carrión) + Regla 25 (07 de Diciembre de 2026 - 7:35 p. m.)
+*   **Presentación Realizada + Blindaje de Plantilla Oficial (Regla 1, Regla 3, Regla 15 y Regla 25)**:
+    *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`, `@yessenia.carrion`, Lima): Zoom ejecutado con éxito; se generó `Cotizacion_Yessenia_Carrion.docx` (Soles PEN) y se entregó código `NUT-FLC-3VNI` en `nutri-alberto.bienestarsinexcusas.site`. Promovida a **`presentacion_realizada`** (`2026-12-08T10:30:00`).
+    *   **Regla 25:** Registrada la Plantilla Oficial Obligatoria de Activación de Código de Prueba (`NUT-FLC-*` / `COA-FLC-*`) en `AGENTS.md` y `GEMINI.md`.
+
 
 
 
