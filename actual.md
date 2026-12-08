@@ -6722,6 +6722,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cero Ansiedad Comercial (Regla 1, Regla 3 y Regla 10)**:
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`, `@yessenia.carrion`): tras recibir `NUT-FLC-3VNI` y cotización PEN anoche (`7:35 p. m.`), se le da espacio hoy y se programa seguimiento positivo para mañana **miércoles `09/12` (`2026-12-09T10:30:00`)**.
 
+### 879. Ruptura Elegante Post-Silencio: Coach Nidia (08 de Diciembre de 2026 - 9:14 a. m.)
+*   **Cierre de Ciclo sin Desesperación (Regla 1, Regla 3 y Regla 8)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`): tras doble check gris del viernes y lunes, se envió **Ruptura Elegante** dejando su apartado en pausa con puerta abierta.
+    *   *Supabase actualizado*: `next_action_date` fijada en `2026-12-09T10:30:00` (si persiste silencio en 24h pasa a `cerrado_perdido`).
+
 
 
 
