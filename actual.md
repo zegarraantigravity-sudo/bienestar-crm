@@ -6714,6 +6714,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`, `@yessenia.carrion`, Lima): Zoom ejecutado con éxito; se generó `Cotizacion_Yessenia_Carrion.docx` (Soles PEN) y se entregó código `NUT-FLC-3VNI` en `nutri-alberto.bienestarsinexcusas.site`. Promovida a **`presentacion_realizada`** (`2026-12-08T10:30:00`).
     *   **Regla 25:** Registrada la Plantilla Oficial Obligatoria de Activación de Código de Prueba (`NUT-FLC-*` / `COA-FLC-*`) en `AGENTS.md` y `GEMINI.md`.
 
+### 877. Cierre Lunes 07/12 en 0/0: Coach Nidia al Martes (07 de Diciembre de 2026 - 7:56 p. m.)
+*   **Cero Desesperación (Regla 1, Regla 3 y Regla 8)**:
+    *   **Coach Nidia** (`8da39fb4-f8ba-4905-8374-be4c75e62e6b`, `+52 1 81 1485 0188`): mensajes de viernes y lunes en doble check gris; reprogramada para mañana **martes `08/12` (`2026-12-08T10:30:00`)** para evaluar Ruptura Elegante. Lunes `07/12` cerrado en **`OVERDUE: 0` / `TODAY: 0`**.
+
 
 
 
