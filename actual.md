@@ -6762,6 +6762,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`, CDMX): Zoom ejecutado hoy martes `3:00 p. m. Perú` (`2:00 p. m. CDMX`). Le gustó la plataforma y la probará con código `NUT-FLC-IZFY` (bajo volumen de pacientes por estas fechas). Se generó `Cotizacion_LN_Monica_Villanueva.docx` (USD) y se envió plantilla oficial Regla 25.
     *   *Supabase actualizado*: Promovida a **`presentacion_realizada`** (`2026-12-10T10:30:00`).
 
+### 887. Reagendamiento Elegante Post No-Show: YenyFit (08 de Diciembre de 2026 - 4:44 p. m.)
+*   **Rescate Inmediato (Regla 1, Regla 3 y Regla 11)**:
+    *   **YenyFit** (`fa2c60f1-8fa6-4e7c-8fb4-4f3b6f40d835`, `+52 1 984 249 4288`): no ingresó al Zoom de las `4:30 p. m. Perú` (`3:30 p. m. MX`). Alberto salió de la sala y envió reagendamiento elegante para mañana miércoles `09/12` a las `9:00 a. m.` o `2:30 p. m. MX`.
+    *   *Supabase actualizado*: `next_action_date` fijada en `2026-12-09T10:30:00`.
+
 
 
 
