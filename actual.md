@@ -6824,6 +6824,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`+51 904 059 684`, Perú): respondió `Gracias` a las `12:27 a. m.`. Se despachó propuesta clínica en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa hoy jueves `10:15 a. m.` o `3:30 p. m. hora Perú`.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
 
+### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
+*   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`+51 979 790 554`, Perú): respondió `Gracias!` a las `8:19 a. m.`. Se envió cierre directo con Doble Alternativa hoy jueves `10:15 a. m.` o `4:00 p. m. hora Perú` para mostrar la App a dirección.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
+
 
 
 
