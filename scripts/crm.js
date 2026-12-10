@@ -129,7 +129,31 @@ async function main() {
     return;
   }
 
-  console.log('Usage: node scripts/crm.js [get <name> | update <name> ... | create <json>]');
+  if (command === 'due') {
+    const today = args[1] || new Date().toLocaleDateString('en-CA', { timeZone: 'America/Lima' });
+    const cutoff = `${today}T23:59:59`;
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/leads?select=id,contact_name,status,notes`, { headers });
+    const leads = await res.json();
+    const excl = ['cerrado_ganado', 'cerrado_perdido', 'perdido', 'pausado', 'descartado'];
+    const due = leads
+      .filter(l => !excl.includes(l.status))
+      .map(l => {
+        let n = {};
+        try { n = JSON.parse(l.notes || '{}'); } catch {}
+        return {
+          name: l.contact_name,
+          status: l.status,
+          next_action_date: n.next_action_date || null,
+          next_action: n.next_action || null
+        };
+      })
+      .filter(l => l.next_action_date && l.next_action_date <= cutoff)
+      .sort((a, b) => a.next_action_date.localeCompare(b.next_action_date));
+    console.log(JSON.stringify(due, null, 2));
+    return;
+  }
+
+  console.log('Usage: node scripts/crm.js [get <name> | context <n1> ... | due [YYYY-MM-DD] | update <name> ... | create <json>]');
 }
 
 main().catch(err => {

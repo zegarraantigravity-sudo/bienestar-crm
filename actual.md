@@ -6829,6 +6829,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Teresita / Yácomo Casas Centro Nutricional** (`+51 979 790 554`, Perú): respondió `Gracias!` a las `8:19 a. m.`. Se envió cierre directo con Doble Alternativa hoy jueves `10:15 a. m.` o `4:00 p. m. hora Perú` para mostrar la App a dirección.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
 
+### 902. Comando `due` en `scripts/crm.js` (10 de Diciembre de 2026 - 10:19 a. m.)
+*   **Optimización de Auditoría Diaria**:
+    *   Se agregó el subcomando `node scripts/crm.js due [YYYY-MM-DD]` para listar en una sola llamada los leads vencidos y las tareas programadas del día desde `notes.next_action_date` en Supabase.
+
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador): explicó en audio que el `20 de diciembre` llegan sus nuevos productos (GLP-1) y pidió video guía paso a paso. Alberto envió audio explicando personalización + solicitud de catálogo Fuxion + plantilla oficial Regla 25 con código `NUT-FLC-82HF`.
@@ -6838,6 +6842,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Judo/Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Nut. Fergie Patron** (`@fergie.patron.nutricion`): respondió a las `9:06 a. m.` (*«ya uso un software, muchas gracias»*). Se aplicó Judo/Rebote diferenciando software de consultorio vs App propia con su marca + asistente 24/7, con Doble Alternativa hoy jueves `10:15 a. m.` o `3:30 p. m.`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
+
+### 902. Comando `due` en `scripts/crm.js` (10 de Diciembre de 2026 - 10:19 a. m.)
+*   **Optimización de Auditoría Diaria**:
+    *   Se agregó el subcomando `node scripts/crm.js due [YYYY-MM-DD]` para listar en una sola llamada los leads vencidos y las tareas programadas del día desde `notes.next_action_date` en Supabase.
 
 
 
