@@ -6863,6 +6863,13 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): respondió positiva (*«todo bien, hoy termino de llenar mis datos y me familiarizaré más con la app»*). Se acordó escribirle mañana viernes para conocer su experiencia y avanzar con su marca.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` con `next_action_date: 2026-12-11T10:30:00`.
 
+### 908. Plantilla Oficial de Ruptura Elegante con Redes Sociales (10 de Diciembre de 2026 - 11:09 a. m.)
+*   **Redes Oficiales de Bienestar Sin Excusas para Despedidas (`cerrado_perdido`)**:
+    *   Instagram: `https://www.instagram.com/bienestarsinexcusas/`
+    *   TikTok: `https://www.tiktok.com/@bienestarsinexcusas`
+    *   Facebook: `https://www.facebook.com/profile.php?id=61581694331590`
+    *   Se integrarán al cierre de los mensajes de Ruptura Elegante para mantener nutrición pasiva diaria con los videos de Alberto.
+
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador): explicó en audio que el `20 de diciembre` llegan sus nuevos productos (GLP-1) y pidió video guía paso a paso. Alberto envió audio explicando personalización + solicitud de catálogo Fuxion + plantilla oficial Regla 25 con código `NUT-FLC-82HF`.
@@ -6906,6 +6913,13 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Código `NUT-FLC-3VNI` (Regla 1, Regla 3 y Regla 10)**:
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): respondió positiva (*«todo bien, hoy termino de llenar mis datos y me familiarizaré más con la app»*). Se acordó escribirle mañana viernes para conocer su experiencia y avanzar con su marca.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` con `next_action_date: 2026-12-11T10:30:00`.
+
+### 908. Plantilla Oficial de Ruptura Elegante con Redes Sociales (10 de Diciembre de 2026 - 11:09 a. m.)
+*   **Redes Oficiales de Bienestar Sin Excusas para Despedidas (`cerrado_perdido`)**:
+    *   Instagram: `https://www.instagram.com/bienestarsinexcusas/`
+    *   TikTok: `https://www.tiktok.com/@bienestarsinexcusas`
+    *   Facebook: `https://www.facebook.com/profile.php?id=61581694331590`
+    *   Se integrarán al cierre de los mensajes de Ruptura Elegante para mantener nutrición pasiva diaria con los videos de Alberto.
 
 
 
