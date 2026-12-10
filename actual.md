@@ -6827,7 +6827,12 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
     *   **Teresita / Yácomo Casas Centro Nutricional** (`+51 979 790 554`, Perú): respondió `Gracias!` a las `8:19 a. m.`. Se envió cierre directo con Doble Alternativa hoy jueves `10:15 a. m.` o `4:00 p. m. hora Perú` para mostrar la App a dirección.
-    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
+    *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
+
+### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
+*   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador): explicó en audio que el `20 de diciembre` llegan sus nuevos productos (GLP-1) y pidió video guía paso a paso. Alberto envió audio explicando personalización + solicitud de catálogo Fuxion + plantilla oficial Regla 25 con código `NUT-FLC-82HF`.
+    *   *Supabase actualizado*: Promovida a **`presentacion_realizada`** (`2026-12-11T10:30:00`).
 
 
 
