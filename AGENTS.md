@@ -171,6 +171,35 @@
   - **Paso 5:** Llenar ficha y clic en `«Enviar»`
   - **Paso 6:** Generación del plan (~1 hora) + mención de video guía y cotización formal.
 
+  **Plantilla Literal Oficial (copiar/pegar cambiando `[Nombre]` y `[CODIGO]`):**
+  ```text
+  ¡Hola, [Nombre]! 👋 Te comparto el enlace de la plataforma y los pasos directos para activar y armar tu plan clínico de 28 días:
+
+  🔗 Enlace de la plataforma: https://nutri-alberto.bienestarsinexcusas.site/
+
+  📲 Paso 1: Instalar la aplicación
+  Abre el enlace (desde tu celular o en tu computadora) y dale clic al botón que dice «Instalar App» (arriba a la derecha) para que se instale directamente en tu pantalla.
+
+  👤 Paso 2: Iniciar registro
+  Una vez instalada, dale clic al botón verde «Comenzar Mi Plan» (en el centro) o a «Acceso Pacientes» (arriba a la derecha).
+
+  ✉️ Paso 3: Validación de correo
+  Coloca tu correo electrónico. Te llegará un código de verificación a tu bandeja de entrada; ingrésalo en la app para continuar.
+
+  🔑 Paso 4: Código de activación
+  En la siguiente pantalla te pedirá tu código de activación, colocas este: 👉 [CODIGO]
+
+  📝 Paso 5: Llenar tu ficha
+  Completa tus datos y objetivos nutricionales, y al finalizar dale clic a «Enviar».
+
+  ⏱️ Paso 6: Generación del plan
+  ¡Listo! En aproximadamente 1 hora el sistema estructurará y tendrá listo tu plan completo de 28 días en la plataforma para que lo explores a fondo.
+
+  🎥 Te adjunto también un video corto para que te sirva de guía visual en todo el proceso.
+
+  Cualquier duda que tengas en algún paso, me avisas de inmediato. ¡Éxitos! 🚀
+  ```
+
 
 
 

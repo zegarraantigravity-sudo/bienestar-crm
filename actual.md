@@ -6824,10 +6824,22 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`+51 904 059 684`, Perú): respondió `Gracias` a las `12:27 a. m.`. Se despachó propuesta clínica en primera persona atacando los 3 dolores reales (sin `"IA"` ni videos) con Doble Alternativa hoy jueves `10:15 a. m.` o `3:30 p. m. hora Perú`.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
 
+### 912. Zoom Ejecutado + Código `NUT-FLC-FM1K` (Nut. Fergie Patron) y Plantilla Literal Regla 25 (10 de Diciembre de 2026 - 6:17 p. m.)
+*   **Presentación Realizada + Blindaje de Plantilla (Regla 1, Regla 3 y Regla 25)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`, `@fergie.patron.nutricion`): Zoom ejecutado con éxito. Es nutricionista deportiva del **IPD** y le interesó integrar somatocarta e índices deportivos en la App. Se envió la plantilla oficial literal con código `NUT-FLC-FM1K`.
+    *   *Supabase actualizado*: Promovida a **`presentacion_realizada`** con `next_action_date: 2026-12-14T10:30:00` (lunes 14 de diciembre).
+    *   *AGENTS.md actualizado*: Guardada la plantilla literal oficial de la Regla 25 para códigos `NUT-FLC-*`.
+
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Coach +57 300 2512333** (`+57 300 2512333`, Colombia): respondió *«Gracias .»* a las `3:16 p. m.`. Se envió Rebote de alto estatus con Doble Alternativa para Zoom hoy jueves `7:30 p. m.` o mañana viernes `10:30 a. m. (hora Colombia)`.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
+
+### 912. Zoom Ejecutado + Código `NUT-FLC-FM1K` (Nut. Fergie Patron) y Plantilla Literal Regla 25 (10 de Diciembre de 2026 - 6:17 p. m.)
+*   **Presentación Realizada + Blindaje de Plantilla (Regla 1, Regla 3 y Regla 25)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`, `@fergie.patron.nutricion`): Zoom ejecutado con éxito. Es nutricionista deportiva del **IPD** y le interesó integrar somatocarta e índices deportivos en la App. Se envió la plantilla oficial literal con código `NUT-FLC-FM1K`.
+    *   *Supabase actualizado*: Promovida a **`presentacion_realizada`** con `next_action_date: 2026-12-14T10:30:00` (lunes 14 de diciembre).
+    *   *AGENTS.md actualizado*: Guardada la plantilla literal oficial de la Regla 25 para códigos `NUT-FLC-*`.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -6884,10 +6896,22 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 56 3547 9646** (`+52 56 3547 9646`, México): preguntó si era solo para plan de alimentación y luego *«Y que costo tiene ?»*. Se respondió aplicando Regla 16 (micro-costo desde `$4 USD` + 3 dolores, sin decir "IA") y Doble Alternativa para Zoom hoy `6:00 p. m.` o `7:00 p. m. hora CDMX`.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
 
+### 912. Zoom Ejecutado + Código `NUT-FLC-FM1K` (Nut. Fergie Patron) y Plantilla Literal Regla 25 (10 de Diciembre de 2026 - 6:17 p. m.)
+*   **Presentación Realizada + Blindaje de Plantilla (Regla 1, Regla 3 y Regla 25)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`, `@fergie.patron.nutricion`): Zoom ejecutado con éxito. Es nutricionista deportiva del **IPD** y le interesó integrar somatocarta e índices deportivos en la App. Se envió la plantilla oficial literal con código `NUT-FLC-FM1K`.
+    *   *Supabase actualizado*: Promovida a **`presentacion_realizada`** con `next_action_date: 2026-12-14T10:30:00` (lunes 14 de diciembre).
+    *   *AGENTS.md actualizado*: Guardada la plantilla literal oficial de la Regla 25 para códigos `NUT-FLC-*`.
+
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Coach +57 300 2512333** (`+57 300 2512333`, Colombia): respondió *«Gracias .»* a las `3:16 p. m.`. Se envió Rebote de alto estatus con Doble Alternativa para Zoom hoy jueves `7:30 p. m.` o mañana viernes `10:30 a. m. (hora Colombia)`.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
+
+### 912. Zoom Ejecutado + Código `NUT-FLC-FM1K` (Nut. Fergie Patron) y Plantilla Literal Regla 25 (10 de Diciembre de 2026 - 6:17 p. m.)
+*   **Presentación Realizada + Blindaje de Plantilla (Regla 1, Regla 3 y Regla 25)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`, `@fergie.patron.nutricion`): Zoom ejecutado con éxito. Es nutricionista deportiva del **IPD** y le interesó integrar somatocarta e índices deportivos en la App. Se envió la plantilla oficial literal con código `NUT-FLC-FM1K`.
+    *   *Supabase actualizado*: Promovida a **`presentacion_realizada`** con `next_action_date: 2026-12-14T10:30:00` (lunes 14 de diciembre).
+    *   *AGENTS.md actualizado*: Guardada la plantilla literal oficial de la Regla 25 para códigos `NUT-FLC-*`.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -6949,10 +6973,22 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 56 3547 9646** (`+52 56 3547 9646`, México): preguntó si era solo para plan de alimentación y luego *«Y que costo tiene ?»*. Se respondió aplicando Regla 16 (micro-costo desde `$4 USD` + 3 dolores, sin decir "IA") y Doble Alternativa para Zoom hoy `6:00 p. m.` o `7:00 p. m. hora CDMX`.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
 
+### 912. Zoom Ejecutado + Código `NUT-FLC-FM1K` (Nut. Fergie Patron) y Plantilla Literal Regla 25 (10 de Diciembre de 2026 - 6:17 p. m.)
+*   **Presentación Realizada + Blindaje de Plantilla (Regla 1, Regla 3 y Regla 25)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`, `@fergie.patron.nutricion`): Zoom ejecutado con éxito. Es nutricionista deportiva del **IPD** y le interesó integrar somatocarta e índices deportivos en la App. Se envió la plantilla oficial literal con código `NUT-FLC-FM1K`.
+    *   *Supabase actualizado*: Promovida a **`presentacion_realizada`** con `next_action_date: 2026-12-14T10:30:00` (lunes 14 de diciembre).
+    *   *AGENTS.md actualizado*: Guardada la plantilla literal oficial de la Regla 25 para códigos `NUT-FLC-*`.
+
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Coach +57 300 2512333** (`+57 300 2512333`, Colombia): respondió *«Gracias .»* a las `3:16 p. m.`. Se envió Rebote de alto estatus con Doble Alternativa para Zoom hoy jueves `7:30 p. m.` o mañana viernes `10:30 a. m. (hora Colombia)`.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
+
+### 912. Zoom Ejecutado + Código `NUT-FLC-FM1K` (Nut. Fergie Patron) y Plantilla Literal Regla 25 (10 de Diciembre de 2026 - 6:17 p. m.)
+*   **Presentación Realizada + Blindaje de Plantilla (Regla 1, Regla 3 y Regla 25)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`, `@fergie.patron.nutricion`): Zoom ejecutado con éxito. Es nutricionista deportiva del **IPD** y le interesó integrar somatocarta e índices deportivos en la App. Se envió la plantilla oficial literal con código `NUT-FLC-FM1K`.
+    *   *Supabase actualizado*: Promovida a **`presentacion_realizada`** con `next_action_date: 2026-12-14T10:30:00` (lunes 14 de diciembre).
+    *   *AGENTS.md actualizado*: Guardada la plantilla literal oficial de la Regla 25 para códigos `NUT-FLC-*`.
 
 
 
