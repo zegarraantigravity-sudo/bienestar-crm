@@ -6804,6 +6804,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **YenyFit** (`fa2c60f1-8fa6-4e7c-8fb4-4f3b6f40d835`, `+52 1 984 249 4288`): respondió a la `1:30 p. m.` pidiendo reagendar para el **6 de febrero** que regresa de viaje. Alberto validó con altura.
     *   *Supabase actualizado*: Reprogramada en `prospecto` para el **6 de febrero de 2027 a las 10:30 a. m.** (`2027-02-06T10:30:00`).
 
+### 895. Reactivación por Llamada y Cita Jueves 10/12 (9:00 p. m. MX / 10:00 p. m. Perú): Miguel (09 de Diciembre de 2026 - 7:09 p. m.)
+*   **Efecto Ruptura Elegante (Regla 1, Regla 3 y Regla 21)**:
+    *   **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`, `+52 1 55 4041 1150`, antes `Colega Nutrición +52 1 55 4041 1150`): llamó a Alberto tras la Ruptura Elegante, conversaron por teléfono y agendaron Zoom para **mañana jueves 10 de diciembre a las 9:00 p. m. MX (`10:00 p. m. Perú`)**.
+    *   *Supabase actualizado*: Reabierto con nombre **`Miguel`** y promovido a **`cita_agendada`** (`2026-12-10T21:45:00`).
+
 
 
 
