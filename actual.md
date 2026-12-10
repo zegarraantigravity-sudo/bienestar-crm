@@ -6874,6 +6874,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Reactivación Limpia (Regla 1, Regla 3 y Regla 11)**:
     *   **David Godoy** (`fc83b2a4-10ca-449a-a05c-947c383af072`, `Godoy Fitness`, `+51 917 825 485`): se envió toque de reactivación limpio enfocado en la campaña de enero 2027, sin mencionar el conflicto pasado. Se mantiene en `cerrado_perdido` hasta obtener respuesta.
 
+### 910. Nuevo Lead Humano: Colega Nutrición +52 56 3547 9646 (10 de Diciembre de 2026 - 5:16 p. m.)
+*   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
+    *   **Colega Nutrición +52 56 3547 9646** (`+52 56 3547 9646`, México): preguntó si era solo para plan de alimentación y luego *«Y que costo tiene ?»*. Se respondió aplicando Regla 16 (micro-costo desde `$4 USD` + 3 dolores, sin decir "IA") y Doble Alternativa para Zoom hoy `6:00 p. m.` o `7:00 p. m. hora CDMX`.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
+
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador): explicó en audio que el `20 de diciembre` llegan sus nuevos productos (GLP-1) y pidió video guía paso a paso. Alberto envió audio explicando personalización + solicitud de catálogo Fuxion + plantilla oficial Regla 25 con código `NUT-FLC-82HF`.
@@ -6928,6 +6933,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 909. Toque de Reactivación Rumbo a Enero: David Godoy (10 de Diciembre de 2026 - 1:24 p. m.)
 *   **Reactivación Limpia (Regla 1, Regla 3 y Regla 11)**:
     *   **David Godoy** (`fc83b2a4-10ca-449a-a05c-947c383af072`, `Godoy Fitness`, `+51 917 825 485`): se envió toque de reactivación limpio enfocado en la campaña de enero 2027, sin mencionar el conflicto pasado. Se mantiene en `cerrado_perdido` hasta obtener respuesta.
+
+### 910. Nuevo Lead Humano: Colega Nutrición +52 56 3547 9646 (10 de Diciembre de 2026 - 5:16 p. m.)
+*   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
+    *   **Colega Nutrición +52 56 3547 9646** (`+52 56 3547 9646`, México): preguntó si era solo para plan de alimentación y luego *«Y que costo tiene ?»*. Se respondió aplicando Regla 16 (micro-costo desde `$4 USD` + 3 dolores, sin decir "IA") y Doble Alternativa para Zoom hoy `6:00 p. m.` o `7:00 p. m. hora CDMX`.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
 
 
 
