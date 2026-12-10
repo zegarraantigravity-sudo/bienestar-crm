@@ -6834,6 +6834,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador): explicó en audio que el `20 de diciembre` llegan sus nuevos productos (GLP-1) y pidió video guía paso a paso. Alberto envió audio explicando personalización + solicitud de catálogo Fuxion + plantilla oficial Regla 25 con código `NUT-FLC-82HF`.
     *   *Supabase actualizado*: Promovida a **`presentacion_realizada`** (`2026-12-11T10:30:00`).
 
+### 901. Nuevo Lead Humano + Rebote Anti-Software: Nut. Fergie Patron (10 de Diciembre de 2026 - 9:33 a. m.)
+*   **Admisión Humana + Judo/Rebote (Regla 1, Regla 3 y Regla 5)**:
+    *   **Nut. Fergie Patron** (`@fergie.patron.nutricion`): respondió a las `9:06 a. m.` (*«ya uso un software, muchas gracias»*). Se aplicó Judo/Rebote diferenciando software de consultorio vs App propia con su marca + asistente 24/7, con Doble Alternativa hoy jueves `10:15 a. m.` o `3:30 p. m.`.
+    *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-11T10:30:00`.
+
 
 
 
