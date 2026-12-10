@@ -6850,6 +6850,14 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`): Toque 2 enviado con Doble Alternativa hoy `1:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   *Supabase actualizado*: Los 3 con `next_action_date: 2026-12-11T10:30:00`.
 
+### 906. Cierre en Lote (4 leads) y Seguimientos (3 leads) (10 de Diciembre de 2026 - 10:54 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Erika (Nutrición Renal)** (`305e3382-b739-480e-a909-b91a2b586c0a`), **Christian Andrade** (`31a77cee-8d59-48ed-a9f9-073128ee6e83`), **L.N. Ingrid García** (`1cf9d418-4c13-4e60-add5-e42fe838a722`) y **Manuel Sosa** (`6c43d456-8e0d-4446-b3e5-2e5108de9ab4`) cerrados formalmente a `cerrado_perdido` tras 24h sin respuesta a Ruptura/Despedida Elegante.
+*   **Seguimientos Activos (`2026-12-11T10:30:00`)**:
+    *   **Carmen** (`b43bf30e-939a-4e2d-ab23-8200f09c73a7`): Toque 3 (Ruptura Elegante) enviado.
+    *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): Toque 2 de experiencia (`NUT-FLC-3VNI`) enviado.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): Toque 1 de experiencia (`NUT-FLC-IZFY`) enviado.
+
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador): explicó en audio que el `20 de diciembre` llegan sus nuevos productos (GLP-1) y pidió video guía paso a paso. Alberto envió audio explicando personalización + solicitud de catálogo Fuxion + plantilla oficial Regla 25 con código `NUT-FLC-82HF`.
@@ -6880,6 +6888,14 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`): Toque 2 enviado con Doble Alternativa hoy `1:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`): Toque 2 enviado con Doble Alternativa hoy `1:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   *Supabase actualizado*: Los 3 con `next_action_date: 2026-12-11T10:30:00`.
+
+### 906. Cierre en Lote (4 leads) y Seguimientos (3 leads) (10 de Diciembre de 2026 - 10:54 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Erika (Nutrición Renal)** (`305e3382-b739-480e-a909-b91a2b586c0a`), **Christian Andrade** (`31a77cee-8d59-48ed-a9f9-073128ee6e83`), **L.N. Ingrid García** (`1cf9d418-4c13-4e60-add5-e42fe838a722`) y **Manuel Sosa** (`6c43d456-8e0d-4446-b3e5-2e5108de9ab4`) cerrados formalmente a `cerrado_perdido` tras 24h sin respuesta a Ruptura/Despedida Elegante.
+*   **Seguimientos Activos (`2026-12-11T10:30:00`)**:
+    *   **Carmen** (`b43bf30e-939a-4e2d-ab23-8200f09c73a7`): Toque 3 (Ruptura Elegante) enviado.
+    *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): Toque 2 de experiencia (`NUT-FLC-3VNI`) enviado.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): Toque 1 de experiencia (`NUT-FLC-IZFY`) enviado.
 
 
 
