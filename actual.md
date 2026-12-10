@@ -6833,6 +6833,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Optimización de Auditoría Diaria**:
     *   Se agregó el subcomando `node scripts/crm.js due [YYYY-MM-DD]` para listar en una sola llamada los leads vencidos y las tareas programadas del día desde `notes.next_action_date` en Supabase.
 
+### 903. Cita Agendada: Nut. Fergie Patron (10 de Diciembre de 2026 - 10:32 a. m.)
+*   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`, `@fergie.patron.nutricion`): confirmó disponibilidad hoy jueves a las `3:30 p. m.` tras el rebote anti-software. Se confirmó la cita y envío de enlace a las `3:15 p. m.`.
+    *   *Supabase actualizado*: Promovida a **`cita_agendada`** con `next_action_date: 2026-12-10T15:15:00`.
+
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`, Ecuador): explicó en audio que el `20 de diciembre` llegan sus nuevos productos (GLP-1) y pidió video guía paso a paso. Alberto envió audio explicando personalización + solicitud de catálogo Fuxion + plantilla oficial Regla 25 con código `NUT-FLC-82HF`.
@@ -6846,6 +6851,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 902. Comando `due` en `scripts/crm.js` (10 de Diciembre de 2026 - 10:19 a. m.)
 *   **Optimización de Auditoría Diaria**:
     *   Se agregó el subcomando `node scripts/crm.js due [YYYY-MM-DD]` para listar en una sola llamada los leads vencidos y las tareas programadas del día desde `notes.next_action_date` en Supabase.
+
+### 903. Cita Agendada: Nut. Fergie Patron (10 de Diciembre de 2026 - 10:32 a. m.)
+*   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`, `@fergie.patron.nutricion`): confirmó disponibilidad hoy jueves a las `3:30 p. m.` tras el rebote anti-software. Se confirmó la cita y envío de enlace a las `3:15 p. m.`.
+    *   *Supabase actualizado*: Promovida a **`cita_agendada`** con `next_action_date: 2026-12-10T15:15:00`.
 
 
 
