@@ -6836,6 +6836,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach +57 300 2512333** (`1cbfdd0c-d8e7-449b-b848-ffb07589ee51`): respondió nuevamente *«Gracias .»* a las `7:50 a. m.`. Se envió Ruptura Elegante con las 3 redes oficiales y se cerró a `cerrado_perdido`.
     *   *Nota operativa*: WhatsApp mostró alerta de restricción temporal para iniciar nuevos chats en frío desde ese número.
 
+### 914. Reagendamiento Post No-Show: Miguel (11 de Diciembre de 2026 - 10:31 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`, `+52 1 55 4041 1150`): no respondió ayer al enlace de Zoom de las `9:00 p. m. MX`. Se envió reagendamiento elegante sin reclamos con Doble Alternativa hoy viernes `3:00 p. m.` o `6:00 p. m. (hora México)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-12T10:30:00`.
+
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Coach +57 300 2512333** (`+57 300 2512333`, Colombia): respondió *«Gracias .»* a las `3:16 p. m.`. Se envió Rebote de alto estatus con Doble Alternativa para Zoom hoy jueves `7:30 p. m.` o mañana viernes `10:30 a. m. (hora Colombia)`.
@@ -6852,6 +6857,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Isabel Montero**: respondió a las `7:16 a. m.` que por el momento prefieren esperar. Se envió Despedida Elegante con las 3 redes oficiales y se cerró a `cerrado_perdido`.
     *   **Coach +57 300 2512333** (`1cbfdd0c-d8e7-449b-b848-ffb07589ee51`): respondió nuevamente *«Gracias .»* a las `7:50 a. m.`. Se envió Ruptura Elegante con las 3 redes oficiales y se cerró a `cerrado_perdido`.
     *   *Nota operativa*: WhatsApp mostró alerta de restricción temporal para iniciar nuevos chats en frío desde ese número.
+
+### 914. Reagendamiento Post No-Show: Miguel (11 de Diciembre de 2026 - 10:31 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`, `+52 1 55 4041 1150`): no respondió ayer al enlace de Zoom de las `9:00 p. m. MX`. Se envió reagendamiento elegante sin reclamos con Doble Alternativa hoy viernes `3:00 p. m.` o `6:00 p. m. (hora México)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-12T10:30:00`.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -6920,6 +6930,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach +57 300 2512333** (`1cbfdd0c-d8e7-449b-b848-ffb07589ee51`): respondió nuevamente *«Gracias .»* a las `7:50 a. m.`. Se envió Ruptura Elegante con las 3 redes oficiales y se cerró a `cerrado_perdido`.
     *   *Nota operativa*: WhatsApp mostró alerta de restricción temporal para iniciar nuevos chats en frío desde ese número.
 
+### 914. Reagendamiento Post No-Show: Miguel (11 de Diciembre de 2026 - 10:31 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`, `+52 1 55 4041 1150`): no respondió ayer al enlace de Zoom de las `9:00 p. m. MX`. Se envió reagendamiento elegante sin reclamos con Doble Alternativa hoy viernes `3:00 p. m.` o `6:00 p. m. (hora México)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-12T10:30:00`.
+
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Coach +57 300 2512333** (`+57 300 2512333`, Colombia): respondió *«Gracias .»* a las `3:16 p. m.`. Se envió Rebote de alto estatus con Doble Alternativa para Zoom hoy jueves `7:30 p. m.` o mañana viernes `10:30 a. m. (hora Colombia)`.
@@ -6936,6 +6951,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Isabel Montero**: respondió a las `7:16 a. m.` que por el momento prefieren esperar. Se envió Despedida Elegante con las 3 redes oficiales y se cerró a `cerrado_perdido`.
     *   **Coach +57 300 2512333** (`1cbfdd0c-d8e7-449b-b848-ffb07589ee51`): respondió nuevamente *«Gracias .»* a las `7:50 a. m.`. Se envió Ruptura Elegante con las 3 redes oficiales y se cerró a `cerrado_perdido`.
     *   *Nota operativa*: WhatsApp mostró alerta de restricción temporal para iniciar nuevos chats en frío desde ese número.
+
+### 914. Reagendamiento Post No-Show: Miguel (11 de Diciembre de 2026 - 10:31 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`, `+52 1 55 4041 1150`): no respondió ayer al enlace de Zoom de las `9:00 p. m. MX`. Se envió reagendamiento elegante sin reclamos con Doble Alternativa hoy viernes `3:00 p. m.` o `6:00 p. m. (hora México)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-12T10:30:00`.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -7009,6 +7029,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Coach +57 300 2512333** (`1cbfdd0c-d8e7-449b-b848-ffb07589ee51`): respondió nuevamente *«Gracias .»* a las `7:50 a. m.`. Se envió Ruptura Elegante con las 3 redes oficiales y se cerró a `cerrado_perdido`.
     *   *Nota operativa*: WhatsApp mostró alerta de restricción temporal para iniciar nuevos chats en frío desde ese número.
 
+### 914. Reagendamiento Post No-Show: Miguel (11 de Diciembre de 2026 - 10:31 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`, `+52 1 55 4041 1150`): no respondió ayer al enlace de Zoom de las `9:00 p. m. MX`. Se envió reagendamiento elegante sin reclamos con Doble Alternativa hoy viernes `3:00 p. m.` o `6:00 p. m. (hora México)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-12T10:30:00`.
+
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Coach +57 300 2512333** (`+57 300 2512333`, Colombia): respondió *«Gracias .»* a las `3:16 p. m.`. Se envió Rebote de alto estatus con Doble Alternativa para Zoom hoy jueves `7:30 p. m.` o mañana viernes `10:30 a. m. (hora Colombia)`.
@@ -7025,6 +7050,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Isabel Montero**: respondió a las `7:16 a. m.` que por el momento prefieren esperar. Se envió Despedida Elegante con las 3 redes oficiales y se cerró a `cerrado_perdido`.
     *   **Coach +57 300 2512333** (`1cbfdd0c-d8e7-449b-b848-ffb07589ee51`): respondió nuevamente *«Gracias .»* a las `7:50 a. m.`. Se envió Ruptura Elegante con las 3 redes oficiales y se cerró a `cerrado_perdido`.
     *   *Nota operativa*: WhatsApp mostró alerta de restricción temporal para iniciar nuevos chats en frío desde ese número.
+
+### 914. Reagendamiento Post No-Show: Miguel (11 de Diciembre de 2026 - 10:31 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`, `+52 1 55 4041 1150`): no respondió ayer al enlace de Zoom de las `9:00 p. m. MX`. Se envió reagendamiento elegante sin reclamos con Doble Alternativa hoy viernes `3:00 p. m.` o `6:00 p. m. (hora México)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-12T10:30:00`.
 
 
 
