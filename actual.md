@@ -6851,6 +6851,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): respondió que estuvo con mucho trabajo y se enfermó, pero que le pareció un excelente programa y lo probará. Se envió mensaje empático deseándole pronta recuperación.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` con `next_action_date: 2026-12-15T10:30:00` (martes 15 de diciembre).
 
+### 917. Cierre por Silencio: Carmen (11 de Diciembre de 2026 - 2:19 p. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Carmen** (`b43bf30e-939a-4e2d-ab23-8200f09c73a7`, `+52 1 55 5623 9024`): cerrada formalmente a `cerrado_perdido` tras 24h sin respuesta al Toque 3 (Ruptura Elegante).
+
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Coach +57 300 2512333** (`+57 300 2512333`, Colombia): respondió *«Gracias .»* a las `3:16 p. m.`. Se envió Rebote de alto estatus con Doble Alternativa para Zoom hoy jueves `7:30 p. m.` o mañana viernes `10:30 a. m. (hora Colombia)`.
@@ -6882,6 +6886,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Prueba `NUT-FLC-IZFY` (Regla 1, Regla 3 y Regla 10)**:
     *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): respondió que estuvo con mucho trabajo y se enfermó, pero que le pareció un excelente programa y lo probará. Se envió mensaje empático deseándole pronta recuperación.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` con `next_action_date: 2026-12-15T10:30:00` (martes 15 de diciembre).
+
+### 917. Cierre por Silencio: Carmen (11 de Diciembre de 2026 - 2:19 p. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Carmen** (`b43bf30e-939a-4e2d-ab23-8200f09c73a7`, `+52 1 55 5623 9024`): cerrada formalmente a `cerrado_perdido` tras 24h sin respuesta al Toque 3 (Ruptura Elegante).
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -6965,6 +6973,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): respondió que estuvo con mucho trabajo y se enfermó, pero que le pareció un excelente programa y lo probará. Se envió mensaje empático deseándole pronta recuperación.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` con `next_action_date: 2026-12-15T10:30:00` (martes 15 de diciembre).
 
+### 917. Cierre por Silencio: Carmen (11 de Diciembre de 2026 - 2:19 p. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Carmen** (`b43bf30e-939a-4e2d-ab23-8200f09c73a7`, `+52 1 55 5623 9024`): cerrada formalmente a `cerrado_perdido` tras 24h sin respuesta al Toque 3 (Ruptura Elegante).
+
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Coach +57 300 2512333** (`+57 300 2512333`, Colombia): respondió *«Gracias .»* a las `3:16 p. m.`. Se envió Rebote de alto estatus con Doble Alternativa para Zoom hoy jueves `7:30 p. m.` o mañana viernes `10:30 a. m. (hora Colombia)`.
@@ -6996,6 +7008,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Prueba `NUT-FLC-IZFY` (Regla 1, Regla 3 y Regla 10)**:
     *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): respondió que estuvo con mucho trabajo y se enfermó, pero que le pareció un excelente programa y lo probará. Se envió mensaje empático deseándole pronta recuperación.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` con `next_action_date: 2026-12-15T10:30:00` (martes 15 de diciembre).
+
+### 917. Cierre por Silencio: Carmen (11 de Diciembre de 2026 - 2:19 p. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Carmen** (`b43bf30e-939a-4e2d-ab23-8200f09c73a7`, `+52 1 55 5623 9024`): cerrada formalmente a `cerrado_perdido` tras 24h sin respuesta al Toque 3 (Ruptura Elegante).
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -7084,6 +7100,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): respondió que estuvo con mucho trabajo y se enfermó, pero que le pareció un excelente programa y lo probará. Se envió mensaje empático deseándole pronta recuperación.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` con `next_action_date: 2026-12-15T10:30:00` (martes 15 de diciembre).
 
+### 917. Cierre por Silencio: Carmen (11 de Diciembre de 2026 - 2:19 p. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Carmen** (`b43bf30e-939a-4e2d-ab23-8200f09c73a7`, `+52 1 55 5623 9024`): cerrada formalmente a `cerrado_perdido` tras 24h sin respuesta al Toque 3 (Ruptura Elegante).
+
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Coach +57 300 2512333** (`+57 300 2512333`, Colombia): respondió *«Gracias .»* a las `3:16 p. m.`. Se envió Rebote de alto estatus con Doble Alternativa para Zoom hoy jueves `7:30 p. m.` o mañana viernes `10:30 a. m. (hora Colombia)`.
@@ -7115,6 +7135,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Prueba `NUT-FLC-IZFY` (Regla 1, Regla 3 y Regla 10)**:
     *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): respondió que estuvo con mucho trabajo y se enfermó, pero que le pareció un excelente programa y lo probará. Se envió mensaje empático deseándole pronta recuperación.
     *   *Supabase actualizado*: Bitácora actualizada en `presentacion_realizada` con `next_action_date: 2026-12-15T10:30:00` (martes 15 de diciembre).
+
+### 917. Cierre por Silencio: Carmen (11 de Diciembre de 2026 - 2:19 p. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Carmen** (`b43bf30e-939a-4e2d-ab23-8200f09c73a7`, `+52 1 55 5623 9024`): cerrada formalmente a `cerrado_perdido` tras 24h sin respuesta al Toque 3 (Ruptura Elegante).
 
 
 
