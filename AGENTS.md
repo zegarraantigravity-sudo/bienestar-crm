@@ -3,7 +3,7 @@
 ## 1. Archivo de Control y Memoria (`actual.md`)
 - SIEMPRE que se realice cualquier tarea, mejora, corrección de bug, cambio de código o configuración, debe registrarse y actualizarse inmediatamente en `actual.md`.
 - Cuando Alberto inicie una conversación y diga "lee actual", se debe leer `actual.md` de inmediato para tener el 100% del contexto del proyecto.
-- `actual.md` debe mantenerse siempre sincronizado y respaldado con `git commit` y `git push`.
+- `actual.md` debe mantenerse siempre sincronizado y respaldado con `git commit` y `git push`. Tras recibir **"DALE"**, ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos sin bloquear al usuario.
 
 ## 2. Permiso Previo Obligatorio (No actuar por cuenta propia)
 - Cuando Alberto pregunte algo, el asistente DEBE responder primero con total claridad, explicación o propuesta técnica y PEDIR PERMISO.

@@ -6876,6 +6876,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-12T10:15:00`.
 
+### 923. Regla de Velocidad en `git push` (11 de Diciembre de 2026 - 5:23 p. m.)
+*   **Optimización de Respuesta (`AGENTS.md` Regla 1)**:
+    *   Se añadió la regla de ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos tras recibir **"DALE"**.
+
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **Ronald Fuentes** (`@ronaldfp23`): respondió *«A ver»* a las `2:38 p. m.`. Se envió propuesta en primera persona (+1,300 ejercicios en video, dietas 28 días, asistente virtual 24/7) y Doble Alternativa para Zoom hoy viernes `4:15 p. m.` o `7:00 p. m. (hora Perú)`.
@@ -6885,6 +6889,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-12T10:15:00`.
+
+### 923. Regla de Velocidad en `git push` (11 de Diciembre de 2026 - 5:23 p. m.)
+*   **Optimización de Respuesta (`AGENTS.md` Regla 1)**:
+    *   Se añadió la regla de ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos tras recibir **"DALE"**.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -6943,6 +6951,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-12T10:15:00`.
 
+### 923. Regla de Velocidad en `git push` (11 de Diciembre de 2026 - 5:23 p. m.)
+*   **Optimización de Respuesta (`AGENTS.md` Regla 1)**:
+    *   Se añadió la regla de ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos tras recibir **"DALE"**.
+
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **Ronald Fuentes** (`@ronaldfp23`): respondió *«A ver»* a las `2:38 p. m.`. Se envió propuesta en primera persona (+1,300 ejercicios en video, dietas 28 días, asistente virtual 24/7) y Doble Alternativa para Zoom hoy viernes `4:15 p. m.` o `7:00 p. m. (hora Perú)`.
@@ -6952,6 +6964,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-12T10:15:00`.
+
+### 923. Regla de Velocidad en `git push` (11 de Diciembre de 2026 - 5:23 p. m.)
+*   **Optimización de Respuesta (`AGENTS.md` Regla 1)**:
+    *   Se añadió la regla de ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos tras recibir **"DALE"**.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -7060,6 +7076,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-12T10:15:00`.
 
+### 923. Regla de Velocidad en `git push` (11 de Diciembre de 2026 - 5:23 p. m.)
+*   **Optimización de Respuesta (`AGENTS.md` Regla 1)**:
+    *   Se añadió la regla de ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos tras recibir **"DALE"**.
+
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **Ronald Fuentes** (`@ronaldfp23`): respondió *«A ver»* a las `2:38 p. m.`. Se envió propuesta en primera persona (+1,300 ejercicios en video, dietas 28 días, asistente virtual 24/7) y Doble Alternativa para Zoom hoy viernes `4:15 p. m.` o `7:00 p. m. (hora Perú)`.
@@ -7069,6 +7089,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-12T10:15:00`.
+
+### 923. Regla de Velocidad en `git push` (11 de Diciembre de 2026 - 5:23 p. m.)
+*   **Optimización de Respuesta (`AGENTS.md` Regla 1)**:
+    *   Se añadió la regla de ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos tras recibir **"DALE"**.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7127,6 +7151,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-12T10:15:00`.
 
+### 923. Regla de Velocidad en `git push` (11 de Diciembre de 2026 - 5:23 p. m.)
+*   **Optimización de Respuesta (`AGENTS.md` Regla 1)**:
+    *   Se añadió la regla de ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos tras recibir **"DALE"**.
+
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **Ronald Fuentes** (`@ronaldfp23`): respondió *«A ver»* a las `2:38 p. m.`. Se envió propuesta en primera persona (+1,300 ejercicios en video, dietas 28 días, asistente virtual 24/7) y Doble Alternativa para Zoom hoy viernes `4:15 p. m.` o `7:00 p. m. (hora Perú)`.
@@ -7136,6 +7164,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-12T10:15:00`.
+
+### 923. Regla de Velocidad en `git push` (11 de Diciembre de 2026 - 5:23 p. m.)
+*   **Optimización de Respuesta (`AGENTS.md` Regla 1)**:
+    *   Se añadió la regla de ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos tras recibir **"DALE"**.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -7249,6 +7281,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-12T10:15:00`.
 
+### 923. Regla de Velocidad en `git push` (11 de Diciembre de 2026 - 5:23 p. m.)
+*   **Optimización de Respuesta (`AGENTS.md` Regla 1)**:
+    *   Se añadió la regla de ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos tras recibir **"DALE"**.
+
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **Ronald Fuentes** (`@ronaldfp23`): respondió *«A ver»* a las `2:38 p. m.`. Se envió propuesta en primera persona (+1,300 ejercicios en video, dietas 28 días, asistente virtual 24/7) y Doble Alternativa para Zoom hoy viernes `4:15 p. m.` o `7:00 p. m. (hora Perú)`.
@@ -7258,6 +7294,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-12T10:15:00`.
+
+### 923. Regla de Velocidad en `git push` (11 de Diciembre de 2026 - 5:23 p. m.)
+*   **Optimización de Respuesta (`AGENTS.md` Regla 1)**:
+    *   Se añadió la regla de ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos tras recibir **"DALE"**.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7316,6 +7356,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-12T10:15:00`.
 
+### 923. Regla de Velocidad en `git push` (11 de Diciembre de 2026 - 5:23 p. m.)
+*   **Optimización de Respuesta (`AGENTS.md` Regla 1)**:
+    *   Se añadió la regla de ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos tras recibir **"DALE"**.
+
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **Ronald Fuentes** (`@ronaldfp23`): respondió *«A ver»* a las `2:38 p. m.`. Se envió propuesta en primera persona (+1,300 ejercicios en video, dietas 28 días, asistente virtual 24/7) y Doble Alternativa para Zoom hoy viernes `4:15 p. m.` o `7:00 p. m. (hora Perú)`.
@@ -7325,6 +7369,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-12T10:15:00`.
+
+### 923. Regla de Velocidad en `git push` (11 de Diciembre de 2026 - 5:23 p. m.)
+*   **Optimización de Respuesta (`AGENTS.md` Regla 1)**:
+    *   Se añadió la regla de ejecutar Supabase + `actual.md` + `git commit` en local y lanzar `git push` en segundo plano (`WaitMsBeforeAsync: 500`) para responder en segundos tras recibir **"DALE"**.
 
 
 
