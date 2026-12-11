@@ -6866,6 +6866,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`) y **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`): Toque 2 enviado con Doble Alternativa hoy viernes `7:00 p. m.` o mañana sábado `10:30 a. m. hora Perú`.
     *   **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`): Toque 2 enviado con Doble Alternativa hoy viernes `6:00 p. m.` o mañana sábado `9:30 a. m. hora CDMX`.
 
+### 920. Nuevo Lead Humano: Colega Nutrición +52 1 612 157 8619 (11 de Diciembre de 2026 - 2:37 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **Colega Nutrición +52 1 612 157 8619** (`+52 1 612 157 8619`, México): respondió *«a ver»* a las `2:32 p. m.`. Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom hoy viernes `5:00 p. m.` o `7:00 p. m. hora CDMX`, solicitando su nombre.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-12T10:30:00`.
+
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Coach +57 300 2512333** (`+57 300 2512333`, Colombia): respondió *«Gracias .»* a las `3:16 p. m.`. Se envió Rebote de alto estatus con Doble Alternativa para Zoom hoy jueves `7:30 p. m.` o mañana viernes `10:30 a. m. (hora Colombia)`.
@@ -6912,6 +6917,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-12T10:30:00`)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`) y **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`): Toque 2 enviado con Doble Alternativa hoy viernes `7:00 p. m.` o mañana sábado `10:30 a. m. hora Perú`.
     *   **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`): Toque 2 enviado con Doble Alternativa hoy viernes `6:00 p. m.` o mañana sábado `9:30 a. m. hora CDMX`.
+
+### 920. Nuevo Lead Humano: Colega Nutrición +52 1 612 157 8619 (11 de Diciembre de 2026 - 2:37 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **Colega Nutrición +52 1 612 157 8619** (`+52 1 612 157 8619`, México): respondió *«a ver»* a las `2:32 p. m.`. Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom hoy viernes `5:00 p. m.` o `7:00 p. m. hora CDMX`, solicitando su nombre.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-12T10:30:00`.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -7010,6 +7020,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`) y **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`): Toque 2 enviado con Doble Alternativa hoy viernes `7:00 p. m.` o mañana sábado `10:30 a. m. hora Perú`.
     *   **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`): Toque 2 enviado con Doble Alternativa hoy viernes `6:00 p. m.` o mañana sábado `9:30 a. m. hora CDMX`.
 
+### 920. Nuevo Lead Humano: Colega Nutrición +52 1 612 157 8619 (11 de Diciembre de 2026 - 2:37 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **Colega Nutrición +52 1 612 157 8619** (`+52 1 612 157 8619`, México): respondió *«a ver»* a las `2:32 p. m.`. Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom hoy viernes `5:00 p. m.` o `7:00 p. m. hora CDMX`, solicitando su nombre.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-12T10:30:00`.
+
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Coach +57 300 2512333** (`+57 300 2512333`, Colombia): respondió *«Gracias .»* a las `3:16 p. m.`. Se envió Rebote de alto estatus con Doble Alternativa para Zoom hoy jueves `7:30 p. m.` o mañana viernes `10:30 a. m. (hora Colombia)`.
@@ -7056,6 +7071,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-12T10:30:00`)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`) y **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`): Toque 2 enviado con Doble Alternativa hoy viernes `7:00 p. m.` o mañana sábado `10:30 a. m. hora Perú`.
     *   **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`): Toque 2 enviado con Doble Alternativa hoy viernes `6:00 p. m.` o mañana sábado `9:30 a. m. hora CDMX`.
+
+### 920. Nuevo Lead Humano: Colega Nutrición +52 1 612 157 8619 (11 de Diciembre de 2026 - 2:37 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **Colega Nutrición +52 1 612 157 8619** (`+52 1 612 157 8619`, México): respondió *«a ver»* a las `2:32 p. m.`. Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom hoy viernes `5:00 p. m.` o `7:00 p. m. hora CDMX`, solicitando su nombre.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-12T10:30:00`.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -7159,6 +7179,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`) y **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`): Toque 2 enviado con Doble Alternativa hoy viernes `7:00 p. m.` o mañana sábado `10:30 a. m. hora Perú`.
     *   **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`): Toque 2 enviado con Doble Alternativa hoy viernes `6:00 p. m.` o mañana sábado `9:30 a. m. hora CDMX`.
 
+### 920. Nuevo Lead Humano: Colega Nutrición +52 1 612 157 8619 (11 de Diciembre de 2026 - 2:37 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **Colega Nutrición +52 1 612 157 8619** (`+52 1 612 157 8619`, México): respondió *«a ver»* a las `2:32 p. m.`. Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom hoy viernes `5:00 p. m.` o `7:00 p. m. hora CDMX`, solicitando su nombre.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-12T10:30:00`.
+
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Coach +57 300 2512333** (`+57 300 2512333`, Colombia): respondió *«Gracias .»* a las `3:16 p. m.`. Se envió Rebote de alto estatus con Doble Alternativa para Zoom hoy jueves `7:30 p. m.` o mañana viernes `10:30 a. m. (hora Colombia)`.
@@ -7205,6 +7230,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-12T10:30:00`)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`) y **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`): Toque 2 enviado con Doble Alternativa hoy viernes `7:00 p. m.` o mañana sábado `10:30 a. m. hora Perú`.
     *   **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`): Toque 2 enviado con Doble Alternativa hoy viernes `6:00 p. m.` o mañana sábado `9:30 a. m. hora CDMX`.
+
+### 920. Nuevo Lead Humano: Colega Nutrición +52 1 612 157 8619 (11 de Diciembre de 2026 - 2:37 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **Colega Nutrición +52 1 612 157 8619** (`+52 1 612 157 8619`, México): respondió *«a ver»* a las `2:32 p. m.`. Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom hoy viernes `5:00 p. m.` o `7:00 p. m. hora CDMX`, solicitando su nombre.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-12T10:30:00`.
 
 
 
