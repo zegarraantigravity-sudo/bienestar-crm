@@ -6907,6 +6907,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
 
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -6956,6 +6961,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-14T10:30:00`)**:
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
+
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -6998,6 +7008,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
 
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7047,6 +7062,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-14T10:30:00`)**:
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
+
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7136,6 +7156,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
 
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7185,6 +7210,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-14T10:30:00`)**:
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
+
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7227,6 +7257,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
 
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7276,6 +7311,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-14T10:30:00`)**:
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
+
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -7415,6 +7455,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
 
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7464,6 +7509,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-14T10:30:00`)**:
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
+
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7506,6 +7556,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
 
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7555,6 +7610,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-14T10:30:00`)**:
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
+
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7644,6 +7704,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
 
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7693,6 +7758,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-14T10:30:00`)**:
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
+
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7735,6 +7805,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
 
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7784,6 +7859,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-14T10:30:00`)**:
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
+
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -7928,6 +8008,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
 
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7977,6 +8062,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-14T10:30:00`)**:
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
+
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8019,6 +8109,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
 
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8068,6 +8163,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-14T10:30:00`)**:
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
+
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -8157,6 +8257,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
 
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8206,6 +8311,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-14T10:30:00`)**:
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
+
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8248,6 +8358,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
 
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8297,6 +8412,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento Post-Visto Azul (`2026-12-14T10:30:00`)**:
     *   **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`): Toque 2 enviado con Doble Alternativa hoy sábado `2:00 p. m.` o `4:30 p. m. hora CDMX`.
     *   **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`): Toque 2 enviado con Doble Alternativa hoy sábado `3:00 p. m.` o `5:30 p. m. hora Perú`.
+
+### 932. Insumos Recibidos + Cierre 50% ($60 USD Western Union): Rosa Freire (12 de Diciembre de 2026 - 10:39 a. m.)
+*   **Cierre en Curso (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
+    *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
 
 
