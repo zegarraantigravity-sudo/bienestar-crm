@@ -6886,6 +6886,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
 
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -6914,6 +6919,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cita Agendada (`cita_agendada`)**:
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
+
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -6935,6 +6945,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
 
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -6963,6 +6978,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cita Agendada (`cita_agendada`)**:
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
+
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7031,6 +7051,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
 
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7059,6 +7084,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cita Agendada (`cita_agendada`)**:
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
+
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7080,6 +7110,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
 
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7108,6 +7143,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cita Agendada (`cita_agendada`)**:
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
+
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -7226,6 +7266,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
 
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7254,6 +7299,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cita Agendada (`cita_agendada`)**:
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
+
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7275,6 +7325,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
 
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7303,6 +7358,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cita Agendada (`cita_agendada`)**:
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
+
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7371,6 +7431,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
 
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7399,6 +7464,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cita Agendada (`cita_agendada`)**:
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
+
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7420,6 +7490,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
 
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7448,6 +7523,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cita Agendada (`cita_agendada`)**:
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
+
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -7571,6 +7651,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
 
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7599,6 +7684,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cita Agendada (`cita_agendada`)**:
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
+
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7620,6 +7710,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
 
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7648,6 +7743,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cita Agendada (`cita_agendada`)**:
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
+
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7716,6 +7816,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
 
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7744,6 +7849,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cita Agendada (`cita_agendada`)**:
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
+
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7765,6 +7875,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
 
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7793,6 +7908,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cita Agendada (`cita_agendada`)**:
     *   **Dueño de Gym Do** (`Gym Do`, `gimnasio`): reunión presencial agendada para el **martes 15 de diciembre de 2026 a la 1:00 p. m.**.
     *   *Supabase actualizado*: Creado en **`cita_agendada`** con `next_action_date: 2026-12-15T12:00:00`.
+
+### 928. Reprogramación: Frank Serapion (12 de Diciembre de 2026 - 9:45 a. m.)
+*   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
+    *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
 
 
