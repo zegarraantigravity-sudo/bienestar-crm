@@ -200,6 +200,25 @@
   Cualquier duda que tengas en algún paso, me avisas de inmediato. ¡Éxitos! 🚀
   ```
 
+### Plantilla Oficial de Cobro Extranjero: Western Union (50% Anticipo)
+```text
+💵 DATOS PARA ENVÍO POR WESTERN UNION:
+
+👤 Nombres: Alberto Gustavo
+👤 Apellidos: Zegarra-Ballon Quezada (en caja también lo pueden poner como Zegarra Ballon Quezada sin guion)
+🆔 DNI: 10783023
+📍 Dirección: Calle Julián Arce 251 A - La Victoria - Lima
+📍 Ciudad: Lima
+📍 País: Perú
+📱 Teléfono: +51 978 438 246
+✉️ Correo: albertozegarra@bienestarsinexcusas.site
+
+💡 Indicación en caja:
+Puedes ir a cualquier agencia de Western Union y decirles que vas a hacer un envío a Perú para que el destinatario reciba $60 USD.
+
+📸 Al terminar, me mandas una foto clara del ticket donde se vea el código MTCN de 10 dígitos para arrancar el montaje de tu App de inmediato. 🚀
+```
+
 
 
 

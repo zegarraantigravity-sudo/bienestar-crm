@@ -6912,6 +6912,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -6966,6 +6971,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre en Curso (`presentacion_realizada`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7013,6 +7023,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7067,6 +7082,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre en Curso (`presentacion_realizada`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7161,6 +7181,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7215,6 +7240,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre en Curso (`presentacion_realizada`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7262,6 +7292,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7316,6 +7351,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre en Curso (`presentacion_realizada`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -7460,6 +7500,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7514,6 +7559,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre en Curso (`presentacion_realizada`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7561,6 +7611,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7615,6 +7670,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre en Curso (`presentacion_realizada`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7709,6 +7769,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7763,6 +7828,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre en Curso (`presentacion_realizada`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7810,6 +7880,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7864,6 +7939,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre en Curso (`presentacion_realizada`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -8013,6 +8093,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8067,6 +8152,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre en Curso (`presentacion_realizada`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8114,6 +8204,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8168,6 +8263,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre en Curso (`presentacion_realizada`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -8262,6 +8362,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8316,6 +8421,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre en Curso (`presentacion_realizada`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8363,6 +8473,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
 
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8417,6 +8532,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre en Curso (`presentacion_realizada`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): envió el catálogo PDF de Fuxion Ecuador y su logo oficial **`Nutrición Vida & Balance`** (verde/blanco). Se envió cierre directo por el **50% de anticipo (`$60 USD` Plan 30)** vía **Western Union** rumbo al lanzamiento del 20 de diciembre.
     *   *Supabase actualizado*: `business_name` actualizado a `Nutrición Vida & Balance / Fuxion Ecuador`, `next_action_date: 2026-12-14T10:30:00`.
+
+### 933. Plantilla Oficial Western Union Guardada + Envío a Rosa Freire (12 de Diciembre de 2026 - 10:47 a. m.)
+*   **Plantilla de Cobro Extranjero (`AGENTS.md`)**:
+    *   Guardados los datos oficiales de **Western Union** (Alberto Gustavo Zegarra-Ballon Quezada, DNI `10783023`, `Calle Julián Arce 251 A - La Victoria - Lima`, `$60 USD`).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): datos de Western Union enviados para el abono del 50% de anticipo.
 
 
 
