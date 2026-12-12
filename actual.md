@@ -6922,6 +6922,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
 
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -6986,6 +6991,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Portafolio Ejecutivo (Regla 1, Regla 3 y Regla 5)**:
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
+
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7043,6 +7053,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
 
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7107,6 +7122,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Portafolio Ejecutivo (Regla 1, Regla 3 y Regla 5)**:
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
+
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7211,6 +7231,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
 
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7275,6 +7300,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Portafolio Ejecutivo (Regla 1, Regla 3 y Regla 5)**:
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
+
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7332,6 +7362,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
 
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7396,6 +7431,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Portafolio Ejecutivo (Regla 1, Regla 3 y Regla 5)**:
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
+
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -7550,6 +7590,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
 
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7614,6 +7659,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Portafolio Ejecutivo (Regla 1, Regla 3 y Regla 5)**:
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
+
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7671,6 +7721,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
 
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7735,6 +7790,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Portafolio Ejecutivo (Regla 1, Regla 3 y Regla 5)**:
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
+
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7839,6 +7899,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
 
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7903,6 +7968,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Portafolio Ejecutivo (Regla 1, Regla 3 y Regla 5)**:
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
+
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7960,6 +8030,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
 
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8024,6 +8099,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Portafolio Ejecutivo (Regla 1, Regla 3 y Regla 5)**:
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
+
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -8183,6 +8263,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
 
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8247,6 +8332,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Portafolio Ejecutivo (Regla 1, Regla 3 y Regla 5)**:
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
+
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8304,6 +8394,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
 
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8368,6 +8463,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Portafolio Ejecutivo (Regla 1, Regla 3 y Regla 5)**:
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
+
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -8472,6 +8572,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
 
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8536,6 +8641,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Portafolio Ejecutivo (Regla 1, Regla 3 y Regla 5)**:
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
+
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8593,6 +8703,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
 
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8657,6 +8772,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Portafolio Ejecutivo (Regla 1, Regla 3 y Regla 5)**:
     *   **Protraining Medellin (Juliana)** (`Mi Version PRO`, Medellín, Colombia): pidió portafolio para mostrar a gerencia (`10:40 a. m.`). Se envió el portafolio ejecutivo PDF (4 páginas) con mensaje puente para agendar Zoom de 10 minutos con gerencia.
     *   *Supabase actualizado*: Creado en `prospecto` (`gimnasio`) con `next_action_date: 2026-12-14T10:30:00`.
+
+### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
+*   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
+    *   *Supabase actualizado*: Movido a `prospecto` con `next_action_date: 2026-12-14T10:30:00`.
 
 
 
