@@ -6931,6 +6931,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
 
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7004,6 +7008,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 936. Invitación a Zoom con Gerencia: Protraining Medellin (12 de Diciembre de 2026 - 11:08 a. m.)
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7070,6 +7078,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
 
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7143,6 +7155,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 936. Invitación a Zoom con Gerencia: Protraining Medellin (12 de Diciembre de 2026 - 11:08 a. m.)
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7256,6 +7272,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
 
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7329,6 +7349,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 936. Invitación a Zoom con Gerencia: Protraining Medellin (12 de Diciembre de 2026 - 11:08 a. m.)
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7395,6 +7419,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
 
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7468,6 +7496,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 936. Invitación a Zoom con Gerencia: Protraining Medellin (12 de Diciembre de 2026 - 11:08 a. m.)
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -7631,6 +7663,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
 
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7704,6 +7740,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 936. Invitación a Zoom con Gerencia: Protraining Medellin (12 de Diciembre de 2026 - 11:08 a. m.)
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7770,6 +7810,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
 
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7843,6 +7887,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 936. Invitación a Zoom con Gerencia: Protraining Medellin (12 de Diciembre de 2026 - 11:08 a. m.)
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7956,6 +8004,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
 
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8029,6 +8081,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 936. Invitación a Zoom con Gerencia: Protraining Medellin (12 de Diciembre de 2026 - 11:08 a. m.)
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8095,6 +8151,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
 
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8168,6 +8228,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 936. Invitación a Zoom con Gerencia: Protraining Medellin (12 de Diciembre de 2026 - 11:08 a. m.)
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -8336,6 +8400,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
 
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8409,6 +8477,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 936. Invitación a Zoom con Gerencia: Protraining Medellin (12 de Diciembre de 2026 - 11:08 a. m.)
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8475,6 +8547,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
 
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8548,6 +8624,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 936. Invitación a Zoom con Gerencia: Protraining Medellin (12 de Diciembre de 2026 - 11:08 a. m.)
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -8661,6 +8741,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
 
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8734,6 +8818,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 936. Invitación a Zoom con Gerencia: Protraining Medellin (12 de Diciembre de 2026 - 11:08 a. m.)
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8800,6 +8888,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
 
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -8873,6 +8965,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 936. Invitación a Zoom con Gerencia: Protraining Medellin (12 de Diciembre de 2026 - 11:08 a. m.)
 *   **Doble Alternativa (`prospecto`)**:
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): respondió *«Muchas gracias, Alberto.»* tras recibir el PDF y video. Se envió Doble Alternativa para Zoom con gerencia hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 937. Acuerdo 50/50 Confirmado: Rosa Freire (12 de Diciembre de 2026 - 11:15 a. m.)
+*   **Cierre Inminente (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`, `+593 93 958 5832`): confirmó acuerdo `50/50` (`$60 USD` ahora vía Western Union y `$60 USD` contra entrega). Se envió amarre para confirmar si abona hoy o el lunes `14/12`.
 
 
 
