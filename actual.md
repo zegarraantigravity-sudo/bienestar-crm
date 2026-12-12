@@ -6891,6 +6891,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -6924,6 +6928,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -6950,6 +6958,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -6983,6 +6995,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7056,6 +7072,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7089,6 +7109,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7115,6 +7139,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7148,6 +7176,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -7271,6 +7303,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7304,6 +7340,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7330,6 +7370,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7363,6 +7407,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7436,6 +7484,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7469,6 +7521,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7495,6 +7551,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7528,6 +7588,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -7656,6 +7720,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7689,6 +7757,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7715,6 +7787,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7748,6 +7824,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7821,6 +7901,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7854,6 +7938,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7880,6 +7968,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
 
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): confirmó Zoom para mañana **sábado 12/12 a las 10:30 a. m. (hora Perú)** tras Toque 2. Se confirmó envío de enlace a las `10:15 a. m.`.
@@ -7913,6 +8005,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Seguimiento de Cierre con Socio (Regla 1 y Regla 3)**:
     *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): Luis Hakim no pudo hablar ayer; lo llamará hoy sábado `12/12`.
     *   *Supabase actualizado*: Reprogramado `next_action_date` a `2026-12-14T10:30:00` (lunes 14 de diciembre).
+
+### 929. Cierre en Lote por Silencio (3 leads) (12 de Diciembre de 2026 - 9:49 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Fit Style** (`fe465797-0b4a-439f-8dc5-e9a122881c78`), **Colega Nutrición +52 1 56 1618 5884** (`6a53ace3-521c-4745-95e7-cb06ce4f0e8f`) y **José Luis Galindo** (`3a8fca9c-c4b1-4548-92a5-0e34bdeaad0d`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 
 
