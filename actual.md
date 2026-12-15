@@ -6932,6 +6932,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -6962,6 +6967,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
@@ -7039,6 +7049,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -7069,6 +7084,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
@@ -7137,6 +7157,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -7167,6 +7192,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
@@ -7244,6 +7274,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -7274,6 +7309,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
@@ -7389,6 +7429,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -7419,6 +7464,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
@@ -7496,6 +7546,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -7526,6 +7581,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
@@ -7594,6 +7654,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -7624,6 +7689,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
@@ -7701,6 +7771,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -7731,6 +7806,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
@@ -7896,6 +7976,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -7926,6 +8011,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
@@ -8003,6 +8093,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -8033,6 +8128,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
@@ -8101,6 +8201,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -8131,6 +8236,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
@@ -8208,6 +8318,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -8238,6 +8353,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
@@ -8353,6 +8473,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -8383,6 +8508,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
@@ -8460,6 +8590,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -8490,6 +8625,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
@@ -8558,6 +8698,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -8588,6 +8733,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
@@ -8665,6 +8815,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -8695,6 +8850,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
@@ -8865,6 +9025,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -8895,6 +9060,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
@@ -8972,6 +9142,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -9002,6 +9177,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
@@ -9070,6 +9250,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -9100,6 +9285,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
@@ -9177,6 +9367,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -9207,6 +9402,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
@@ -9322,6 +9522,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -9352,6 +9557,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
@@ -9429,6 +9639,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -9459,6 +9674,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
@@ -9527,6 +9747,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -9557,6 +9782,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
@@ -9634,6 +9864,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`, `+51 904 059 684`): no ingresó al Zoom de hoy `10:30 a. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa hoy sábado `4:00 p. m.` o lunes `10:30 a. m. (hora Perú)`.
@@ -9664,6 +9899,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 941. Nuevo Lead Humano: David (`@david.trainer17`) (14 de Diciembre de 2026 - 5:26 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
 
