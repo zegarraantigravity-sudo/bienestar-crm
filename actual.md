@@ -6932,10 +6932,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -6969,10 +6979,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7049,10 +7069,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7086,10 +7116,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7157,10 +7197,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7194,10 +7244,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7274,10 +7334,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7311,10 +7381,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7429,10 +7509,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7466,10 +7556,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7546,10 +7646,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7583,10 +7693,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7654,10 +7774,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7691,10 +7821,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7771,10 +7911,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7808,10 +7958,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -7976,10 +8136,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8013,10 +8183,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8093,10 +8273,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8130,10 +8320,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8201,10 +8401,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8238,10 +8448,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8318,10 +8538,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8355,10 +8585,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -8473,10 +8713,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8510,10 +8760,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8590,10 +8850,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8627,10 +8897,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8698,10 +8978,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8735,10 +9025,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8815,10 +9115,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8852,10 +9162,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -9025,10 +9345,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9062,10 +9392,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -9142,10 +9482,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9179,10 +9529,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -9250,10 +9610,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9287,10 +9657,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -9367,10 +9747,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9404,10 +9794,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -9522,10 +9922,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9559,10 +9969,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -9639,10 +10059,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9676,10 +10106,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -9747,10 +10187,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9784,10 +10234,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -9864,10 +10324,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9901,10 +10371,20 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (`coach`): respondió *«Info»* el domingo `7:46 p. m.`. Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 10:30 a. m. o 4:00 p. m. (hora Perú)**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
 
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-15T10:30:00`.
+
+### 943. Soporte iOS (Video Guía): Nut. Fergie Patron (15 de Diciembre de 2026 - 11:03 a. m.)
+*   **Acompañamiento Post-Código `NUT-FLC-FM1K` (`presentacion_realizada`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó anoche (`8:20 p. m.`) que no encontraba *«añadir a pantalla de inicio»* en su iPhone (le salía como *«Agregar a Inicio»*). Alberto envió video guía iOS (`0:48`) y mensaje de apoyo.
+    *   *Supabase actualizado*: Reprogramada a `2026-12-16T10:30:00` (miércoles 16/12).
 
 
 
