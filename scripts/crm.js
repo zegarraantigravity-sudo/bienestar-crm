@@ -132,11 +132,11 @@ async function main() {
   if (command === 'due') {
     const today = args[1] || new Date().toLocaleDateString('en-CA', { timeZone: 'America/Lima' });
     const cutoff = `${today}T23:59:59`;
-    const res = await fetch(`${SUPABASE_URL}/rest/v1/leads?select=id,contact_name,status,notes`, { headers });
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/leads?select=id,contact_name,status,notes,assigned_to`, { headers });
     const leads = await res.json();
     const excl = ['cerrado_ganado', 'cerrado_perdido', 'perdido', 'pausado', 'descartado'];
     const due = leads
-      .filter(l => !excl.includes(l.status))
+      .filter(l => !excl.includes(l.status) && l.assigned_to !== 'Luis Hakim')
       .map(l => {
         let n = {};
         try { n = JSON.parse(l.notes || '{}'); } catch {}

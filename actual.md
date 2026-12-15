@@ -14988,3 +14988,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
     *   **David (`@david.trainer17`)** (`f169b030-9331-4ce3-8890-f5a2d45f92ad`): confirmó a las `4:27 p. m.` (*«10 30»*) para mañana **miércoles 16 de diciembre a las 10:30 a. m. (hora Perú)**. Se envió confirmación y aviso de enlace a las `10:15 a. m.`.
     *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-16T10:15:00`.
+
+### 956. Filtro Anti-Luis-Hakim en `crm.js due` (15 de Diciembre de 2026 - 4:39 p. m.)
+*   **Limpieza de Radar (`scripts/crm.js`)**:
+    *   Se añadió `assigned_to !== 'Luis Hakim'` al comando `node scripts/crm.js due` para excluir los leads históricos de Luis Hakim y mostrar únicamente el pipeline activo de Alberto.
