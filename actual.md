@@ -6947,6 +6947,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -6966,6 +6970,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7014,6 +7022,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7033,6 +7045,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7124,6 +7140,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7143,6 +7163,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7191,6 +7215,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7210,6 +7238,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7292,6 +7324,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7311,6 +7347,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7359,6 +7399,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7378,6 +7422,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7469,6 +7517,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7488,6 +7540,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7536,6 +7592,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7555,6 +7615,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7684,6 +7748,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7703,6 +7771,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7751,6 +7823,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7770,6 +7846,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7861,6 +7941,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7880,6 +7964,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7928,6 +8016,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7947,6 +8039,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8029,6 +8125,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8048,6 +8148,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8096,6 +8200,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8115,6 +8223,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8206,6 +8318,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8225,6 +8341,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8273,6 +8393,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8292,6 +8416,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -8471,6 +8599,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8490,6 +8622,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8538,6 +8674,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8557,6 +8697,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8648,6 +8792,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8667,6 +8815,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8715,6 +8867,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8734,6 +8890,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8816,6 +8976,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8835,6 +8999,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8883,6 +9051,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8902,6 +9074,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8993,6 +9169,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9012,6 +9192,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9060,6 +9244,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9079,6 +9267,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -9208,6 +9400,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9227,6 +9423,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9275,6 +9475,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9294,6 +9498,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -9385,6 +9593,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9404,6 +9616,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9452,6 +9668,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9471,6 +9691,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -9553,6 +9777,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9572,6 +9800,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9620,6 +9852,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9639,6 +9875,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -9730,6 +9970,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9749,6 +9993,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9797,6 +10045,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9816,6 +10068,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -10000,6 +10256,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10019,6 +10279,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10067,6 +10331,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10086,6 +10354,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -10177,6 +10449,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10196,6 +10472,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10244,6 +10524,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10263,6 +10547,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -10345,6 +10633,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10364,6 +10656,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10412,6 +10708,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10431,6 +10731,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -10522,6 +10826,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10541,6 +10849,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10589,6 +10901,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10608,6 +10924,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -10737,6 +11057,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10756,6 +11080,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10804,6 +11132,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10823,6 +11155,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -10914,6 +11250,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10933,6 +11273,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10981,6 +11325,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11000,6 +11348,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -11082,6 +11434,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11101,6 +11457,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11149,6 +11509,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11168,6 +11532,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -11259,6 +11627,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11278,6 +11650,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11326,6 +11702,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
 
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11345,6 +11725,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Anti-Descarte por Precio (Regla 1, Regla 3, Regla 5 y Regla 16)**:
     *   **Elisa** (`+51 984 400 075`, Perú): respondió *«Si me interesaría tu propuesta. Y cuál es el costo?»* (`11:17 a. m.`). Se respondió con micro-costo (`desde S/ 13 por paciente`) + 3 dolores (sin decir "IA") y Doble Alternativa para Zoom hoy martes `3:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-16T10:30:00`.
+
+### 946. Cierre en Lote por Silencio (3 leads) (15 de Diciembre de 2026 - 11:31 a. m.)
+*   **Limpieza de Pipeline (`cerrado_perdido`)**:
+    *   **Teresita / Yácomo Casas Centro Nutricional** (`9dc77dc4-6783-4f2e-8ebb-37d4ec11a522`), **Colega Nutrición +52 56 3547 9646** (`7944493a-3473-4d4c-addc-3b043856d33c`) y **Miguel** (`1d95e639-b42c-4c14-8c40-461ecefed7ce`) cerrados formalmente a `cerrado_perdido` tras silencio post-Toque 3 con redes.
 
 
 
