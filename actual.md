@@ -14983,3 +14983,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Alma Sedano**: cerrada a `perdido` tras pausa elegante del 07/12 (`NUT-FLC-FM1K`) leída en azul sin respuesta.
 *   **Toque 1 (`2026-12-16T10:30:00`)**:
     *   **David (`@david.trainer17`)** (`f169b030-9331-4ce3-8890-f5a2d45f92ad`) y **SERATHLETIC By Alejandro** (`6bab33d2-5509-488f-adcb-c85743477f01`): enviado Toque 1 tras visto azul, reprogramados a mañana miércoles `16/12 10:30 a. m.`.
+
+### 955. Cita Agendada: David (`@david.trainer17`) (15 de Diciembre de 2026 - 4:32 p. m.)
+*   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
+    *   **David (`@david.trainer17`)** (`f169b030-9331-4ce3-8890-f5a2d45f92ad`): confirmó a las `4:27 p. m.` (*«10 30»*) para mañana **miércoles 16 de diciembre a las 10:30 a. m. (hora Perú)**. Se envió confirmación y aviso de enlace a las `10:15 a. m.`.
+    *   *Supabase actualizado*: Promovido a **`cita_agendada`** con `next_action_date: 2026-12-16T10:15:00`.
