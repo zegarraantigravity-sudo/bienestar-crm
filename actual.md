@@ -14975,3 +14975,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 - [x] **Recordatorios de Tareas y Agenda**: Notificaciones automáticas por Telegram antes de llamadas y Zooms.
 - [ ] **Exportación de Datos**: Añadir un botón en la tabla de leads para exportar los prospectos filtrados en formato Excel/CSV.
 
+
+
+### 954. Limpieza de Vencidos y Toque 1: Frank Serapion, Alma Sedano, David y SERATHLETIC (15 de Diciembre de 2026 - 4:27 p. m.)
+*   **Cierre de Vencidos (`perdido`)**:
+    *   **Frank Serapion** (`5820bfd8-0cb3-4333-8734-e9db597e270b`): cerrado a `perdido` tras audio reenviado por Luis Hakim (sigue en conversaciones con Minter y Luis cerró con *"Next"*).
+    *   **Alma Sedano**: cerrada a `perdido` tras pausa elegante del 07/12 (`NUT-FLC-FM1K`) leída en azul sin respuesta.
+*   **Toque 1 (`2026-12-16T10:30:00`)**:
+    *   **David (`@david.trainer17`)** (`f169b030-9331-4ce3-8890-f5a2d45f92ad`) y **SERATHLETIC By Alejandro** (`6bab33d2-5509-488f-adcb-c85743477f01`): enviado Toque 1 tras visto azul, reprogramados a mañana miércoles `16/12 10:30 a. m.`.
