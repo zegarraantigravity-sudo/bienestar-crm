@@ -6974,6 +6974,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7020,6 +7024,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7095,6 +7103,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7141,6 +7153,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7259,6 +7275,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7305,6 +7325,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7380,6 +7404,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7426,6 +7454,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7535,6 +7567,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7581,6 +7617,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7656,6 +7696,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7702,6 +7746,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7820,6 +7868,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7866,6 +7918,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7941,6 +7997,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7987,6 +8047,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -8143,6 +8207,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8189,6 +8257,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8264,6 +8336,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8310,6 +8386,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8428,6 +8508,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8474,6 +8558,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8549,6 +8637,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8595,6 +8687,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8704,6 +8800,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8750,6 +8850,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8825,6 +8929,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8871,6 +8979,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8989,6 +9101,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9035,6 +9151,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9110,6 +9230,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9156,6 +9280,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -9362,6 +9490,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9408,6 +9540,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9483,6 +9619,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9529,6 +9669,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -9647,6 +9791,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9693,6 +9841,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9768,6 +9920,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9814,6 +9970,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -9923,6 +10083,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9969,6 +10133,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10044,6 +10212,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10090,6 +10262,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -10208,6 +10384,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10254,6 +10434,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10329,6 +10513,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10375,6 +10563,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -10531,6 +10723,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10577,6 +10773,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10652,6 +10852,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10698,6 +10902,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -10816,6 +11024,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10862,6 +11074,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10937,6 +11153,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10983,6 +11203,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -11092,6 +11316,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11138,6 +11366,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11213,6 +11445,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11259,6 +11495,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -11377,6 +11617,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11423,6 +11667,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11498,6 +11746,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11544,6 +11796,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -11755,6 +12011,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11801,6 +12061,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11876,6 +12140,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11922,6 +12190,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -12040,6 +12312,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12086,6 +12362,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -12161,6 +12441,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12207,6 +12491,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -12316,6 +12604,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12362,6 +12654,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -12437,6 +12733,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12483,6 +12783,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -12601,6 +12905,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12647,6 +12955,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -12722,6 +13034,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12768,6 +13084,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -12924,6 +13244,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12970,6 +13294,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -13045,6 +13373,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -13091,6 +13423,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -13209,6 +13545,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -13255,6 +13595,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -13330,6 +13674,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -13376,6 +13724,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -13485,6 +13837,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -13531,6 +13887,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -13606,6 +13966,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -13652,6 +14016,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -13770,6 +14138,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -13816,6 +14188,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -13891,6 +14267,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -13937,6 +14317,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 951. Pausa Empática por Dengue: Mg. Lic. Cecilia Ferré (15 de Diciembre de 2026 - 12:27 p. m.)
 *   **Descompresión por Salud (`prospecto`)**:
     *   **Mg. Lic. Cecilia Ferré** (`88f8e513-4ae5-45c0-944b-05981c704174`, `+51 979 687 638`): indicó a las `12:24 p. m.` que sigue delicada del dengue y hoy no podrá hacer Zoom, pero sigue interesada. Se respondió con empatía y se movió a `prospecto` con seguimiento suave el **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
+
+### 952. Pésame y Pausa Empática: L.N. Mónica Villanueva (15 de Diciembre de 2026 - 1:10 p. m.)
+*   **Descompresión por Duelo Familiar (`presentacion_realizada`)**:
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`, `+52 1 55 4217 1146`): indicó a la `1:07 p. m.` que ya está mejor de salud, pero falleció su abuelita y apenas está de regreso. Se dio el pésame y se reprogramó al **lunes 21 de diciembre** (`2026-12-21T10:30:00`).
 
 
 
