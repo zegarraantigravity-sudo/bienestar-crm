@@ -6961,6 +6961,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -6994,6 +6998,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7056,6 +7064,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7089,6 +7101,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7194,6 +7210,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7227,6 +7247,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7289,6 +7313,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7322,6 +7350,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7418,6 +7450,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7451,6 +7487,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7513,6 +7553,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7546,6 +7590,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7651,6 +7699,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7684,6 +7736,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7746,6 +7802,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7779,6 +7839,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7922,6 +7986,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7955,6 +8023,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8017,6 +8089,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8050,6 +8126,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8155,6 +8235,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8188,6 +8272,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8250,6 +8338,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8283,6 +8375,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8379,6 +8475,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8412,6 +8512,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8474,6 +8578,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8507,6 +8615,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8612,6 +8724,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8645,6 +8761,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8707,6 +8827,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8740,6 +8864,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -8933,6 +9061,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8966,6 +9098,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9028,6 +9164,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9061,6 +9201,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -9166,6 +9310,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9199,6 +9347,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9261,6 +9413,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9294,6 +9450,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -9390,6 +9550,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9423,6 +9587,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9485,6 +9653,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9518,6 +9690,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -9623,6 +9799,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9656,6 +9836,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9718,6 +9902,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9751,6 +9939,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -9894,6 +10086,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9927,6 +10123,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9989,6 +10189,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10022,6 +10226,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -10127,6 +10335,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10160,6 +10372,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10222,6 +10438,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10255,6 +10475,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -10351,6 +10575,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10384,6 +10612,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10446,6 +10678,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10479,6 +10715,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -10584,6 +10824,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10617,6 +10861,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10679,6 +10927,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10712,6 +10964,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -10910,6 +11166,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10943,6 +11203,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11005,6 +11269,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11038,6 +11306,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -11143,6 +11415,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11176,6 +11452,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11238,6 +11518,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11271,6 +11555,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -11367,6 +11655,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11400,6 +11692,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11462,6 +11758,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11495,6 +11795,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -11600,6 +11904,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11633,6 +11941,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11695,6 +12007,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11728,6 +12044,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -11871,6 +12191,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11904,6 +12228,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11966,6 +12294,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11999,6 +12331,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -12104,6 +12440,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12137,6 +12477,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -12199,6 +12543,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12232,6 +12580,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -12328,6 +12680,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12361,6 +12717,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -12423,6 +12783,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12456,6 +12820,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -12561,6 +12929,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12594,6 +12966,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -12656,6 +13032,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
 
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12689,6 +13069,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviado Cierre de Sinceridad suave (esta semana vs enero).
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`): enviado Toque 3 (Ruptura Elegante con las 3 redes oficiales) tras No-Show.
     *   **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`) y **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`): enviado Toque 2 con Doble Alternativa hoy martes `4:00 p. m.` o mañana miércoles `10:30 a. m.`.
+
+### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
+*   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
+    *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
 
 

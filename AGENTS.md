@@ -117,6 +117,7 @@
   1. **🚨 Bloque 1: Radar de Seguimientos Vencidos / Por Cerrar (Prioridad Máxima):** Todo lead rezagado del día anterior con mensaje de descarte o cierre listo para copiar y enviar. Si tras el toque no responde en 24h, se cierra y se mueve formalmente a `perdido` o `pausado` para no acumular basura.
   2. **🎯 Bloque 2: Citas y Acciones del Día (Prioridad 2):** Los Zooms, llamadas y toques programados estrictamente para el día corriente.
 - **Prohibición Terminante:** Queda TERMINANTEMENTE PROHIBIDO limitarse a reportar únicamente lo agendado para el día de hoy ignorando las tareas vencidas de días anteriores. Es imperdonable tener tareas olvidadas en el CRM.
+- **Consulta Obligatoria con `node scripts/crm.js due` (Cero Memoria):** Cada vez que Alberto pregunte si falta algo, qué hay pendiente o qué sigue para hoy, el asistente DEBE ejecutar obligatoriamente `node scripts/crm.js due` en ese mismo turno antes de responder, quedando prohibido responder de memoria.
 
 ## 18. Auditoría Obligatoria de Bitácora y Última Interacción en WhatsApp antes de Sugerir Respuestas
 - **Principio Inquebrantable:** Queda TERMINANTEMENTE PROHIBIDO redactar o sugerir un mensaje de seguimiento o cierre sin antes haber auditado la bitácora completa en Supabase y la última interacción visual del chat de WhatsApp.
