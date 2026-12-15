@@ -6965,6 +6965,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7002,6 +7007,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7068,6 +7078,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7105,6 +7120,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7214,6 +7234,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7251,6 +7276,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7317,6 +7347,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7354,6 +7389,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -7454,6 +7494,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7491,6 +7536,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7557,6 +7607,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7594,6 +7649,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -7703,6 +7763,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7740,6 +7805,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -7806,6 +7876,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -7843,6 +7918,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -7990,6 +8070,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8027,6 +8112,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8093,6 +8183,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8130,6 +8225,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8239,6 +8339,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8276,6 +8381,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8342,6 +8452,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8379,6 +8494,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -8479,6 +8599,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8516,6 +8641,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8582,6 +8712,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8619,6 +8754,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -8728,6 +8868,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8765,6 +8910,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -8831,6 +8981,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -8868,6 +9023,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 899. Nuevo Lead Humano: Teresita / Yácomo Casas Centro Nutricional (10 de Diciembre de 2026 - 8:48 a. m.)
 *   **Admisión Humana Matutina (Regla 1, Regla 3 y Regla 5)**:
@@ -9065,6 +9225,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9102,6 +9267,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9168,6 +9338,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9205,6 +9380,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -9314,6 +9494,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9351,6 +9536,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9417,6 +9607,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9454,6 +9649,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -9554,6 +9754,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9591,6 +9796,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9657,6 +9867,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9694,6 +9909,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -9803,6 +10023,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9840,6 +10065,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -9906,6 +10136,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -9943,6 +10178,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -10090,6 +10330,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10127,6 +10372,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10193,6 +10443,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10230,6 +10485,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -10339,6 +10599,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10376,6 +10641,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10442,6 +10712,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10479,6 +10754,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -10579,6 +10859,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10616,6 +10901,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10682,6 +10972,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10719,6 +11014,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -10828,6 +11128,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10865,6 +11170,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -10931,6 +11241,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -10968,6 +11283,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 900. Código `NUT-FLC-82HF` + Solicitud de Catálogo Fuxion: Rosa Freire (10 de Diciembre de 2026 - 9:08 a. m.)
 *   **Seguimiento Post-Audio + Plantilla Oficial (Regla 1, Regla 3, Regla 12 y Regla 25)**:
@@ -11170,6 +11490,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11207,6 +11532,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11273,6 +11603,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11310,6 +11645,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -11419,6 +11759,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11456,6 +11801,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11522,6 +11872,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11559,6 +11914,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -11659,6 +12019,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11696,6 +12061,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -11762,6 +12132,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11799,6 +12174,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -11908,6 +12288,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -11945,6 +12330,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -12011,6 +12401,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12048,6 +12443,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 911. Nuevo Lead Humano: Coach +57 300 2512333 (10 de Diciembre de 2026 - 5:38 p. m.)
 *   **Admisión Humana + Rebote (Regla 1, Regla 3 y Regla 5)**:
@@ -12195,6 +12595,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12232,6 +12637,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -12298,6 +12708,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12335,6 +12750,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -12444,6 +12864,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12481,6 +12906,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -12547,6 +12977,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12584,6 +13019,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 921. Nuevo Lead Humano: Ronald Fuentes (11 de Diciembre de 2026 - 2:43 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
@@ -12684,6 +13124,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12721,6 +13166,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -12787,6 +13237,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12824,6 +13279,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 922. Cita Agendada: Dr. Ángel Perú (11 de Diciembre de 2026 - 5:08 p. m.)
 *   **Cierre de Zoom por Conclusión (Regla 1, Regla 3 y Regla 7)**:
@@ -12933,6 +13393,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -12970,6 +13435,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 ### 935. Reagendamiento Post No-Show: Dr. Ángel Perú (12 de Diciembre de 2026 - 10:58 a. m.)
 *   **No-Show + Doble Alternativa (Regla 1, Regla 3 y Regla 7)**:
@@ -13036,6 +13506,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
 
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
+
 ### 942. Nuevo Lead Humano: SERATHLETIC By Alejandro (14 de Diciembre de 2026 - 8:51 p. m.)
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **SERATHLETIC By Alejandro** (`@serathleticbyalejandro`, `coach`): respondió como humano a las `7:05 p. m.` (*«Hola cordial saludo , en que consiste?»*). Se envió propuesta en primera persona y Doble Alternativa para Zoom el **miércoles 16/12 a las 11:00 a. m. o 4:30 p. m.**.
@@ -13073,6 +13548,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 949. Regla de Consulta Obligatoria `crm.js due` (15 de Diciembre de 2026 - 12:02 p. m.)
 *   **Blindaje Anti-Omisión (`AGENTS.md` Regla 17)**:
     *   Se añadió la obligación de ejecutar `node scripts/crm.js due` en el mismo turno cada vez que Alberto pregunte si falta algo o qué hay pendiente para hoy, prohibiendo responder de memoria.
+
+### 950. Reprogramación Rosa Freire y Toque Empático L.N. Mónica Villanueva (15 de Diciembre de 2026 - 12:09 p. m.)
+*   **Seguimientos (`presentacion_realizada`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): mensaje de ayer en doble check gris; reprogramada a `2026-12-16T10:30:00`.
+    *   **L.N. Mónica Villanueva** (`494592aa-67ef-4857-932f-21967d71f3d7`): enviado toque empático consultando por su salud y prueba `NUT-FLC-IZFY`; reprogramada a `2026-12-17T10:30:00`.
 
 
 
