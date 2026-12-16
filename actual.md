@@ -15008,3 +15008,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 959. Blindaje Anti-Memoria en Regla 25 (`AGENTS.md`) (16 de Diciembre de 2026 - 11:32 a. m.)
 *   **Cero Paráfrasis en Códigos de Prueba (`AGENTS.md`)**:
     *   Se añadió en la **Regla 25** la obligación de leer literalmente la plantilla oficial de `AGENTS.md` antes de entregar cualquier código `NUT-FLC-*` o `COA-FLC-*`, prohibiendo reconstruirla de memoria tras `/compact`.
+
+### 960. Zoom Completado + Cotización USD + Código `NUT-FLC-Y6MA`: David (`@david.trainer17`) (16 de Diciembre de 2026 - 11:36 a. m.)
+*   **Presentación Realizada (`presentacion_realizada`)**:
+    *   **David (`@david.trainer17`)** (`f169b030-9331-4ce3-8890-f5a2d45f92ad`): Zoom completado con éxito. Se envió `Cotizacion_David.docx` en Dólares (USD) y la plantilla oficial (Regla 25) con el código **`NUT-FLC-Y6MA`** en `https://nutri-alberto.bienestarsinexcusas.site/`.
+    *   *Supabase actualizado*: Promovido a **`presentacion_realizada`** con `next_action_date: 2026-12-17T10:30:00`.
