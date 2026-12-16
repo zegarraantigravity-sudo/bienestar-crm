@@ -163,6 +163,7 @@
 - **Cierre Sutil Ante Señal de Compra:** Cuando un prospecto dé luz verde (*«sí, ya»*, *«dale»*, *«va»*), NO cobrar de golpe en frío; aplicar **Cierre por Conclusión + Envolvente por Insumos** con sutileza (confirmar si arrancamos hoy con el anticipo y pedir de una vez su logo, colores, fotos y catálogo para empezar el montaje).
 
 ## 25. Plantilla Oficial Obligatoria de Activación de Código de Prueba (`NUT-FLC-*` / `COA-FLC-*`)
+- **Lectura Obligatoria Antes de Redactar (Cero Memoria / Post-`/compact`):** Antes de entregar cualquier mensaje de activación de código (`NUT-FLC-*` o `COA-FLC-*`), el asistente DEBE leer literalmente la plantilla oficial en `AGENTS.md` y copiarla palabra por palabra, quedando **TERMINANTEMENTE PROHIBIDO** parafrasearla o reconstruirla de memoria.
 - **Prohibición de Improvisar Pasos o Botones:** Cada vez que Alberto entregue un código de prueba (`NUT-FLC-*` o `COA-FLC-*`), el asistente DEBE usar textualmente esta plantilla oficial (adaptando solo el nombre, el enlace y el código):
   - **Enlace:** `https://nutri-alberto.bienestarsinexcusas.site/` (o el subdominio indicado)
   - **Paso 1:** Instalar la aplicación (`«Instalar App»` arriba a la derecha)

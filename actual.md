@@ -15004,3 +15004,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **Colega Nutrición +52 1 667 161 6647** (`+52 1 667 161 6647`, México): respondió como humano con sticker a las `10:16 a. m.`. Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom hoy miércoles `3:00 p. m.` o `6:00 p. m. hora CDMX`, solicitando su nombre.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-17T10:30:00`.
+
+### 959. Blindaje Anti-Memoria en Regla 25 (`AGENTS.md`) (16 de Diciembre de 2026 - 11:32 a. m.)
+*   **Cero Paráfrasis en Códigos de Prueba (`AGENTS.md`)**:
+    *   Se añadió en la **Regla 25** la obligación de leer literalmente la plantilla oficial de `AGENTS.md` antes de entregar cualquier código `NUT-FLC-*` o `COA-FLC-*`, prohibiendo reconstruirla de memoria tras `/compact`.
