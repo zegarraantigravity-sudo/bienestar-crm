@@ -15013,3 +15013,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Presentación Realizada (`presentacion_realizada`)**:
     *   **David (`@david.trainer17`)** (`f169b030-9331-4ce3-8890-f5a2d45f92ad`): Zoom completado con éxito. Se envió `Cotizacion_David.docx` en Dólares (USD) y la plantilla oficial (Regla 25) con el código **`NUT-FLC-Y6MA`** en `https://nutri-alberto.bienestarsinexcusas.site/`.
     *   *Supabase actualizado*: Promovido a **`presentacion_realizada`** con `next_action_date: 2026-12-17T10:30:00`.
+
+### 961. Seguimientos Bloque 2 (Parte 1): Diana, Rosa, Yessenia y Fergie (16 de Diciembre de 2026 - 11:57 a. m.)
+*   **Seguimientos (`presentacion_realizada` -> `2026-12-17T10:30:00`)**:
+    *   **Diana Castro** (`0afe1511-37e4-4340-93ed-914655ee6afe`): enviado chequeo tras cumplirse 1 semana pactada (`NUT-FLC-KY85` + cotización PEN).
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): enviada oferta **Plan Piloto 10 clientes x $75 USD** (`$37.50 USD` anticipo) para destrabar cierre.
+    *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviada salida elegante tras visto azul en Cierre de Sinceridad.
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): enviado recordatorio con Doble Alternativa (`jueves` o `viernes`) para Zoom de Administrador.
