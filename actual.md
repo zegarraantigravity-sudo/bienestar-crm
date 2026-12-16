@@ -14999,3 +14999,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **SERATHLETIC By Alejandro** (`6bab33d2-5509-488f-adcb-c85743477f01`): enviado Toque 2 tras visto azul en Toque 1 (`4:30 p. m.` hoy o jueves `10:30 a. m.`).
 *   **Cierre (`cerrado_perdido`)**:
     *   **Alma Sedano** (`28b59b32-b8d8-475d-80f3-473bf19f317e`) y **Silmed** (`0a6d304d-4bd9-4f71-8353-d1e357532af0`) cerrados formalmente a `cerrado_perdido`.
+
+### 958. Nuevo Lead Humano: Colega Nutrición +52 1 667 161 6647 (16 de Diciembre de 2026 - 10:25 a. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **Colega Nutrición +52 1 667 161 6647** (`+52 1 667 161 6647`, México): respondió como humano con sticker a las `10:16 a. m.`. Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom hoy miércoles `3:00 p. m.` o `6:00 p. m. hora CDMX`, solicitando su nombre.
+    *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-17T10:30:00`.
