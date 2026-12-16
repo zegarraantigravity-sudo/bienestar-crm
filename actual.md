@@ -15027,3 +15027,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`) y **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): enviado Toque 3 (Ruptura Elegante con redes oficiales).
 *   **Cierres (`cerrado_perdido`)**:
     *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`), **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`), **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`) cerrados formalmente tras silencio post-Toque 3.
+
+### 963. Acuerdo de Prueba la Próxima Semana: Diana Castro (16 de Diciembre de 2026 - 2:17 p. m.)
+*   **Postura y Reprogramación (`presentacion_realizada` -> `2026-12-21T10:30:00`)**:
+    *   **Diana Castro** (`0afe1511-37e4-4340-93ed-914655ee6afe`): indicó en audio (`1:23 p. m.`) que su consultorio está en remodelación y preguntó por un paquete de 5 pacientes. Alberto mantuvo la postura comercial (mínimo 10) y explicó las nuevas mejoras (bioimpedancia, ISAK, PDF semanal). Diana confirmó (`1:35 p. m.`: *«Ya, dale, chévere»*) que la próxima semana lo prueba.
+    *   *Supabase actualizado*: Reprogramada al **lunes 21 de diciembre a las 10:30 a. m.** (`2026-12-21T10:30:00`).
