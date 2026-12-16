@@ -15032,3 +15032,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Postura y Reprogramación (`presentacion_realizada` -> `2026-12-21T10:30:00`)**:
     *   **Diana Castro** (`0afe1511-37e4-4340-93ed-914655ee6afe`): indicó en audio (`1:23 p. m.`) que su consultorio está en remodelación y preguntó por un paquete de 5 pacientes. Alberto mantuvo la postura comercial (mínimo 10) y explicó las nuevas mejoras (bioimpedancia, ISAK, PDF semanal). Diana confirmó (`1:35 p. m.`: *«Ya, dale, chévere»*) que la próxima semana lo prueba.
     *   *Supabase actualizado*: Reprogramada al **lunes 21 de diciembre a las 10:30 a. m.** (`2026-12-21T10:30:00`).
+
+### 964. Reprogramación a Enero 2027: Christian Andrade (16 de Diciembre de 2026 - 3:24 p. m.)
+*   **Pausa Elegante (`presentacion_realizada` -> `2027-01-04T10:30:00`)**:
+    *   **Christian Andrade**: respondió a las `2:42 p. m.` (*«Como te comente, resuelvo el tema en enero. ahora estoy full con otros temas»*). Se validó con alto estatus y se reprogramó al **lunes 4 de enero de 2027 a las 10:30 a. m.**.
