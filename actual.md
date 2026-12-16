@@ -14992,3 +14992,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 956. Filtro Anti-Luis-Hakim en `crm.js due` (15 de Diciembre de 2026 - 4:39 p. m.)
 *   **Limpieza de Radar (`scripts/crm.js`)**:
     *   Se añadió `assigned_to !== 'Luis Hakim'` al comando `node scripts/crm.js due` para excluir los leads históricos de Luis Hakim y mostrar únicamente el pipeline activo de Alberto.
+
+### 957. Limpieza Bloque 1: Gym Do, SERATHLETIC, Alma Sedano y Silmed (16 de Diciembre de 2026 - 10:10 a. m.)
+*   **Seguimiento (`presentacion_realizada` / `prospecto` -> `2026-12-17T10:30:00`)**:
+    *   **Dueño de Gym Do** (`18accecf-4ba0-4912-b8ec-ae499e782a8e`): promovido a `presentacion_realizada` (socio se reunió con la administradora; falta visto bueno del dueño o Zoom con él).
+    *   **SERATHLETIC By Alejandro** (`6bab33d2-5509-488f-adcb-c85743477f01`): enviado Toque 2 tras visto azul en Toque 1 (`4:30 p. m.` hoy o jueves `10:30 a. m.`).
+*   **Cierre (`cerrado_perdido`)**:
+    *   **Alma Sedano** (`28b59b32-b8d8-475d-80f3-473bf19f317e`) y **Silmed** (`0a6d304d-4bd9-4f71-8353-d1e357532af0`) cerrados formalmente a `cerrado_perdido`.
