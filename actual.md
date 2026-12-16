@@ -15020,3 +15020,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): enviada oferta **Plan Piloto 10 clientes x $75 USD** (`$37.50 USD` anticipo) para destrabar cierre.
     *   **Yessenia Carrión** (`5a3282c2-8026-45bb-9a25-29baf6fc7e7c`): enviada salida elegante tras visto azul en Cierre de Sinceridad.
     *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): enviado recordatorio con Doble Alternativa (`jueves` o `viernes`) para Zoom de Administrador.
+
+### 962. Seguimientos y Cierres Bloque 2 (Parte 2 — 8 leads) (16 de Diciembre de 2026 - 12:12 p. m.)
+*   **Reprogramados (`2026-12-17T10:30:00`)**:
+    *   **Colega Nutrición +52 1 618 107 8797** (`edc89f9b-c834-4582-9c92-6117e12b3b5c`) y **Elisa** (`95435f6a-27d2-40fd-b09a-9f1ed4bf2de9`): enviado Toque 1 tras visto azul.
+    *   **Go Trainer Comercial** (`5c135574-bf67-4f0f-8019-f045a911b6e9`) y **Protraining Medellin (Juliana)** (`72c850d5-0717-47b0-8582-c8fa85601bb3`): enviado Toque 3 (Ruptura Elegante con redes oficiales).
+*   **Cierres (`cerrado_perdido`)**:
+    *   **Dr. Ángel Perú** (`e7a363cf-db4e-4389-948b-11cddcdaa9ad`), **Colega Nutrición +52 1 612 157 8619** (`ad8d243e-de64-44f6-8067-3f9d1fa9aa99`), **Ronald Fuentes** (`9449942b-1253-4642-816b-7b79bd11ec6b`) y **Colega Nutrición +52 1 595 110 4406** (`8c8b54cc-c479-4c96-9621-4a6eac25fc92`) cerrados formalmente tras silencio post-Toque 3.
