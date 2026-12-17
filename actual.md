@@ -15036,3 +15036,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 964. Reprogramación a Enero 2027: Christian Andrade (16 de Diciembre de 2026 - 3:24 p. m.)
 *   **Pausa Elegante (`presentacion_realizada` -> `2027-01-04T10:30:00`)**:
     *   **Christian Andrade**: respondió a las `2:42 p. m.` (*«Como te comente, resuelvo el tema en enero. ahora estoy full con otros temas»*). Se validó con alto estatus y se reprogramó al **lunes 4 de enero de 2027 a las 10:30 a. m.**.
+
+### 965. Nuevo Lead Humano: Colega Nutrición +52 1 646 161 1395 (16 de Diciembre de 2026 - 8:23 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **Colega Nutrición +52 1 646 161 1395** (`+52 1 646 161 1395`, México): respondió como humana *«A ver»* (`7:35 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom mañana **jueves 17/12 a las 11:00 a. m. o 4:30 p. m. hora CDMX**, solicitando su nombre.
+    *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-17T10:30:00`.
