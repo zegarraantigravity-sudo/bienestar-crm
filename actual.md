@@ -15041,3 +15041,9 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **Colega Nutrición +52 1 646 161 1395** (`+52 1 646 161 1395`, México): respondió como humana *«A ver»* (`7:35 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom mañana **jueves 17/12 a las 11:00 a. m. o 4:30 p. m. hora CDMX**, solicitando su nombre.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-17T10:30:00`.
+
+### 966. Barrido Matutino Completo (12 leads) (17 de Diciembre de 2026 - 9:31 a. m.)
+*   **Reprogramados (`2026-12-18T10:30:00`)**:
+    *   **David (`@david.trainer17`)** (`Toque 1` experiencia `NUT-FLC-Y6MA`), **Nut. Fergie Patron** (pausa elegante Zoom Admin), **`+52 1 667 161 6647`** (`Toque 1`), **`+52 1 618 107 8797`** (`Toque 2`), **Elisa** (`Toque 2`), **SERATHLETIC By Alejandro** (`Toque 3` Ruptura Elegante con redes), **Rosa Freire** (doble check gris en Plan Piloto `$75 USD`), **`+52 1 646 161 1395`** (doble check gris) y **Dueño de Gym Do** (socio aún no habla con él).
+*   **Cierres (`cerrado_perdido`)**:
+    *   **Yessenia Carrión**, **Go Trainer Comercial** y **Protraining Medellin (Juliana)** cerrados formalmente tras silencio post-Ruptura / salida elegante leída en azul.
