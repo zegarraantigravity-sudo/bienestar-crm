@@ -15052,3 +15052,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **Colega Nutrición +52 1 667 458 0107** (`+52 1 667 458 0107`, México): respondió como humano *«A ver»* (`10:55 a. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom hoy jueves `2:00 p. m.` o `5:30 p. m. hora CDMX`, solicitando su nombre.
     *   *Supabase actualizado*: Creado en `prospecto` con `next_action_date: 2026-12-18T10:30:00`.
+
+### 968. Respuesta Positiva + Cierre 50% Anticipo ($60 USD): David (`@david.trainer17`) (17 de Diciembre de 2026 - 11:11 a. m.)
+*   **Cierre en Curso (`presentacion_realizada` -> `2026-12-18T10:30:00`)**:
+    *   **David (`@david.trainer17`)** (`f169b030-9331-4ce3-8890-f5a2d45f92ad`): respondió a las `11:09 a. m.` (*«Super bien 👌🏼»*) tras probar la App con `NUT-FLC-Y6MA`. Se envió Cierre por Conclusión directo por el **50% de anticipo (`$60 USD` Plan 30)** y solicitud de logo para arrancar el montaje hoy.
