@@ -15061,3 +15061,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Judo/Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Óptima Nutrition** (`+51 987 767 103`, Perú): respondió como humana a la `1:38 p. m.` (*«Hola sí ya tengo mi app»*). Se aplicó Judo/Rebote diferenciando con menús de 28 días, intercambios en 1 clic y asistente virtual 24/7, más Doble Alternativa para Zoom hoy jueves `4:30 p. m.` o `7:00 p. m. (hora Perú)`.
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-18T10:30:00`.
+
+### 970. Cierre con Alto Estatus: Óptima Nutrition (17 de Diciembre de 2026 - 1:53 p. m.)
+*   **Cierre (`cerrado_perdido`)**:
+    *   **Óptima Nutrition** (`5ac0982a-62d6-4c13-9760-38ce2854926a`): Naomi respondió a la `1:42 p. m.` (*«muchas gracias, ya desarrollé mi propia app con mi sistema de atención»*). Despedida con alto estatus y cerrada formalmente a `cerrado_perdido`.
