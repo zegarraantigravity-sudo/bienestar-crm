@@ -15065,3 +15065,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 970. Cierre con Alto Estatus: Óptima Nutrition (17 de Diciembre de 2026 - 1:53 p. m.)
 *   **Cierre (`cerrado_perdido`)**:
     *   **Óptima Nutrition** (`5ac0982a-62d6-4c13-9760-38ce2854926a`): Naomi respondió a la `1:42 p. m.` (*«muchas gracias, ya desarrollé mi propia app con mi sistema de atención»*). Despedida con alto estatus y cerrada formalmente a `cerrado_perdido`.
+
+### 971. Nuevo Lead Humano: Ruth (`+51 987 662 702`) (17 de Diciembre de 2026 - 5:10 p. m.)
+*   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
+    *   **Ruth** (`+51 987 662 702`, Perú): respondió como humana con `✌️` (`2:52 p. m.`). Alberto envió `"Hola Ruth"` + audio (`0:22`, `4:01 p. m.`) proponiendo Zoom hoy desde las `5:00 p. m.` o mañana viernes en la mañana (doble check gris).
+    *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-18T10:30:00`.
