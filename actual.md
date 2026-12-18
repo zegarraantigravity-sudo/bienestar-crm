@@ -15085,3 +15085,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó a las `6:35 a. m.` (*«esta semana la tengo full :( la prox vamos coordinando»*). Se aplicó descompresión elegante sin presión (pelota en su cancha) y se reprogramó al lunes `21/12`.
 *   **Admisión Humana (`prospecto` -> `2026-12-19T10:30:00`)**:
     *   **Colega Nutrición +52 662 315 9418** (`+52 662 315 9418`, México): respondió *«A ver»* (`1:59 a. m.`). Se envió propuesta clínica (sin decir "IA") y Doble Alternativa para Zoom hoy viernes `2:00 p. m.` o `5:30 p. m. hora CDMX`.
+
+### 975. Seguimiento David, Cierre Rosa Freire y Reprogramación Gym Do (18 de Diciembre de 2026 - 11:29 a. m.)
+*   **Seguimientos (`2026-12-19T10:30:00`)**:
+    *   **David (`@david.trainer17`)** (`f169b030-9331-4ce3-8890-f5a2d45f92ad`): leyó en azul cierre de `$60 USD` sin responder; enviado toque de descompresión + cierre suave (esta semana vs próxima).
+    *   **Dueño de Gym Do** (`18accecf-4ba0-4912-b8ec-ae499e782a8e`): socio aún no habla con él; reprogramado al sábado `19/12`.
+*   **Cierre (`cerrado_perdido`)**:
+    *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): enviada Ruptura Elegante (pausa hasta enero) tras silencio desde el lunes y cerrada formalmente a `cerrado_perdido`.
