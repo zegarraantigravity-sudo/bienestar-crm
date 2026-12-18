@@ -15092,3 +15092,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Dueño de Gym Do** (`18accecf-4ba0-4912-b8ec-ae499e782a8e`): socio aún no habla con él; reprogramado al sábado `19/12`.
 *   **Cierre (`cerrado_perdido`)**:
     *   **Rosa Freire** (`030c95bc-fac4-4f0f-99b5-1131a4464b05`): enviada Ruptura Elegante (pausa hasta enero) tras silencio desde el lunes y cerrada formalmente a `cerrado_perdido`.
+
+### 976. Avance de Cierre: David (`@david.trainer17`) (18 de Diciembre de 2026 - 11:43 a. m.)
+*   **Puercoespín + Cierre por Insumos (`presentacion_realizada` -> `2026-12-19T10:30:00`)**:
+    *   **David (`@david.trainer17`)** (`f169b030-9331-4ce3-8890-f5a2d45f92ad`): respondió a las `11:34 a. m.` (*«sii estoy mirándolo detenidamente y está muy interesante»*). Se envió Puercoespín para detectar cualquier duda puntual + retorno con 2–3 alumnos + solicitud de logo para adelantar la vista de **David Trainer**.
