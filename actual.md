@@ -15079,3 +15079,9 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 973. Regla de Lectura Entre Líneas en Evasivas Suaves (`AGENTS.md` Regla 18) (18 de Diciembre de 2026 - 10:13 a. m.)
 *   **Descompresión Sin Presión (`AGENTS.md`)**:
     *   Se añadió en la **Regla 18** la prohibición de forzar Doble Alternativa cuando un prospecto con bajo interés previo responda con evasivas suaves (*«la próxima coordinamos»*, *«te aviso»*), aplicando descompresión elegante de alto estatus.
+
+### 974. Descompresión Fergie Patron + Nuevo Lead Humano `+52 662 315 9418` (18 de Diciembre de 2026 - 10:16 a. m.)
+*   **Descompresión (`presentacion_realizada` -> `2026-12-21T10:30:00`)**:
+    *   **Nut. Fergie Patron** (`342038a2-ead5-4eff-92ea-b4dbadae975c`): indicó a las `6:35 a. m.` (*«esta semana la tengo full :( la prox vamos coordinando»*). Se aplicó descompresión elegante sin presión (pelota en su cancha) y se reprogramó al lunes `21/12`.
+*   **Admisión Humana (`prospecto` -> `2026-12-19T10:30:00`)**:
+    *   **Colega Nutrición +52 662 315 9418** (`+52 662 315 9418`, México): respondió *«A ver»* (`1:59 a. m.`). Se envió propuesta clínica (sin decir "IA") y Doble Alternativa para Zoom hoy viernes `2:00 p. m.` o `5:30 p. m. hora CDMX`.
