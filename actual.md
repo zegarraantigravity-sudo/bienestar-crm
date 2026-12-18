@@ -15070,3 +15070,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana (Regla 1, Regla 3 y Regla 5)**:
     *   **Ruth** (`+51 987 662 702`, Perú): respondió como humana con `✌️` (`2:52 p. m.`). Alberto envió `"Hola Ruth"` + audio (`0:22`, `4:01 p. m.`) proponiendo Zoom hoy desde las `5:00 p. m.` o mañana viernes en la mañana (doble check gris).
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-18T10:30:00`.
+
+### 972. Nuevo Lead Humano: Colega Nutrición +52 722 113 6221 (17 de Diciembre de 2026 - 9:52 p. m.)
+*   **Admisión Humana + Judo/Rebote (Regla 1, Regla 3 y Regla 5)**:
+    *   **Colega Nutrición +52 722 113 6221** (`+52 722 113 6221`, México): respondió como humana (`4:20 p. m.`: *«ya manejo algunos programas»*). Alberto envió audio (`1:32`, `4:23 p. m.`) diferenciando marca blanca vs Nutrimind/Avena e invitando a Zoom de 10 min (leído en azul).
+    *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-18T10:30:00`.
