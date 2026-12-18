@@ -15075,3 +15075,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Judo/Rebote (Regla 1, Regla 3 y Regla 5)**:
     *   **Colega Nutrición +52 722 113 6221** (`+52 722 113 6221`, México): respondió como humana (`4:20 p. m.`: *«ya manejo algunos programas»*). Alberto envió audio (`1:32`, `4:23 p. m.`) diferenciando marca blanca vs Nutrimind/Avena e invitando a Zoom de 10 min (leído en azul).
     *   *Supabase actualizado*: Creada en `prospecto` con `next_action_date: 2026-12-18T10:30:00`.
+
+### 973. Regla de Lectura Entre Líneas en Evasivas Suaves (`AGENTS.md` Regla 18) (18 de Diciembre de 2026 - 10:13 a. m.)
+*   **Descompresión Sin Presión (`AGENTS.md`)**:
+    *   Se añadió en la **Regla 18** la prohibición de forzar Doble Alternativa cuando un prospecto con bajo interés previo responda con evasivas suaves (*«la próxima coordinamos»*, *«te aviso»*), aplicando descompresión elegante de alto estatus.
