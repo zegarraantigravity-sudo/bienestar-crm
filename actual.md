@@ -15096,3 +15096,9 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 976. Avance de Cierre: David (`@david.trainer17`) (18 de Diciembre de 2026 - 11:43 a. m.)
 *   **Puercoespín + Cierre por Insumos (`presentacion_realizada` -> `2026-12-19T10:30:00`)**:
     *   **David (`@david.trainer17`)** (`f169b030-9331-4ce3-8890-f5a2d45f92ad`): respondió a las `11:34 a. m.` (*«sii estoy mirándolo detenidamente y está muy interesante»*). Se envió Puercoespín para detectar cualquier duda puntual + retorno con 2–3 alumnos + solicitud de logo para adelantar la vista de **David Trainer**.
+
+### 977. Barrido de Tarde Completo (8 leads) (18 de Diciembre de 2026 - 3:07 p. m.)
+*   **Reprogramados (`2026-12-19T10:30:00`)**:
+    *   **Ruth** (`Toque 1`), **`+52 722 113 6221`** (`Toque 1`), **`+52 1 667 458 0107`** (`Toque 1`), **`+52 1 646 161 1395`** (`Toque 1`), **`+52 1 667 161 6647`** (`Toque 2`), **Elisa** (`Toque 3` Ruptura Elegante con redes) y **`+52 1 618 107 8797`** (`Toque 3` Ruptura Elegante con redes).
+*   **Cierre (`cerrado_perdido`)**:
+    *   **SERATHLETIC By Alejandro** (`6bab33d2-5509-488f-adcb-c85743477f01`) cerrado formalmente tras silencio post-Toque 3.
