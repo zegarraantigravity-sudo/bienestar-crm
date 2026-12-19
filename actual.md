@@ -15112,3 +15112,9 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 979. Nuevo Lead Humano + Video Corto: Coach `+57 311 3377474` (18 de Diciembre de 2026 - 9:14 p. m.)
 *   **Admisión Humana (`prospecto` -> `2026-12-19T10:30:00`)**:
     *   **Coach +57 311 3377474** (`+57 311 3377474`, Colombia): respondió *«A ver»* (`9:05 p. m.`) y luego *«Me puedes mostrar por medio de un video»* (`9:09 p. m.`). Se envió video corto + puente a Zoom de 10 min con Doble Alternativa para mañana sábado `19/12` (`10:30 a. m.` o `3:00 p. m. hora Colombia`).
+
+### 980. Barrido Matutino Completo (10 leads — Sábado 19/12) (19 de Diciembre de 2026 - 11:00 a. m.)
+*   **Reprogramados (`2026-12-21T10:30:00`)**:
+    *   **David (`@david.trainer17`)** (cierre suave), **`Coach +57 311 3377474`** (`Toque 1`), **`+52 662 315 9418`** (`Toque 1`), **Ruth** (`Toque 2`), **`+52 722 113 6221`** (`Toque 2`), **`+52 1 667 458 0107`** (`Toque 2`), **`+52 1 667 161 6647`** (`Toque 3` Ruptura Elegante con redes) y **Dueño de Gym Do** (socio aún no habla con él).
+*   **Cierres (`cerrado_perdido`)**:
+    *   **Elisa** (`95435f6a-27d2-40fd-b09a-9f1ed4bf2de9`) y **`+52 1 618 107 8797`** (`edc89f9b-c834-4582-9c92-6117e12b3b5c`) cerradas formalmente tras silencio post-Toque 3.
