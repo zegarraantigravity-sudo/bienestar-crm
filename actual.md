@@ -15118,3 +15118,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **David (`@david.trainer17`)** (cierre suave), **`Coach +57 311 3377474`** (`Toque 1`), **`+52 662 315 9418`** (`Toque 1`), **Ruth** (`Toque 2`), **`+52 722 113 6221`** (`Toque 2`), **`+52 1 667 458 0107`** (`Toque 2`), **`+52 1 667 161 6647`** (`Toque 3` Ruptura Elegante con redes) y **Dueño de Gym Do** (socio aún no habla con él).
 *   **Cierres (`cerrado_perdido`)**:
     *   **Elisa** (`95435f6a-27d2-40fd-b09a-9f1ed4bf2de9`) y **`+52 1 618 107 8797`** (`edc89f9b-c834-4582-9c92-6117e12b3b5c`) cerradas formalmente tras silencio post-Toque 3.
+
+### 981. Reprogramación a Enero 2027: David (`@david.trainer17`) (19 de Diciembre de 2026 - 11:14 a. m.)
+*   **Pausa Acordada (`presentacion_realizada` -> `2027-01-04T10:30:00`)**:
+    *   **David (`@david.trainer17`)** (`f169b030-9331-4ce3-8890-f5a2d45f92ad`): respondió a las `11:03 a. m.` (*«yo creo q lo voy a dejar para enero q retomen todos los asesorados»*). Se validó con alto estatus y se reprogramó al **lunes 4 de enero de 2027 a las 10:30 a. m.**.
