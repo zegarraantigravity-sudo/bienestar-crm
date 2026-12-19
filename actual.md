@@ -15102,3 +15102,9 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Ruth** (`Toque 1`), **`+52 722 113 6221`** (`Toque 1`), **`+52 1 667 458 0107`** (`Toque 1`), **`+52 1 646 161 1395`** (`Toque 1`), **`+52 1 667 161 6647`** (`Toque 2`), **Elisa** (`Toque 3` Ruptura Elegante con redes) y **`+52 1 618 107 8797`** (`Toque 3` Ruptura Elegante con redes).
 *   **Cierre (`cerrado_perdido`)**:
     *   **SERATHLETIC By Alejandro** (`6bab33d2-5509-488f-adcb-c85743477f01`) cerrado formalmente tras silencio post-Toque 3.
+
+### 978. Cierre `+52 1 646 161 1395` + Regla Redes Obligatorias en Cierres (`AGENTS.md`) (18 de Diciembre de 2026 - 6:37 p. m.)
+*   **Cierre (`cerrado_perdido`)**:
+    *   **Colega Nutrición +52 1 646 161 1395** (`ebeeec4c-a08c-4782-92e8-e23efbfa9081`): respondió a las `6:30 p. m.` (*«por el momento no estoy interesada, gracias»*). Despedida con alto estatus y las 3 redes oficiales; cerrada a `cerrado_perdido`.
+*   **Nueva Directriz (`AGENTS.md` Regla 18)**:
+    *   Se añadió la obligación de incluir siempre las 3 redes oficiales (IG, TikTok, FB) en todo mensaje de cierre, despedida o Ruptura Elegante.
