@@ -15126,3 +15126,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 982. Nuevo Lead Humano + Judo/Rebote: Alejandro Cadet (19 de Diciembre de 2026 - 11:35 a. m.)
 *   **Admisión Humana + Judo/Rebote (`prospecto` -> `2026-12-21T10:30:00`)**:
     *   **Alejandro Cadet** (`+57 312 6637799`, Colombia): respondió a las `11:31 a. m.` (*«ya trabajo con una pero si te sobran los alumnos puedo recibirlos»*). Se aplicó Judo/Rebote con humor + Doble Alternativa para Zoom hoy sábado `3:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
+
+### 983. Nuevo Lead Humano: Leonel (`@entrenadorpersonalleonel`) (19 de Diciembre de 2026 - 4:05 p. m.)
+*   **Admisión Humana (`prospecto` -> `2026-12-21T10:30:00`)**:
+    *   **Leonel (`@entrenadorpersonalleonel`)** (`coach`): respondió *«A ver»* (`1:47 p. m.`). Se envió propuesta en primera persona (sin decir "IA") y Doble Alternativa para Zoom hoy sábado `6:00 p. m.` o lunes `10:30 a. m.`.
