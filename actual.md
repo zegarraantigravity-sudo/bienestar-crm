@@ -15122,3 +15122,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 981. Reprogramación a Enero 2027: David (`@david.trainer17`) (19 de Diciembre de 2026 - 11:14 a. m.)
 *   **Pausa Acordada (`presentacion_realizada` -> `2027-01-04T10:30:00`)**:
     *   **David (`@david.trainer17`)** (`f169b030-9331-4ce3-8890-f5a2d45f92ad`): respondió a las `11:03 a. m.` (*«yo creo q lo voy a dejar para enero q retomen todos los asesorados»*). Se validó con alto estatus y se reprogramó al **lunes 4 de enero de 2027 a las 10:30 a. m.**.
+
+### 982. Nuevo Lead Humano + Judo/Rebote: Alejandro Cadet (19 de Diciembre de 2026 - 11:35 a. m.)
+*   **Admisión Humana + Judo/Rebote (`prospecto` -> `2026-12-21T10:30:00`)**:
+    *   **Alejandro Cadet** (`+57 312 6637799`, Colombia): respondió a las `11:31 a. m.` (*«ya trabajo con una pero si te sobran los alumnos puedo recibirlos»*). Se aplicó Judo/Rebote con humor + Doble Alternativa para Zoom hoy sábado `3:00 p. m.` o lunes `10:30 a. m. (hora Colombia)`.
