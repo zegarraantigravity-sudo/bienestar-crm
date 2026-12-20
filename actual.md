@@ -15138,3 +15138,9 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 985. Nuevo Lead Humano: Irlanda (`+52 1 772 118 5794`) (20 de Diciembre de 2026 - 5:17 p. m.)
 *   **Admisión Humana (`prospecto` -> `2026-12-21T10:30:00`)**:
     *   **Irlanda** (`+52 1 772 118 5794`, México): respondió *«Hola, si»* (`5:12 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom mañana **lunes 21/12 a las 11:00 a. m. o 4:30 p. m. (hora CDMX)**.
+
+### 986. Blindaje Regla 11 (Revisión Obligatoria Alex Dey) + Cierre de Compromiso Irlanda (20 de Diciembre de 2026 - 6:13 p. m.)
+*   **Nueva Directriz (`AGENTS.md` Regla 11)**:
+    *   Obligación de revisar y nombrar la técnica exacta de ventas/cierre de Alex Dey antes de redactar cualquier respuesta, y prohibición terminante de patear a enero/pausa larga a un prospecto que no lo pidió explícitamente.
+*   **Seguimiento (`prospecto` -> `2026-12-22T10:30:00`)**:
+    *   **Irlanda** (`a5534f29-fd1c-49c3-abc6-db7f80282a70`): respondió a las `5:36 p. m.` (*«Luego vuelvo a enviar mensaje para programar la cita después, gracias!»*). Se aplicó **Cierre de Compromiso corto** y se reprogramó al **martes 22 de diciembre a las 10:30 a. m.**.
