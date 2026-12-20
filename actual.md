@@ -15134,3 +15134,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 984. Nuevo Lead Humano: Colega Nutrición `+52 1 771 189 7249` (19 de Diciembre de 2026 - 4:22 p. m.)
 *   **Admisión Humana (`prospecto` -> `2026-12-21T10:30:00`)**:
     *   **Colega Nutrición +52 1 771 189 7249** (`+52 1 771 189 7249`, México): respondió *«Si»* (`4:15 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom hoy sábado `5:30 p. m.` o lunes `11:00 a. m. (hora CDMX)`.
+
+### 985. Nuevo Lead Humano: Irlanda (`+52 1 772 118 5794`) (20 de Diciembre de 2026 - 5:17 p. m.)
+*   **Admisión Humana (`prospecto` -> `2026-12-21T10:30:00`)**:
+    *   **Irlanda** (`+52 1 772 118 5794`, México): respondió *«Hola, si»* (`5:12 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom mañana **lunes 21/12 a las 11:00 a. m. o 4:30 p. m. (hora CDMX)**.
