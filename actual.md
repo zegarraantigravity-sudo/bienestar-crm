@@ -15144,3 +15144,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   Obligación de revisar y nombrar la técnica exacta de ventas/cierre de Alex Dey antes de redactar cualquier respuesta, y prohibición terminante de patear a enero/pausa larga a un prospecto que no lo pidió explícitamente.
 *   **Seguimiento (`prospecto` -> `2026-12-22T10:30:00`)**:
     *   **Irlanda** (`a5534f29-fd1c-49c3-abc6-db7f80282a70`): respondió a las `5:36 p. m.` (*«Luego vuelvo a enviar mensaje para programar la cita después, gracias!»*). Se aplicó **Cierre de Compromiso corto** y se reprogramó al **martes 22 de diciembre a las 10:30 a. m.**.
+
+### 987. Barrido Matutino Completo Lunes 21/12 (15 leads) (21 de Diciembre de 2026 - 10:16 a. m.)
+*   **Nuevo Lead Humano (`prospecto` -> `2026-12-22T10:30:00`)**:
+    *   **Instituto Neuro Metabólico (Jessica)** (`INM`): respondió humana (`9:21 a. m.`). Se envió propuesta clínica (sin decir "IA") y Doble Alternativa para Zoom con dirección (`hoy 4:30 p. m.` o `martes 11:00 a. m.`).
+*   **Reprogramados (`2026-12-22T10:30:00`)**:
+    *   `Diana Castro`, `L.N. Mónica Villanueva`, `Mg. Lic. Cecilia Ferré`, `Nut. Fergie Patron`, `Dueño de Gym Do`, `Alejandro Cadet` (`Toque 1`), `Leonel` (`Toque 1`), `+52 1 771 189 7249` (`Toque 1`), `Coach +57 311 3377474` (`Toque 2`), `+52 662 315 9418` (`Toque 2`), `Ruth` (`Toque 3` Ruptura Elegante con redes), `+52 722 113 6221` (`Toque 3` Ruptura Elegante con redes) y `+52 1 667 458 0107` (`Toque 3` Ruptura Elegante con redes).
+*   **Cierre (`cerrado_perdido`)**:
+    *   `+52 1 667 161 6647` cerrada formalmente tras silencio post-Toque 3.
