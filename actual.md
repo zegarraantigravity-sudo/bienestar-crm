@@ -15189,3 +15189,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 995. No-Show + Reagendamiento: Dany Chica (22 de Diciembre de 2026 - 3:45 p. m.)
 *   **Reagendamiento (`prospecto` -> `2026-12-23T10:30:00`)**:
     *   **Dany Chica** (`905778bd-184c-47da-9bd2-a414ac2e4953`): No-Show al Zoom de las `3:30 p. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa (`hoy 6:00 p. m.` o `miércoles 10:30 a. m. Col/Perú`).
+
+### 996. Pausa Empática por Emergencia Familiar: Dany Chica (22 de Diciembre de 2026 - 4:21 p. m.)
+*   **Reprogramación (`prospecto` -> `2026-12-26T10:30:00`)**:
+    *   **Dany Chica** (`905778bd-184c-47da-9bd2-a414ac2e4953`): envió foto del choque del auto de su papá (`4:05 p. m.`). Se respondió con empatía total y cero presión; reprogramado al **sábado 26 de diciembre a las 10:30 a. m.**.
