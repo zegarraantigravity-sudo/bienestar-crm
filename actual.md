@@ -15169,3 +15169,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana (`prospecto` -> `2026-12-23T10:30:00`)**:
     *   **Colega Nutrición +52 1 81 1242 3156** (México): respondió *«A ver»* (`9:56 a. m.`). Doble Alternativa para Zoom hoy martes `2:00 p. m.` o `5:30 p. m. (hora CDMX)`.
     *   **Colega Nutrición +51 991 793 442** (Perú): respondió *«Si»* (`10:21 a. m.`). Doble Alternativa para Zoom hoy martes `2:00 p. m.` o `5:30 p. m. (hora Perú)`.
+
+### 992. Barrido Matutino Completo Martes 22/12 (14 leads) (22 de Diciembre de 2026 - 11:00 a. m.)
+*   **Reprogramado a Enero 2027 (`2027-01-04T10:30:00`)**:
+    *   **Dueño de Gym Do**: socio confirmó que dijo para después de fiestas.
+*   **Reprogramados (`2026-12-23T10:30:00`)**:
+    *   `Diana Castro` (gris), `Nut. Fergie Patron` (gris), `L.N. Mónica Villanueva`, `Irlanda` (Cierre de Compromiso), `Instituto Neuro Metabólico` (`Toque 1`), `Alejandro Cadet` (`Toque 2`), `Leonel` (`Toque 2`), `+52 1 771 189 7249` (`Toque 2`), `Coach +57 311 3377474` (`Toque 3` Ruptura Elegante con redes) y `+52 662 315 9418` (`Toque 3` Ruptura Elegante con redes).
+*   **Cierres (`cerrado_perdido`)**:
+    *   `Ruth`, `+52 722 113 6221` y `+52 1 667 458 0107` cerradas formalmente tras silencio post-Toque 3.
