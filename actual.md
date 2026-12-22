@@ -15185,3 +15185,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 994. Cierre Definitivo con Alto Estatus: Coach `+57 311 3377474` (22 de Diciembre de 2026 - 12:04 p. m.)
 *   **Cierre (`cerrado_perdido`)**:
     *   **Coach +57 311 3377474** (Colombia): respondió a las `11:51 a. m.` (*«estoy contento y facturo bien. Entonces no lo necesito!»*). Despedido con alto estatus y cerrado formalmente a `cerrado_perdido`.
+
+### 995. No-Show + Reagendamiento: Dany Chica (22 de Diciembre de 2026 - 3:45 p. m.)
+*   **Reagendamiento (`prospecto` -> `2026-12-23T10:30:00`)**:
+    *   **Dany Chica** (`905778bd-184c-47da-9bd2-a414ac2e4953`): No-Show al Zoom de las `3:30 p. m.` (enlace en doble check gris). Se envió reagendamiento elegante con Doble Alternativa (`hoy 6:00 p. m.` o `miércoles 10:30 a. m. Col/Perú`).
