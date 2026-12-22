@@ -15164,3 +15164,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 990. Cita Agendada: Dany Chica (21 de Diciembre de 2026 - 10:39 p. m.)
 *   **Cierre por Conclusión (`cita_agendada` -> `2026-12-22T15:15:00`)**:
     *   **Dany Chica** (`905778bd-184c-47da-9bd2-a414ac2e4953`): confirmó a las `10:30 p. m.` (*«3:30 pm por favor»*). Promovido a **`cita_agendada`** para mañana **martes 22 de diciembre a las 3:30 p. m. (hora Colombia/Perú)** (recordatorio `3:15 p. m.`).
+
+### 991. Nuevos Leads Humanos en Lote: `+52 1 81 1242 3156` y `+51 991 793 442` (22 de Diciembre de 2026 - 10:27 a. m.)
+*   **Admisión Humana (`prospecto` -> `2026-12-23T10:30:00`)**:
+    *   **Colega Nutrición +52 1 81 1242 3156** (México): respondió *«A ver»* (`9:56 a. m.`). Doble Alternativa para Zoom hoy martes `2:00 p. m.` o `5:30 p. m. (hora CDMX)`.
+    *   **Colega Nutrición +51 991 793 442** (Perú): respondió *«Si»* (`10:21 a. m.`). Doble Alternativa para Zoom hoy martes `2:00 p. m.` o `5:30 p. m. (hora Perú)`.
