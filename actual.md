@@ -15193,3 +15193,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 996. Pausa Empática por Emergencia Familiar: Dany Chica (22 de Diciembre de 2026 - 4:21 p. m.)
 *   **Reprogramación (`prospecto` -> `2026-12-26T10:30:00`)**:
     *   **Dany Chica** (`905778bd-184c-47da-9bd2-a414ac2e4953`): envió foto del choque del auto de su papá (`4:05 p. m.`). Se respondió con empatía total y cero presión; reprogramado al **sábado 26 de diciembre a las 10:30 a. m.**.
+
+### 997. Nuevo Lead Humano: Colega Nutrición `@2ez2rtz` (22 de Diciembre de 2026 - 10:19 p. m.)
+*   **Admisión Humana (`prospecto` -> `2026-12-23T10:30:00`)**:
+    *   **Colega Nutrición @2ez2rtz** (`@2ez2rtz`): respondió *«A ver»* (`10:16 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y Doble Alternativa para Zoom mañana **miércoles 23/12 a las 10:30 a. m. o 4:00 p. m.**.
