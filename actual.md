@@ -15215,3 +15215,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1001. Seguimiento Diego: Prefiere Zoom el lunes 28 (23 de Diciembre de 2026 - 9:50 p. m.)
 *   **Cierre por Conclusión + Doble Alternativa (`prospecto` -> `2026-12-26T10:30:00`)**:
     *   **Diego** (`+52 1 844 277 7945`, México): respondió (`9:32 p. m.`) que prefiere hasta el **lunes 28** porque tiene visita de familiares en casa y anda moviéndose mucho. Se calibró dentro de su ventana temporal con Doble Alternativa (**lunes 28 a las 11:00 a. m. o 5:00 p. m. hora CDMX**) para fijar hora exacta y enviarle el enlace desde temprano.
+
+### 1002. Nuevo Lead Clínica (Ángulo VISBODY 3D): Bioskin láser (24 de Diciembre de 2026 - 10:15 a. m.)
+*   **Admisión Humana + Judo/Rebote (`prospecto` -> `2026-12-26T10:30:00`)**:
+    *   **Bioskin láser (VISBODY 3D)** (`+51 934 833 407`, Perú, `clinica`): invierten en escaneo corporal 3D **VISBODY** para programas de reducción de peso y remodelación corporal. Respondieron como humano (`9:47 a. m.`). Se aplicó Judo/Rebote ofreciendo App marca blanca oficial de Bioskin como complemento de retención post-escaneo VISBODY (menús 28 días, fotos reales, lista de compras, intercambios 1 clic y asistente virtual 24/7) y solicitando escalar al director/encargado para Zoom de 10 min (**sábado 26 o lunes 28 por la mañana**).
