@@ -15203,3 +15203,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   `Diana Castro` (gris), `Nut. Fergie Patron` (gris), `L.N. Mónica Villanueva` (gris), `@2ez2rtz` (`Toque 1`), `+52 1 81 1242 3156` (`Toque 1`), `+51 991 793 442` (`Toque 1`), `Instituto Neuro Metabólico` (`Toque 2`), `Irlanda` (`Toque 3` Ruptura Elegante con redes), `Alejandro Cadet` (`Toque 3` Ruptura Elegante con redes), `Leonel` (`Toque 3` Ruptura Elegante con redes) y `+52 1 771 189 7249` (`Toque 3` Ruptura Elegante con redes).
 *   **Cierre (`cerrado_perdido`)**:
     *   `+52 1 662 315 9418` cerrada formalmente tras silencio post-Toque 3.
+
+### 999. Nuevo Lead Gimnasio (Ángulo Anuncio Nutricionista): FITBOX (Lis) (23 de Diciembre de 2026 - 8:55 p. m.)
+*   **Admisión Humana + Judo/Rebote (`prospecto` -> `2026-12-26T10:30:00`)**:
+    *   **FITBOX (Lis)** (`gimnasio`): publicaron anuncio buscando nutricionista; Lis (asesora) pidió CV (`8:34 p. m.`). Se aplicó Judo/Rebote ofreciendo la App marca blanca oficial de Fitbox (menús 28 días + intercambios 1 clic + asistente virtual 24/7) y solicitando escalar al dueño/encargado para Zoom de 10 min.
