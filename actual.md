@@ -15223,3 +15223,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1003. Seguimiento L.N. Mónica Villanueva: Indispuesta / Feliz Navidad (24 de Diciembre de 2026 - 1:59 p. m.)
 *   **Descompresión de Alto Estatus + Empatía (`2026-12-29T10:30:00`)**:
     *   **L.N. Mónica Villanueva**: respondió (`1:17 p. m.`) deseando Feliz Navidad y avisando que ha estado indispuesta estos días; en cuanto active su código `NUT-FLC-IZFY` y revise la App escribirá. Se respondió con empatía total, deseos de recuperación y Feliz Navidad, reprogramada al **martes 29 de diciembre a las 10:30 a. m.**.
+
+### 1004. Nuevo Lead Caliente: Coach `+57 317 2111100` (24 de Diciembre de 2026 - 2:17 p. m.)
+*   **Admisión Humana + Doble Alternativa Inmediata (`prospecto` -> `2026-12-26T10:30:00`)**:
+    *   **Coach +57 317 2111100** (Colombia): respondió en línea (*«Me gustaría verla»* a las `2:15 p. m.`). Se envió propuesta en primera persona (sin decir "IA") y **Doble Alternativa inmediata** para Zoom de 10 min hoy jueves 24 (**en 15 minutos o a las 4:00 p. m.** hora Colombia/Perú).
