@@ -15207,3 +15207,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 999. Nuevo Lead Gimnasio (Ángulo Anuncio Nutricionista): FITBOX (Lis) (23 de Diciembre de 2026 - 8:55 p. m.)
 *   **Admisión Humana + Judo/Rebote (`prospecto` -> `2026-12-26T10:30:00`)**:
     *   **FITBOX (Lis)** (`gimnasio`): publicaron anuncio buscando nutricionista; Lis (asesora) pidió CV (`8:34 p. m.`). Se aplicó Judo/Rebote ofreciendo la App marca blanca oficial de Fitbox (menús 28 días + intercambios 1 clic + asistente virtual 24/7) y solicitando escalar al dueño/encargado para Zoom de 10 min.
+
+### 1000. Nuevo Lead Clínico Humano: Diego (`+52 1 844 277 7945`) (23 de Diciembre de 2026 - 9:05 p. m.)
+*   **Admisión Humana + Validación de Dolor (`prospecto` -> `2026-12-26T10:30:00`)**:
+    *   **Diego** (`+52 1 844 277 7945`, México): respondió en línea (`8:57 p. m.`) que tarda de **1 a 3 días por paciente** (sobre todo en patologías por ajuste de micronutrientes). Se validó el dolor + propuesta clínica (sin decir "IA") + Doble Alternativa para Zoom **sábado 26/12** o **lunes 28/12 a las 11:00 a. m. (hora CDMX)**.
