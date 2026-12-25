@@ -15227,3 +15227,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1004. Nuevo Lead Caliente: Coach `+57 317 2111100` (24 de Diciembre de 2026 - 2:17 p. m.)
 *   **Admisión Humana + Doble Alternativa Inmediata (`prospecto` -> `2026-12-26T10:30:00`)**:
     *   **Coach +57 317 2111100** (Colombia): respondió en línea (*«Me gustaría verla»* a las `2:15 p. m.`). Se envió propuesta en primera persona (sin decir "IA") y **Doble Alternativa inmediata** para Zoom de 10 min hoy jueves 24 (**en 15 minutos o a las 4:00 p. m.** hora Colombia/Perú).
+
+### 1005. Navidad 25/12: Seguimiento Coach `+57 317 2111100` y nuevo lead `@POOL5000` (25 de Diciembre de 2026 - 3:49 p. m.)
+*   **Descartado (Anti-Bot):** `@ET_elEnteSupr...` (`E.T Esparta Trainer`) — saludo automático de WhatsApp Business en el mismo minuto (`2:15 p. m.`), no registrado.
+*   **Actualizado (`Coach +57 317 2111100` -> `2026-12-26T10:30:00`):** Se reenvió propuesta en primera persona (sin decir "IA") + Doble Alternativa (**sábado 26 o lunes 28 a las 10:30 a. m. hora Colombia**) y nombre.
+*   **Nuevo Lead (`@POOL5000`, `coach`, `prospecto` -> `2026-12-26T10:30:00`):** Respondió humano (`24/12 5:00 p. m.`) con sticker (🙏 + corazones). Se envió saludo navideño + Pregunta de Cierre Directo y Doble Alternativa suave (**sábado 26 o lunes 28 a las 11:00 a. m.**).
