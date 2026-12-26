@@ -15235,3 +15235,10 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1006. Cierre `@POOL5000`: Ruptura Elegante con redes oficiales (25 de Diciembre de 2026 - 8:39 p. m.)
 *   **`cerrado_perdido` (`sin_interes_actual`):** Respondió (`5:22 p. m.`) *«No en el momento no. Muchas gracias»*. Se envió Ruptura Elegante de alto estatus con los 3 enlaces oficiales (IG, TikTok, FB) y se cierra formalmente.
+
+### 1007. Barrido Sábado 26/12 — Bloque 1: Cierre de 4 leads tras Toque 3 (26 de Diciembre de 2026 - 3:12 p. m.)
+*   **`cerrado_perdido` (`sin_respuesta_toque3`):** Tras 72 horas en silencio post-Toque 3 (Ruptura Elegante con redes oficiales del 23/12), se cierran formalmente:
+    *   `Irlanda` (`+52 1 772 118 5794`, gris)
+    *   `Alejandro Cadet` (`+57 312 6637799`, visto azul)
+    *   `Leonel (@entrenadorpersonalleonel)` (gris)
+    *   `Colega Nutrición +52 1 771 189 7249` (visto azul)
