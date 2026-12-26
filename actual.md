@@ -15248,3 +15248,6 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   `Diego` (Toque 1 recordatorio lunes 28), `Coach +57 317 2111100` (gris de Navidad, dejar respirar), `Bioskin láser` (Toque 1 visto azul), `FITBOX (Lis)` (Toque 1 visto azul), `Dany Chica` (saludo empático por su papá), `@2ez2rtz` (Toque 2), `+52 1 81 1242 3156` (Toque 2), `+51 991 793 442` (Toque 2), `Diana Castro` (saludo positivo `NUT-FLC-KY85`, sin Zoom) y `Nut. Fergie Patron` (descompresión elegante).
 *   **Reprogramado al `2026-12-29T10:30:00` (1 lead):**
     *   `Instituto Neuro Metabólico (Jessica)` (Toque 3 — Ruptura Elegante con redes oficiales).
+
+### 1009. ¡Zoom Agendado! Diego (`+52 1 844 277 7945`) -> `cita_agendada` (26 de Diciembre de 2026 - 3:40 p. m.)
+*   **`cita_agendada` (`2026-12-28T17:45:00`):** Diego respondió (`3:31 p. m.`) confirmando el Zoom para la tarde del **lunes 28 de diciembre a las 5:00 p. m. hora CDMX (6:00 p. m. Perú)**. Recordatorio 15 min antes para enviar enlace de Zoom.
