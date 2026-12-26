@@ -15242,3 +15242,9 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   `Alejandro Cadet` (`+57 312 6637799`, visto azul)
     *   `Leonel (@entrenadorpersonalleonel)` (gris)
     *   `Colega Nutrición +52 1 771 189 7249` (visto azul)
+
+### 1008. Barrido Sábado 26/12 — Bloque 2: Actualización completa de 11 leads (26 de Diciembre de 2026 - 3:33 p. m.)
+*   **Reprogramados al `2026-12-28T10:30:00` (10 leads):**
+    *   `Diego` (Toque 1 recordatorio lunes 28), `Coach +57 317 2111100` (gris de Navidad, dejar respirar), `Bioskin láser` (Toque 1 visto azul), `FITBOX (Lis)` (Toque 1 visto azul), `Dany Chica` (saludo empático por su papá), `@2ez2rtz` (Toque 2), `+52 1 81 1242 3156` (Toque 2), `+51 991 793 442` (Toque 2), `Diana Castro` (saludo positivo `NUT-FLC-KY85`, sin Zoom) y `Nut. Fergie Patron` (descompresión elegante).
+*   **Reprogramado al `2026-12-29T10:30:00` (1 lead):**
+    *   `Instituto Neuro Metabólico (Jessica)` (Toque 3 — Ruptura Elegante con redes oficiales).
