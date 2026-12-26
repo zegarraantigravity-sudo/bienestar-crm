@@ -15251,3 +15251,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1009. ¡Zoom Agendado! Diego (`+52 1 844 277 7945`) -> `cita_agendada` (26 de Diciembre de 2026 - 3:40 p. m.)
 *   **`cita_agendada` (`2026-12-28T17:45:00`):** Diego respondió (`3:31 p. m.`) confirmando el Zoom para la tarde del **lunes 28 de diciembre a las 5:00 p. m. hora CDMX (6:00 p. m. Perú)**. Recordatorio 15 min antes para enviar enlace de Zoom.
+
+### 1010. Nuevo Lead Clínico Humano: Colega Nutrición `+52 1 951 309 7647` (26 de Diciembre de 2026 - 4:06 p. m.)
+*   **Admisión Humana + Doble Alternativa Inmediata (`prospecto` -> `2026-12-28T10:30:00`)**:
+    *   **Colega Nutrición +52 1 951 309 7647** (México): respondió en línea (*«Info»* a las `3:43 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y **Doble Alternativa inmediata** para Zoom de 10 min hoy sábado 26 (**en 15 min o a las 4:30 p. m. CDMX**).
