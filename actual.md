@@ -15259,3 +15259,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1011. Nuevo Lead Clínico Humano: Colega Nutrición `+52 1 899 318 5025` (26 de Diciembre de 2026 - 6:26 p. m.)
 *   **Admisión Humana + Doble Alternativa (`prospecto` -> `2026-12-28T10:30:00`)**:
     *   **Colega Nutrición +52 1 899 318 5025** (México): respondió humano (*«A ver»* a las `4:39 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y **Doble Alternativa** para Zoom de 10 min (**hoy en 15 min o lunes 28 a las 11:00 a. m. CDMX**).
+
+### 1012. Nuevo Lead Clínico Humano: Andrés Lara (`+52 1 951 319 8691`) (26 de Diciembre de 2026 - 7:31 p. m.)
+*   **Admisión Humana + Doble Alternativa (`prospecto` -> `2026-12-28T10:30:00`)**:
+    *   **Andrés Lara** (`+52 1 951 319 8691`, México): respondió humano (*«A ver»* a las `7:27 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y **Doble Alternativa** para Zoom de 10 min (**lunes 28 a las 11:00 a. m. o 4:00 p. m. CDMX**, evitando conflicto con Diego a las 5:00 p. m. CDMX).
