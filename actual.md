@@ -15280,3 +15280,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1015. Nuevo Lead `Janderson Henao` y Seguimiento `Karen Herrera` (28 de Diciembre de 2026 - 9:47 a. m.)
 *   **Nuevo Lead (`Janderson Henao`, `@jandersonhenao`, `coach`, `prospecto` -> `2026-12-29T10:30:00`):** Respondió humano (*«Info»* a las `9:39 a. m.`). Propuesta en primera persona + Doble Alternativa hoy lunes 28 (**11:00 a. m. o 4:00 p. m.**).
 *   **Actualizado (`Karen Herrera` -> `2026-12-29T09:30:00`):** Respondió (`9:45 a. m.`) que hoy tiene mucho trabajo y revisará agenda para **mañana martes 29**. Se ofrecieron **11:00 a. m. o 3:00 p. m. CDMX** (evitando conflicto con Cecilia Ferré).
+
+### 1016. Nuevo Lead Clínico Humano: Colega Nutrición `+52 1 983 130 5718` (28 de Diciembre de 2026 - 10:05 a. m.)
+*   **Admisión Humana + Doble Alternativa (`prospecto` -> `2026-12-29T10:30:00`)**:
+    *   **Colega Nutrición +52 1 983 130 5718** (México): respondió humano y en línea (*«A ver»* a las `10:02 a. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y **Doble Alternativa** hoy lunes 28 (**12:00 p. m. o 4:00 p. m. CDMX**).
