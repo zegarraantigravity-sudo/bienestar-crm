@@ -15290,3 +15290,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1018. `Janderson Henao`: Objeción de Precio -> Micro-Costo Regla 16 (28 de Diciembre de 2026 - 12:19 p. m.)
 *   **`prospecto` -> `2026-12-29T10:30:00`:** Preguntó (*«Que costo tiene directo al grano»*, `12:04 p. m.`). Se aplicó **Judo/Rebote + Regla 16** (micro-costo `desde $4 USD/alumno/mes`, ROI 2–3 alumnos, 3 dolores sin decir "IA") + Doble Alternativa (**hoy lunes 4:00 p. m. o martes 10:30 a. m.**).
+
+### 1019. Nuevo Lead Clínico Humano: Colega Nutrición `+52 1 992 129 7801` (28 de Diciembre de 2026 - 2:50 p. m.)
+*   **Admisión Humana + Doble Alternativa (`prospecto` -> `2026-12-29T10:30:00`)**:
+    *   **Colega Nutrición +52 1 992 129 7801** (México, mensajes temporales 24h activos): respondió humano (*«Si»* a las `2:35 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y **Doble Alternativa** (**lunes 28 4:00 p. m. o martes 29 11:00 a. m. CDMX**, respetando gym `3:00 p. m. Perú` y Zoom de Diego `5:00 p. m. CDMX`).
