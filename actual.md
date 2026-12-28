@@ -15263,3 +15263,11 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1012. Nuevo Lead Clínico Humano: Andrés Lara (`+52 1 951 319 8691`) (26 de Diciembre de 2026 - 7:31 p. m.)
 *   **Admisión Humana + Doble Alternativa (`prospecto` -> `2026-12-28T10:30:00`)**:
     *   **Andrés Lara** (`+52 1 951 319 8691`, México): respondió humano (*«A ver»* a las `7:27 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y **Doble Alternativa** para Zoom de 10 min (**lunes 28 a las 11:00 a. m. o 4:00 p. m. CDMX**, evitando conflicto con Diego a las 5:00 p. m. CDMX).
+
+### 1013. Barrido Lunes 28/12 — Bloque 2: Actualización de 10 leads (28 de Diciembre de 2026 - 9:24 a. m.)
+*   **Reprogramados al `2026-12-30T10:30:00` (8 leads):**
+    *   **Toque 1:** `Andrés Lara`, `+52 1 951 309 7647`, `+52 1 899 318 5025`, `Coach +57 317 2111100`.
+    *   **Toque 2:** `Bioskin láser (VISBODY 3D)`, `FITBOX (Lis)`.
+    *   **Toque 3 (Ruptura Elegante + redes):** `+52 1 81 1242 3156`.
+    *   **Gris reciente (sin escribir):** `Dany Chica`.
+*   **Reprogramados al `2027-01-04T10:30:00` (2 leads):** `Diana Castro` (`NUT-FLC-KY85`, sin Zoom) y `Nut. Fergie Patron` (post-fiestas).
