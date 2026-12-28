@@ -15297,3 +15297,6 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1020. `Diego`: Reprogramación legítima desde el rancho (28 de Diciembre de 2026 - 6:06 p. m.)
 *   **`prospecto` -> `2026-12-29T10:30:00`:** Envió foto real desde el rancho (`6:01 p. m. Perú / 5:01 p. m. CDMX`) disculpándose por seguir con pendientes. Se respondió con empatía de alto estatus y **Doble Alternativa** para **martes 29 (`11:00 a. m. o 5:30 p. m. CDMX`)**.
+
+### 1021. ¡Zoom Re-Agendado! `Diego` -> `cita_agendada` (28 de Diciembre de 2026 - 6:10 p. m.)
+*   **`cita_agendada` (`2026-12-29T11:45:00`):** Diego confirmó en 2 min (`6:08 p. m.`) para **mañana martes 29 de diciembre a las 11:00 a. m. hora CDMX (12:00 p. m. Perú)**. Recordatorio 15 min antes para enviar enlace de Zoom.
