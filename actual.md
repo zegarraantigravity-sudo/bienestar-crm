@@ -15287,3 +15287,6 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1017. `Bioskin láser (VISBODY 3D)`: Toque 3 — Ruptura Elegante (28 de Diciembre de 2026 - 11:24 a. m.)
 *   **`prospecto` -> `2026-12-30T10:30:00`:** Recepción solo reenvió plantilla automática (`10:48 a. m.`) sin escalar al director. Se envió **Toque 3 (Ruptura Elegante con redes oficiales)**; si persiste silencio el 30/12 se mueve a `cerrado_perdido`.
+
+### 1018. `Janderson Henao`: Objeción de Precio -> Micro-Costo Regla 16 (28 de Diciembre de 2026 - 12:19 p. m.)
+*   **`prospecto` -> `2026-12-29T10:30:00`:** Preguntó (*«Que costo tiene directo al grano»*, `12:04 p. m.`). Se aplicó **Judo/Rebote + Regla 16** (micro-costo `desde $4 USD/alumno/mes`, ROI 2–3 alumnos, 3 dolores sin decir "IA") + Doble Alternativa (**hoy lunes 4:00 p. m. o martes 10:30 a. m.**).
