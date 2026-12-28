@@ -15294,3 +15294,6 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1019. Nuevo Lead Clínico Humano: Colega Nutrición `+52 1 992 129 7801` (28 de Diciembre de 2026 - 2:50 p. m.)
 *   **Admisión Humana + Doble Alternativa (`prospecto` -> `2026-12-29T10:30:00`)**:
     *   **Colega Nutrición +52 1 992 129 7801** (México, mensajes temporales 24h activos): respondió humano (*«Si»* a las `2:35 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y **Doble Alternativa** (**lunes 28 4:00 p. m. o martes 29 11:00 a. m. CDMX**, respetando gym `3:00 p. m. Perú` y Zoom de Diego `5:00 p. m. CDMX`).
+
+### 1020. `Diego`: Reprogramación legítima desde el rancho (28 de Diciembre de 2026 - 6:06 p. m.)
+*   **`prospecto` -> `2026-12-29T10:30:00`:** Envió foto real desde el rancho (`6:01 p. m. Perú / 5:01 p. m. CDMX`) disculpándose por seguir con pendientes. Se respondió con empatía de alto estatus y **Doble Alternativa** para **martes 29 (`11:00 a. m. o 5:30 p. m. CDMX`)**.
