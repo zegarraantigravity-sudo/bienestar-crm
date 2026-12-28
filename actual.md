@@ -15271,3 +15271,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   **Toque 3 (Ruptura Elegante + redes):** `+52 1 81 1242 3156`.
     *   **Gris reciente (sin escribir):** `Dany Chica`.
 *   **Reprogramados al `2027-01-04T10:30:00` (2 leads):** `Diana Castro` (`NUT-FLC-KY85`, sin Zoom) y `Nut. Fergie Patron` (post-fiestas).
+
+### 1014. Nuevos Leads Clínicos (`Alondra`, `Karen Herrera`) y Avance `FITBOX` (28 de Diciembre de 2026 - 9:35 a. m.)
+*   **Nuevo Lead (`Alondra`, `+52 1 967 171 0890`, `nutricionista`, `prospecto` -> `2026-12-29T10:30:00`):** Respondió *«Ver»* (`9:13 a. m.`). Propuesta clínica + Doble Alternativa hoy lunes 28 (**11:00 a. m. o 4:00 p. m. CDMX**).
+*   **Nuevo Lead (`Karen Herrera`, `+52 1 967 141 0739`, `nutricionista`, `prospecto` -> `2026-12-29T10:30:00`):** Respondió *«A ver»* (`9:23 a. m.`). Propuesta clínica + Doble Alternativa hoy lunes 28 (**11:30 a. m. o 4:30 p. m. CDMX**).
+*   **Actualizado (`FITBOX (Lis)` -> `2026-12-29T10:30:00`):** Lis respondió (`9:25 a. m.`) *«Hola Alberto, ahora le comunico al dueño 🙌🏻»*. Se facilitó el contacto directo y confirmación de hora (**hoy 4:00 p. m. o martes 10:30 a. m.**).
