@@ -15276,3 +15276,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Nuevo Lead (`Alondra`, `+52 1 967 171 0890`, `nutricionista`, `prospecto` -> `2026-12-29T10:30:00`):** Respondió *«Ver»* (`9:13 a. m.`). Propuesta clínica + Doble Alternativa hoy lunes 28 (**11:00 a. m. o 4:00 p. m. CDMX**).
 *   **Nuevo Lead (`Karen Herrera`, `+52 1 967 141 0739`, `nutricionista`, `prospecto` -> `2026-12-29T10:30:00`):** Respondió *«A ver»* (`9:23 a. m.`). Propuesta clínica + Doble Alternativa hoy lunes 28 (**11:30 a. m. o 4:30 p. m. CDMX**).
 *   **Actualizado (`FITBOX (Lis)` -> `2026-12-29T10:30:00`):** Lis respondió (`9:25 a. m.`) *«Hola Alberto, ahora le comunico al dueño 🙌🏻»*. Se facilitó el contacto directo y confirmación de hora (**hoy 4:00 p. m. o martes 10:30 a. m.**).
+
+### 1015. Nuevo Lead `Janderson Henao` y Seguimiento `Karen Herrera` (28 de Diciembre de 2026 - 9:47 a. m.)
+*   **Nuevo Lead (`Janderson Henao`, `@jandersonhenao`, `coach`, `prospecto` -> `2026-12-29T10:30:00`):** Respondió humano (*«Info»* a las `9:39 a. m.`). Propuesta en primera persona + Doble Alternativa hoy lunes 28 (**11:00 a. m. o 4:00 p. m.**).
+*   **Actualizado (`Karen Herrera` -> `2026-12-29T09:30:00`):** Respondió (`9:45 a. m.`) que hoy tiene mucho trabajo y revisará agenda para **mañana martes 29**. Se ofrecieron **11:00 a. m. o 3:00 p. m. CDMX** (evitando conflicto con Cecilia Ferré).
