@@ -15311,3 +15311,9 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1024. Nuevo Lead Clínico Humano: Colega Nutrición `+52 1 997 100 1037` (28 de Diciembre de 2026 - 10:00 p. m.)
 *   **Admisión Humana + Doble Alternativa (`prospecto` -> `2026-12-29T10:30:00`)**:
     *   **Colega Nutrición +52 1 997 100 1037** (México): respondió humano y en línea (*«Buenas noches "a ver"»* a las `9:58 p. m.`). Se envió propuesta clínica en primera persona (sin decir "IA") y **Doble Alternativa** (**martes 29 a las 10:30 a. m. o 3:30 p. m. CDMX**).
+
+### 1025. Barrido Martes 29/12 — Bloque 2 + Nuevo Lead `+52 1 999 330 9598` (29 de Diciembre de 2026 - 9:31 a. m.)
+*   **Nuevo Lead (`+52 1 999 330 9598`, México, `nutricionista`, `prospecto` -> `2026-12-30T10:30:00`):** Respondió *«Me interesa»* (`9:22 a. m.`). Propuesta clínica + Doble Alternativa hoy martes 29 (**10:00 a. m. o 3:30 p. m. CDMX**).
+*   **Cierre (`cerrado_perdido`):** `Instituto Neuro Metabólico (Jessica)` tras 66 h en silencio post-Toque 3 (Ruptura Elegante).
+*   **Reprogramados al `2026-12-31T10:30:00` (7 leads):** `Karen Herrera` (Toque 1), `Janderson Henao` (Toque 1), `FITBOX (Lis)` (Toque 1), `Alondra` (Toque 1), `+52 1 983 130 5718` (Toque 1), `+52 1 992 129 7801` (Toque 1) y `L.N. Mónica Villanueva` (saludo suave `NUT-FLC-IZFY`).
+*   **Reprogramados al `2026-12-30T10:30:00` (2 leads):** `+52 1 993 162 7190` y `+52 1 997 100 1037` (gris de anoche).
