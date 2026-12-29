@@ -15323,3 +15323,6 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1027. Zoom Completado: `Diego` -> `presentacion_realizada` (29 de Diciembre de 2026 - 1:42 p. m.)
 *   **`presentacion_realizada` (`2026-12-30T10:30:00`):** Zoom completado en vivo. Enviados: plantilla oficial **Regla 25** con código **`NUT-FLC-DOKN`**, video guía (`10:46`) y **`Cotizacion_Diego.pdf`** (`Plan 30: $120 USD/mes`, 50% anticipo `$60 USD`).
+
+### 1028. Zoom Completado: `Mario Ruiz` -> `presentacion_realizada` (29 de Diciembre de 2026 - 5:41 p. m.)
+*   **`presentacion_realizada` (`2027-01-04T10:30:00`):** Zoom completado. Indicó que maneja más **micronutrientes** con pacientes de **ginecología** referidos por médicos (baja intención comercial inmediata). Se le envió plantilla oficial **Regla 25** con código **`NUT-FLC-KY85`** para prueba y feedback.
