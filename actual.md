@@ -15320,3 +15320,6 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1026. ¡Zoom Agendado! `Mario Ruiz` (`+52 1 999 330 9598`) -> `cita_agendada` (29 de Diciembre de 2026 - 10:04 a. m.)
 *   **`cita_agendada` (`2026-12-29T16:15:00`):** Respondió *«3:30»* (`9:42 a. m.`) y confirmó nombre **`Mario Ruiz`** (`10:02 a. m.`). Zoom hoy **martes 29 a las 3:30 p. m. CDMX (4:30 p. m. Perú)**. **Triple Zoom confirmado hoy**.
+
+### 1027. Zoom Completado: `Diego` -> `presentacion_realizada` (29 de Diciembre de 2026 - 1:42 p. m.)
+*   **`presentacion_realizada` (`2026-12-30T10:30:00`):** Zoom completado en vivo. Enviados: plantilla oficial **Regla 25** con código **`NUT-FLC-DOKN`**, video guía (`10:46`) y **`Cotizacion_Diego.pdf`** (`Plan 30: $120 USD/mes`, 50% anticipo `$60 USD`).
