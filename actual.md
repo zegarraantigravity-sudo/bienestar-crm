@@ -15333,3 +15333,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1030. Fix `assigned_to`: 26 leads de diciembre reasignados a `Alberto Zegarra` (29 de Diciembre de 2026 - 9:56 p. m.)
 *   **Supabase:** Reasignados los **26 leads** creados entre el `10/12` y el `29/12` de `"Socio Comercial"` → **`"Alberto Zegarra"`** (los 6 leads antiguos de julio de Socio Comercial no se tocaron).
 *   **`scripts/crm.js`:** Parcheado el comando `create` para asignar **`assigned_to: 'Alberto Zegarra'`** por defecto si no se especifica otro asesor.
+
+### 1031. Nuevo Lead Clínico Humano: Colega Nutrición `+52 1 999 542 8314` (29 de Diciembre de 2026 - 10:52 p. m.)
+*   **Admisión Humana + Doble Alternativa (`prospecto` -> `2026-12-30T10:30:00`, `assigned_to: Alberto Zegarra`)**:
+    *   **Colega Nutrición +52 1 999 542 8314** (México): respondió humano (*«Si»* a las `10:47 p. m.`). Propuesta clínica + Doble Alternativa (**miércoles 30 a las 10:30 a. m. o 4:00 p. m. CDMX**).
