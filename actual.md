@@ -15329,3 +15329,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1029. Zoom Completado: `Mg. Lic. Cecilia Ferré` -> `presentacion_realizada` (29 de Diciembre de 2026 - 8:32 p. m.)
 *   **`presentacion_realizada` (`2027-01-04T10:30:00`):** Zoom completado; interesada para **clientes virtuales en Chiclayo**. Se recupera del dengue (baja temporal de clientes) y usará su código **`NUT-FLC-7YBQ`** desde el **4 de enero**. Enviados: plantilla oficial **Regla 25** + **`Cotizacion_Cecilia_Ferre.docx`** (`Plan 30: S/ 400/mes`, anticipo `S/ 200`).
+
+### 1030. Fix `assigned_to`: 26 leads de diciembre reasignados a `Alberto Zegarra` (29 de Diciembre de 2026 - 9:56 p. m.)
+*   **Supabase:** Reasignados los **26 leads** creados entre el `10/12` y el `29/12` de `"Socio Comercial"` → **`"Alberto Zegarra"`** (los 6 leads antiguos de julio de Socio Comercial no se tocaron).
+*   **`scripts/crm.js`:** Parcheado el comando `create` para asignar **`assigned_to: 'Alberto Zegarra'`** por defecto si no se especifica otro asesor.

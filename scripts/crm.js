@@ -119,6 +119,7 @@ async function main() {
   if (command === 'create') {
     const jsonStr = args[1];
     const payload = JSON.parse(jsonStr);
+    if (!payload.assigned_to) payload.assigned_to = 'Alberto Zegarra';
     const postRes = await fetch(`${SUPABASE_URL}/rest/v1/leads`, {
       method: 'POST',
       headers: { ...headers, 'Prefer': 'return=representation' },
