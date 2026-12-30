@@ -15326,3 +15326,6 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1028. Zoom Completado: `Mario Ruiz` -> `presentacion_realizada` (29 de Diciembre de 2026 - 5:41 p. m.)
 *   **`presentacion_realizada` (`2027-01-04T10:30:00`):** Zoom completado. Indicó que maneja más **micronutrientes** con pacientes de **ginecología** referidos por médicos (baja intención comercial inmediata). Se le envió plantilla oficial **Regla 25** con código **`NUT-FLC-KY85`** para prueba y feedback.
+
+### 1029. Zoom Completado: `Mg. Lic. Cecilia Ferré` -> `presentacion_realizada` (29 de Diciembre de 2026 - 8:32 p. m.)
+*   **`presentacion_realizada` (`2027-01-04T10:30:00`):** Zoom completado; interesada para **clientes virtuales en Chiclayo**. Se recupera del dengue (baja temporal de clientes) y usará su código **`NUT-FLC-7YBQ`** desde el **4 de enero**. Enviados: plantilla oficial **Regla 25** + **`Cotizacion_Cecilia_Ferre.docx`** (`Plan 30: S/ 400/mes`, anticipo `S/ 200`).
