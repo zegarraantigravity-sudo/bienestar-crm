@@ -15344,3 +15344,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
     *   `Colega Nutrición @2ez2rtz` (gris)
     *   `Colega Nutrición +51 991 793 442` (gris)
     *   `Bioskin láser (VISBODY 3D)` (visto azul)
+
+### 1033. Barrido Miércoles 30/12 — Bloque 2: 9 leads actualizados (30 de Diciembre de 2026 - 10:07 a. m.)
+*   **Reprogramados al `2026-12-31T10:30:00` (2 leads):** `Diego` (visto azul en video/PDF/cierre → enviado seguimiento positivo + pregunta de cierre Plan 30) y `+52 1 999 542 8314` (gris de anoche).
+*   **Reprogramados al `2027-01-04T10:30:00` (7 leads):** `+52 1 993 162 7190` (Toque 1), `+52 1 997 100 1037` (Toque 1), `Andrés Lara` (Toque 2), `+52 1 951 309 7647` (Toque 2), `+52 1 899 318 5025` (Toque 2), `Coach +57 317 2111100` (Toque 2) y `Dany Chica` (pausa empática).
