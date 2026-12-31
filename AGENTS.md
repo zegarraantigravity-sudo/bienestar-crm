@@ -225,6 +225,41 @@ Puedes ir a cualquier agencia de Western Union y decirles que vas a hacer un env
 📸 Al terminar, me mandas una foto clara del ticket donde se vea el código MTCN de 10 dígitos para arrancar el montaje de tu App de inmediato. 🚀
 ```
 
+## 26. Arsenal Operativo B2B por WhatsApp (6 Fuentes NotebookLM)
+Antes de redactar cualquier respuesta comercial en WhatsApp, aplicar obligatoriamente este protocolo consolidado de las 6 fuentes:
+
+1. **Estructura de 5 Pasos (Rubén Gallardo / Arturo):**
+   - **Paso 1 — Apertura de Baja Fricción:** Saludo + Contexto + Pregunta de opción múltiple (máximo 3 opciones) o pregunta directa. Nunca enviar info masiva ni precios de entrada.
+   - **Paso 2 — Diagnóstico de Médico:** *«Un médico no receta sin diagnosticar»*. Hacer **1 sola pregunta por mensaje** (operación actual, obstáculo/dolor principal, soluciones previas intentadas).
+   - **Paso 3 — Presentación Personalizada:** Conectar la oferta al dolor exacto detectado (negritas y listas cortas, sin catálogos genéricos, sin decir *"IA"*).
+   - **Paso 4 — Cierre Cerrado y Confirmación (Zoom 10 min):** Aplicar **Doble Alternativa** con horarios concretos + mensaje de confirmación post-cita.
+   - **Paso 5 — Seguimiento en 3 Toques:** Toque 1 (**Valor/Caso**, +24h), Toque 2 (**Reconexión con el dolor**, +72h), Toque 3 (**Desenganche sincero**, +7 días + 3 redes oficiales).
+
+2. **Técnicas de Cierre Obligatorias (Alex Dey + Arturo):**
+   - **Cierre por Conclusión:** Certeza mental absoluta de que el prospecto sí quiere la solución.
+   - **Cierre Amarre:** Terminar afirmaciones de valor con *¿verdad?*, *¿no cree?*, *¿no le parece?* (acumular 5–6 «sí»).
+   - **Cierre Doble Alternativa:** Dos opciones positivas concretas (nunca preguntas abiertas ni de sí/no).
+   - **Cierre Puercoespín:** Repetir la objeción/pregunta del cliente como condición directa de cierre (*«Si te garantizo [X], ¿cerramos hoy?»*).
+   - **Microcompromiso:** Ofrecer sesión breve de 10 min por Zoom (quienes aceptan cierran hasta 50% por congruencia).
+   - **Posicionamiento de Autoridad:** Presentarse con rol ejecutivo y seguridad (cero disculpas por prospectar).
+
+3. **Guiones Base para Objeciones Clásicas:**
+   - **«Solo mándame info»:** Calificar con A/B/C antes de soltar información masiva.
+   - **«Precio / Está caro»:** No defender ni dar descuentos en frío → micro-costo adaptable (`S/ 13.33` o `$4 USD`/alumno/mes) + preguntar meta principal.
+   - **«Déjame pensarlo»:** Preguntar el dato exacto que falta (*proceso, tiempos o garantías*).
+   - **«No hago llamadas / prefiero texto»:** Explicar que por texto se presta a malentendidos y proponer Zoom breve de 10 min con Doble Alternativa.
+   - **«Luego te aviso / lo hablo con mi socio»:** Fijar siempre fecha y hora exacta de recontacto (*«¿mañana a la 1:00 p. m. o a las 4:00 p. m.?»*).
+   - **«No doy menús / uso otro enfoque»:** Judo/Rebote hacia web + App marca blanca bajo su metodología propia (Regla 11).
+
+4. **7 Errores Fatales Prohibidos:**
+   1. Dar precio en frío.
+   2. Abusar de chatbots fríos.
+   3. Quedarse en «muchos mensajitos» sin migrar a Zoom/llamada.
+   4. Lento tiempo de respuesta.
+   5. Falta de arsenal/script listo.
+   6. **Dejar un mensaje sin pregunta final** (TODO mensaje comercial termina en pregunta).
+   7. Lenguaje inseguro o creer que llamar/agendar Zoom molesta al prospecto.
+
 
 
 
