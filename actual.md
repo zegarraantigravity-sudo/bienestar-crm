@@ -15364,3 +15364,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1037. `Diego`: Confirma que sigue probando la App (31 de Diciembre de 2026 - 2:27 p. m.)
 *   **`presentacion_realizada` (`2027-01-04T10:30:00`):** Respondió (`11:28 a. m.`) *«Muchas gracias Alberto igualmente te deseo un feliz año, sigo probando la aplicación»*. Se respondió con enfoque positivo (cero presión) anclando el cierre al **lunes 4 de enero**.
+
+### 1038. Nuevo Lead `Edwin Girbau` + Blindaje `AGENTS.md` (Regla 11 — Caso Edwin Girbau) (31 de Diciembre de 2026 - 3:06 p. m.)
+*   **Nuevo Lead (`Edwin Girbau`, `+51 998 021 658`, Perú — San Borja, `nutricionista`, `prospecto` -> `2027-01-04T10:30:00`, `assigned_to: Alberto Zegarra`):** Tras aplicar Judo/Rebote usando su web en construcción (`edwingirbau.com`) y App marca blanca bajo su propia metodología, Edwin respondió (`2:59 p. m.`): *«Dejame ver mi agenda y te confirmo en un rato que estoy manejado porfa»*.
+*   **`AGENTS.md` (Regla 11):** Agregada **Prohibición Terminante de Descartar Objeciones de Método o Enfoque** — auditar cada dato de la captura, detectar el dolor real, construir gancho y cerrar siempre con Judo/Rebote + CTA al Zoom de 10 minutos.
