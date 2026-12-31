@@ -15361,3 +15361,6 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1036. Cierre de Año 2026 — Bloque 2: 7 leads actualizados al 4 de enero (31 de Diciembre de 2026 - 2:13 p. m.)
 *   **Reprogramados al `2027-01-04T10:30:00` (7 leads):** `Karen Herrera` (Toque 2), `Janderson Henao` (Toque 2), `FITBOX (Lis)` (Toque 2), `Alondra` (Toque 2), `+52 1 983 130 5718` (Toque 2), `+52 1 992 129 7801` (Toque 2 con contexto por mensajes temporales 24h) y `+52 1 999 542 8314` (Toque 1). **2026 cerrado en `0` pendientes**.
+
+### 1037. `Diego`: Confirma que sigue probando la App (31 de Diciembre de 2026 - 2:27 p. m.)
+*   **`presentacion_realizada` (`2027-01-04T10:30:00`):** Respondió (`11:28 a. m.`) *«Muchas gracias Alberto igualmente te deseo un feliz año, sigo probando la aplicación»*. Se respondió con enfoque positivo (cero presión) anclando el cierre al **lunes 4 de enero**.
