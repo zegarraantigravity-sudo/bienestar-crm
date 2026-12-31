@@ -15353,3 +15353,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Admisión Humana + Judo/Rebote (`prospecto` -> `2027-01-04T10:30:00`, `assigned_to: Alberto Zegarra`)**:
     *   **Centro Nutricional Noa** (Perú, anuncios IG, pérdida de peso y post-bariátrica): respondieron humano (`9:41 a. m.`). Se aplicó Judo/Rebote ofreciendo App marca blanca oficial de Noa y solicitando Zoom de 10 min con dirección (**jueves 31 11:00 a. m. o lunes 4 10:30 a. m.**).
 *   **Descartado (Anti-Bot):** `NC Rosalba Luna - NUTRYVIVE` (`+52 1 221 355 2545`) — saludo automático de WhatsApp Business (`9:45 a. m.`).
+
+### 1035. Barrido Jueves 31/12 — Bloque 1: `Diego` y `L.N. Mónica Villanueva` (31 de Diciembre de 2026 - 10:29 a. m.)
+*   **Reprogramados al `2027-01-04T10:30:00`:**
+    *   **`Diego`:** saludo corto de Fin de Año + compromiso lunes 4 (sin presión; mensaje del 30/12 seguía en gris).
+    *   **`L.N. Mónica Villanueva`:** sin escribir hoy 31 (respondió el 29/12 *«Claro muchas gracias! Buen día»*).
