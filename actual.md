@@ -15358,3 +15358,6 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Reprogramados al `2027-01-04T10:30:00`:**
     *   **`Diego`:** saludo corto de Fin de Año + compromiso lunes 4 (sin presión; mensaje del 30/12 seguía en gris).
     *   **`L.N. Mónica Villanueva`:** sin escribir hoy 31 (respondió el 29/12 *«Claro muchas gracias! Buen día»*).
+
+### 1036. Cierre de Año 2026 — Bloque 2: 7 leads actualizados al 4 de enero (31 de Diciembre de 2026 - 2:13 p. m.)
+*   **Reprogramados al `2027-01-04T10:30:00` (7 leads):** `Karen Herrera` (Toque 2), `Janderson Henao` (Toque 2), `FITBOX (Lis)` (Toque 2), `Alondra` (Toque 2), `+52 1 983 130 5718` (Toque 2), `+52 1 992 129 7801` (Toque 2 con contexto por mensajes temporales 24h) y `+52 1 999 542 8314` (Toque 1). **2026 cerrado en `0` pendientes**.
