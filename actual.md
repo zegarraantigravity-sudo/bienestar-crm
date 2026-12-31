@@ -15348,3 +15348,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1033. Barrido Miércoles 30/12 — Bloque 2: 9 leads actualizados (30 de Diciembre de 2026 - 10:07 a. m.)
 *   **Reprogramados al `2026-12-31T10:30:00` (2 leads):** `Diego` (visto azul en video/PDF/cierre → enviado seguimiento positivo + pregunta de cierre Plan 30) y `+52 1 999 542 8314` (gris de anoche).
 *   **Reprogramados al `2027-01-04T10:30:00` (7 leads):** `+52 1 993 162 7190` (Toque 1), `+52 1 997 100 1037` (Toque 1), `Andrés Lara` (Toque 2), `+52 1 951 309 7647` (Toque 2), `+52 1 899 318 5025` (Toque 2), `Coach +57 317 2111100` (Toque 2) y `Dany Chica` (pausa empática).
+
+### 1034. Nuevo Lead Centro Nutricional: `Centro Nutricional Noa` (Perú) (31 de Diciembre de 2026 - 9:52 a. m.)
+*   **Admisión Humana + Judo/Rebote (`prospecto` -> `2027-01-04T10:30:00`, `assigned_to: Alberto Zegarra`)**:
+    *   **Centro Nutricional Noa** (Perú, anuncios IG, pérdida de peso y post-bariátrica): respondieron humano (`9:41 a. m.`). Se aplicó Judo/Rebote ofreciendo App marca blanca oficial de Noa y solicitando Zoom de 10 min con dirección (**jueves 31 11:00 a. m. o lunes 4 10:30 a. m.**).
+*   **Descartado (Anti-Bot):** `NC Rosalba Luna - NUTRYVIVE` (`+52 1 221 355 2545`) — saludo automático de WhatsApp Business (`9:45 a. m.`).
