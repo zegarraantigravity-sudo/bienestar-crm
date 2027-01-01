@@ -15372,3 +15372,8 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1039. `Regla 26` en `AGENTS.md`: Arsenal Operativo B2B por WhatsApp (6 Fuentes NotebookLM) (31 de Diciembre de 2026 - 4:56 p. m.)
 *   **`AGENTS.md`:** Agregada **Regla 26** con el desglose completo de las 6 fuentes (Jhonier Gómez, Rubén Gallardo, Alex Dey y Arturo / Emprendedor Eficaz): Embudo de 5 pasos, técnicas de cierre, guiones para 6 objeciones y 7 errores fatales prohibidos.
 *   **MCP NotebookLM:** Instalado `notebooklm-mcp-server 0.1.15`, parcheado a `notebook.google.com`, agregado a `mcp_config.json` y autenticado (`30 cookies`, `CSRF Token: Yes`). Listo tras reiniciar Antigravity.
+
+### 1040. Arranque 2027: Nuevo Lead `Xiomara C` + 6 Leads Calientes al Sábado 2/01 (1 de Enero de 2027 - 10:46 a. m.)
+*   **Nuevo Lead (`Xiomara C`, `+51 939 282 342`, Perú — anuncio Meta, `prospecto` -> `2027-01-02T10:30:00`, `assigned_to: Alberto Zegarra`):** Respondió humano (`31/12 7:36 p. m.`). Aplicado Judo/Rebote + Doble Alternativa al Zoom (lunes 4 o martes 5 `10:30 a. m.`).
+*   **Descartado (Anti-Bot):** `Nutri Lisset Lopez` (`+52 1 222 102 5576`) — saludo automático de WhatsApp Business (`10:26 a. m.`).
+*   **Adelantados al `2027-01-02T10:30:00` (6 leads calientes):** `Edwin Girbau`, `Diego`, `FITBOX (Lis)`, `Karen Herrera`, `Janderson Henao` y `Centro Nutricional Noa`.
