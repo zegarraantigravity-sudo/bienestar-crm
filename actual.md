@@ -15406,3 +15406,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1048. `Regla 27` en `AGENTS.md`: Cuestionario Pre-Zoom de 3 Preguntas + Mapa de Demo (1 de Enero de 2027 - 10:13 p. m.)
 *   **`AGENTS.md` (Regla 27):** Grabadas las 3 plantillas post-`cita_agendada` por perfil (**Nutricionista**, **Entrenador/Coach**, **Dueño de Gimnasio**) validadas con las funciones reales del ecosistema + mapa rápido de qué pantalla abrir en los 10 min de Zoom según su dolor.
+
+### 1049. Barrido Sábado 2/01 — Bloque 2 completo (9 leads actualizados) (2 de Enero de 2027 - 9:00 a. m.)
+*   **Reprogramados al `2027-01-04T10:30:00` (7 leads):** `Diego` (respetando promesa lunes 4), `Michelle` (Toque 1), `NC Rosalba Luna (NUTRYVIVE)` (Toque 1), `Edwin Girbau` (Toque 1 tras 👍), `Xiomara C` (Toque 1), `Centro Nutricional Noa` (Toque 1 dirección) y `Karen Herrera` (Toque 2).
+*   **Cerrados con Ruptura Elegante (`cerrado_perdido`, 3 redes oficiales):** `FITBOX (Lis)` y `Janderson Henao` (3 toques en visto azul sin respuesta). **Sábado 2 cerrado en `0` pendientes**.
