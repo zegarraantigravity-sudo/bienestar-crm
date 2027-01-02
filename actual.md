@@ -15385,3 +15385,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1042. Nuevo Lead Clínico Humano: `Nutrióloga Irishina, NC.` (1 de Enero de 2027 - 8:45 p. m.)
 *   **Admisión Humana + Autoridad + Doble Alternativa (`prospecto` -> `2027-01-02T10:30:00`, `assigned_to: Alberto Zegarra`)**:
     *   **Nutrióloga Irishina, NC.** (`+52 1 222 157 6215`, México): respondió (`8:37–8:39 p. m.`) *«No estoy segura si lo usaría / Pero pudiera estar bien / Utilizas alguna o tienes alguna recomendación»*. Se respondió con transparencia y autoridad + Doble Alternativa (**sábado 2 o lunes 4 a las 11:30 a. m. CDMX**).
+
+### 1043. Nuevo Lead `Martha (NU3CENTER)` + Objeción/Precio `Irishina` (1 de Enero de 2027 - 8:59 p. m.)
+*   **Nuevo Lead (`Martha (Nutrición Clínica y SPA)`, `+52 1 222 181 9242`, México, `prospecto` -> `2027-01-02T10:30:00`, `assigned_to: Alberto Zegarra`):** Respondió *«A ver»* al instante (`8:46 p. m.`). Propuesta web + App + Doble Alternativa (**sábado 2 o lunes 4 a las 12:00 p. m. CDMX**).
+*   **Actualizado (`Nutrióloga Irishina, NC.`):** Preguntó *«Pero solo sirve 28 dias»* y *«Que costo tiene»* (`8:51–8:52 p. m.`). Aclarada renovación mensual + **Regla 16** (`desde $4 USD/paciente/mes`) + Doble Alternativa (**sábado 2 o lunes 4 a las 11:30 a. m. CDMX**).
