@@ -15400,3 +15400,6 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1046. Correo confirmado `Nutrióloga Irishina, NC.` (`irishinay@gmail.com`) (1 de Enero de 2027 - 9:24 p. m.)
 *   **`Nutrióloga Irishina, NC.`:** Guardado `email: irishinay@gmail.com` en Supabase y confirmado envío de invitación para el Zoom del **jueves 7 de enero a las 4:50 p. m. CDMX (5:50 p. m. Perú)**.
+
+### 1047. Blindaje Regla 16 en `AGENTS.md` — Caso Irishina (Cero micro-costos antes del Zoom) (1 de Enero de 2027 - 9:31 p. m.)
+*   **`AGENTS.md` (Regla 16):** Prohibición expresa de soltar micro-costos (`$4 USD` / `S/ 13` por paciente) en el primer contacto cuando preguntan precio; primero reforzar valor/dolor y llevar al Zoom de 10 min en vivo. Solo usar micro-costo si insisten una segunda vez.

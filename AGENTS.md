@@ -104,7 +104,7 @@
 
 ## 16. Protocolo Anti-Descarte por Preguntas de Precio y Blindaje de Dolores Clínicos (Cero Mención de "IA")
 - **Prohibición Absoluta de Soltar Tarifas en Seco:** Cuando un prospecto pregunte *«¿cuál es el costo?»*, *«¿cuánto vale?»* o *«precios»*, queda TERMINANTEMENTE PROHIBIDO responder con una cifra plana o monto total en frío (ej. *«cuesta S/ 400 al mes»*). El prospecto no conoce el valor del aplicativo, lo compara con calculadoras baratas de S/ 50 y nos descarta de inmediato.
-- **Micro-Costo Adaptable:** La respuesta sobre precio debe indicar siempre que la inversión es sumamente accesible y se adapta a la cantidad de pacientes del profesional (mencionando si acaso el micro-costo de *«desde S/ 13 por paciente al mes»*).
+- **Micro-Costo Adaptable (PROHIBIDO soltarlo en el primer contacto — Caso Irishina):** No mencionar ni `$4 USD` ni `S/ 13` por paciente antes del Zoom cuando el prospecto pregunta precio por primera vez; primero reforzar valor/dolor y proponer el Zoom de 10 minutos para ver las dos vistas en vivo. Solo usar el micro-costo si el prospecto insiste una segunda vez tras la invitación al Zoom.
 - **Sembrado Obligatorio de los 3 Dolores Reales (Mensajes Cortos y Quirúrgicos):**
   1. *Ahorro de tiempo:* Dejar de perder 15 a 20 horas a la semana armando menús y PDFs a mano.
   2. *WhatsApp libre:* Asistente virtual 24/7 que responde dudas de recetas y porciones basadas estrictamente en su plan, liberando sus noches y fines de semana.
