@@ -15381,3 +15381,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1041. Nuevo Lead Clínico Humano: `NC Rosalba Luna (NUTRYVIVE)` (1 de Enero de 2027 - 8:29 p. m.)
 *   **Admisión Humana + Doble Alternativa (`prospecto` -> `2027-01-02T10:30:00`, `assigned_to: Alberto Zegarra`)**:
     *   **NC Rosalba Luna (NUTRYVIVE)** (`+52 1 221 355 2545`, México): el 31/12 saltó bot (ignorado), el 01/01 `8:06 p. m.` respondió humano *«A ver»*. Propuesta web + App oficial de NUTRYVIVE + Doble Alternativa (**sábado 2 o lunes 4 a las 11:00 a. m. CDMX**).
+
+### 1042. Nuevo Lead Clínico Humano: `Nutrióloga Irishina, NC.` (1 de Enero de 2027 - 8:45 p. m.)
+*   **Admisión Humana + Autoridad + Doble Alternativa (`prospecto` -> `2027-01-02T10:30:00`, `assigned_to: Alberto Zegarra`)**:
+    *   **Nutrióloga Irishina, NC.** (`+52 1 222 157 6215`, México): respondió (`8:37–8:39 p. m.`) *«No estoy segura si lo usaría / Pero pudiera estar bien / Utilizas alguna o tienes alguna recomendación»*. Se respondió con transparencia y autoridad + Doble Alternativa (**sábado 2 o lunes 4 a las 11:30 a. m. CDMX**).
