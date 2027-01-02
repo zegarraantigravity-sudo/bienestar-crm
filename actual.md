@@ -15397,3 +15397,6 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1045. ¡2DO ZOOM AGENDADO! `Martha (NU3CENTER)` (`cita_agendada`) + Fix `Irishina` (1 de Enero de 2027 - 9:19 p. m.)
 *   **`Martha (Nutrición Clínica y SPA)` (`+52 1 222 181 9242`, NU3CENTER, México -> `cita_agendada`, `2027-01-04T10:30:00`):** Respondió *«Lunes»* (`9:14 p. m.`). Confirmado Zoom para el **lunes 4 de enero a las 12:00 p. m. CDMX (1:00 p. m. Perú)** y se pidió correo para invitación.
 *   **Fix `Nutrióloga Irishina, NC.`:** Confirmado `status: cita_agendada` en Supabase vía REST (`2027-01-07T10:30:00`).
+
+### 1046. Correo confirmado `Nutrióloga Irishina, NC.` (`irishinay@gmail.com`) (1 de Enero de 2027 - 9:24 p. m.)
+*   **`Nutrióloga Irishina, NC.`:** Guardado `email: irishinay@gmail.com` en Supabase y confirmado envío de invitación para el Zoom del **jueves 7 de enero a las 4:50 p. m. CDMX (5:50 p. m. Perú)**.
