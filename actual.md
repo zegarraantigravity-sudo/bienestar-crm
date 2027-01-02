@@ -15403,3 +15403,6 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 
 ### 1047. Blindaje Regla 16 en `AGENTS.md` — Caso Irishina (Cero micro-costos antes del Zoom) (1 de Enero de 2027 - 9:31 p. m.)
 *   **`AGENTS.md` (Regla 16):** Prohibición expresa de soltar micro-costos (`$4 USD` / `S/ 13` por paciente) en el primer contacto cuando preguntan precio; primero reforzar valor/dolor y llevar al Zoom de 10 min en vivo. Solo usar micro-costo si insisten una segunda vez.
+
+### 1048. `Regla 27` en `AGENTS.md`: Cuestionario Pre-Zoom de 3 Preguntas + Mapa de Demo (1 de Enero de 2027 - 10:13 p. m.)
+*   **`AGENTS.md` (Regla 27):** Grabadas las 3 plantillas post-`cita_agendada` por perfil (**Nutricionista**, **Entrenador/Coach**, **Dueño de Gimnasio**) validadas con las funciones reales del ecosistema + mapa rápido de qué pantalla abrir en los 10 min de Zoom según su dolor.

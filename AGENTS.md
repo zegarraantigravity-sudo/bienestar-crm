@@ -260,6 +260,31 @@ Antes de redactar cualquier respuesta comercial en WhatsApp, aplicar obligatoria
    6. **Dejar un mensaje sin pregunta final** (TODO mensaje comercial termina en pregunta).
    7. Lenguaje inseguro o creer que llamar/agendar Zoom molesta al prospecto.
 
+## 27. Cuestionario Pre-Zoom de 3 Preguntas por Perfil + Mapa de Demo (Post-`cita_agendada`)
+- **Cuándo enviarlo:** Apenas el prospecto confirma día y hora del Zoom (`cita_agendada`), enviar **por texto corto en WhatsApp** (sin links externos) las 3 preguntas según su perfil para conocer volumen, dolor real y urgencia antes de la demo.
+- **1. Nutricionista:**
+  > Antes del Zoom me ayuda mucho saber esto para enfocarlo en lo que realmente te importa:
+  > 1. ¿Cuántos pacientes activos llevas hoy aprox.?
+  > 2. ¿Qué te quita más tiempo o te frena más? *(armar dietas/macros, dudas por WhatsApp, evaluación ISAK/progreso, o que abandonen el PDF)*
+  > 3. ¿Hoy cómo entregas sus planes y qué te gustaría mejorar primero en los próximos 30 días?
+- **2. Entrenador / Coach:**
+  > Antes del Zoom me ayuda mucho saber esto para enfocarlo en lo que realmente te importa:
+  > 1. ¿Cuántos alumnos activos tienes hoy aprox.?
+  > 2. ¿Qué te cuesta más hoy: armar planes, dar seguimiento o que no abandonen?
+  > 3. ¿A cuántos alumnos te gustaría llegar este mes (y hoy cómo manejas sus pagos y renovaciones)?
+- **3. Dueño de Gimnasio:**
+  > Antes del Zoom me ayuda mucho saber esto para enfocarlo en lo que realmente te importa:
+  > 1. ¿Cuántos socios activos tienen hoy aprox. (y en cuántas sedes)?
+  > 2. ¿Dónde sientes la mayor fuga hoy? *(no renuevan al mes 2, instructores saturados explicando máquinas, o seguimiento/cobranza manual)*
+  > 3. Si implementan su propia App este mes, ¿qué resultado les urge ver primero?
+- **Mapa rápido de qué abrir en los 10 min de Zoom:**
+  - *Armar dietas/rutinas* → Plan Maestro 28 días en `<1 min` + PDF por semanas (`1–4`).
+  - *Dudas por WhatsApp / abandono PDF* → Intercambio de platos + Chat 24/7 + Push `8 a. m.` (foto real) / `4 p. m.` (rutina) + Pop-ups internos.
+  - *No renuevan al mes 2 / constancia* → Gamificación (racha, XP, 5 niveles, ranking) + CRM Día 25 por WhatsApp.
+  - *Control clínico / medidas* → ISAK, Somatocarta Heath-Carter, 5 componentes Kerr y bioimpedancia opcional.
+  - *Staff repitiendo máquinas* → Stickers acrílicos QR con video de técnica.
+  - *Cobranza manual / vender online* → Pasarelas directas (Mercado Pago / PayPal / Stripe sin comisiones).
+
 
 
 
