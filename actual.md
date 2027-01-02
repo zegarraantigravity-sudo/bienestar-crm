@@ -15389,3 +15389,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1043. Nuevo Lead `Martha (NU3CENTER)` + Objeción/Precio `Irishina` (1 de Enero de 2027 - 8:59 p. m.)
 *   **Nuevo Lead (`Martha (Nutrición Clínica y SPA)`, `+52 1 222 181 9242`, México, `prospecto` -> `2027-01-02T10:30:00`, `assigned_to: Alberto Zegarra`):** Respondió *«A ver»* al instante (`8:46 p. m.`). Propuesta web + App + Doble Alternativa (**sábado 2 o lunes 4 a las 12:00 p. m. CDMX**).
 *   **Actualizado (`Nutrióloga Irishina, NC.`):** Preguntó *«Pero solo sirve 28 dias»* y *«Que costo tiene»* (`8:51–8:52 p. m.`). Aclarada renovación mensual + **Regla 16** (`desde $4 USD/paciente/mes`) + Doble Alternativa (**sábado 2 o lunes 4 a las 11:30 a. m. CDMX**).
+
+### 1044. ¡ZOOM AGENDADO! `Nutrióloga Irishina, NC.` (`cita_agendada`) + Nuevo Lead `Michelle` (1 de Enero de 2027 - 9:13 p. m.)
+*   **`Nutrióloga Irishina, NC.` (`+52 1 222 157 6215`, México -> `cita_agendada`, `2027-01-07T10:30:00`):** Confirmó Zoom para el **jueves 7 de enero a las 4:50 p. m. CDMX (5:50 p. m. Perú)**. Se aplicó Cierre por Conclusión + Amarre pidiendo correo para invitación.
+*   **Nuevo Lead (`Michelle`, `+52 1 222 174 0734`, México, `nutricionista`, `prospecto` -> `2027-01-02T10:30:00`, `assigned_to: Alberto Zegarra`):** Respondió *«Si»* (`9:07 p. m.`). Se enviaron 3 dolores + Doble Alternativa al Zoom (**sábado 2 o lunes 4 a las 11:30 a. m. CDMX**).
