@@ -15377,3 +15377,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 *   **Nuevo Lead (`Xiomara C`, `+51 939 282 342`, Perú — anuncio Meta, `prospecto` -> `2027-01-02T10:30:00`, `assigned_to: Alberto Zegarra`):** Respondió humano (`31/12 7:36 p. m.`). Aplicado Judo/Rebote + Doble Alternativa al Zoom (lunes 4 o martes 5 `10:30 a. m.`).
 *   **Descartado (Anti-Bot):** `Nutri Lisset Lopez` (`+52 1 222 102 5576`) — saludo automático de WhatsApp Business (`10:26 a. m.`).
 *   **Adelantados al `2027-01-02T10:30:00` (6 leads calientes):** `Edwin Girbau`, `Diego`, `FITBOX (Lis)`, `Karen Herrera`, `Janderson Henao` y `Centro Nutricional Noa`.
+
+### 1041. Nuevo Lead Clínico Humano: `NC Rosalba Luna (NUTRYVIVE)` (1 de Enero de 2027 - 8:29 p. m.)
+*   **Admisión Humana + Doble Alternativa (`prospecto` -> `2027-01-02T10:30:00`, `assigned_to: Alberto Zegarra`)**:
+    *   **NC Rosalba Luna (NUTRYVIVE)** (`+52 1 221 355 2545`, México): el 31/12 saltó bot (ignorado), el 01/01 `8:06 p. m.` respondió humano *«A ver»*. Propuesta web + App oficial de NUTRYVIVE + Doble Alternativa (**sábado 2 o lunes 4 a las 11:00 a. m. CDMX**).
