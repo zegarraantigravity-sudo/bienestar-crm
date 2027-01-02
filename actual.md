@@ -15410,3 +15410,7 @@ Este documento sirve como registro vivo de las tareas completadas, el estado del
 ### 1049. Barrido Sábado 2/01 — Bloque 2 completo (9 leads actualizados) (2 de Enero de 2027 - 9:00 a. m.)
 *   **Reprogramados al `2027-01-04T10:30:00` (7 leads):** `Diego` (respetando promesa lunes 4), `Michelle` (Toque 1), `NC Rosalba Luna (NUTRYVIVE)` (Toque 1), `Edwin Girbau` (Toque 1 tras 👍), `Xiomara C` (Toque 1), `Centro Nutricional Noa` (Toque 1 dirección) y `Karen Herrera` (Toque 2).
 *   **Cerrados con Ruptura Elegante (`cerrado_perdido`, 3 redes oficiales):** `FITBOX (Lis)` y `Janderson Henao` (3 toques en visto azul sin respuesta). **Sábado 2 cerrado en `0` pendientes**.
+
+### 1050. ¡3ER ZOOM AGENDADO! `Edwin Girbau` (`cita_agendada`) + Anti-Bot `Nut Lizeth Cortes` (2 de Enero de 2027 - 9:33 a. m.)
+*   **`Edwin Girbau` (`+51 998 021 658`, Perú -> `cita_agendada`, `2027-01-05T10:00:00`):** Confirmó Zoom para el **martes 5 de enero a las 11:00 a. m. Perú** (*Opción A*). Se pidió correo para invitación. *(¡3 Zooms confirmados esta semana: Martha lun 4, Edwin mar 5, Irishina jue 7!)*
+*   **Descartado (Anti-Bot):** `Nut Lizeth Cortes` (`+52 1 222 203 2822`) — saludo automático de WhatsApp Business (`9:07 a. m.`).
